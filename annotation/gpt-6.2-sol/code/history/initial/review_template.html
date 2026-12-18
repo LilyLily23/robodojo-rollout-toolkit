@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RoboDojo · r1 / r2 问题事件标注</title>
+<style>
+:root{color-scheme:dark;font:15px/1.5 system-ui,sans-serif;background:#102023;color:#eef5f1;--muted:#a7bdba;--edge:#344e4c;--accent:#56dcca;--warning:#ffc083}
+*{box-sizing:border-box} body{margin:0} header,main{max-width:1320px;margin:auto;padding:20px 28px}header{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;border-bottom:1px solid var(--edge)}h1,h2,p{margin:0}h1{font-size:23px}h2{font-size:18px}small,.muted{color:var(--muted)}main{display:grid;gap:16px}.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.grow{flex:1}
+button,select,input,textarea{font:inherit;background:#1d3436;color:inherit;border:1px solid var(--edge);border-radius:5px;padding:7px 10px}button{cursor:pointer}button:hover,select:hover{border-color:var(--accent)}button:disabled{opacity:.4;cursor:default}input[type=number]{width:100px}textarea{width:100%;min-height:70px;margin-top:8px}.primary{color:#092925;background:var(--accent);border-color:var(--accent);font-weight:700}.videos{display:grid;grid-template-columns:2fr 1fr 1fr;gap:9px}.angle{padding:7px;background:#172b2d;border-radius:6px}.angle video{display:block;width:100%;aspect-ratio:4/3;background:#081516;object-fit:contain}.angle label{display:block;padding-top:4px}.timeline{padding:12px 14px;background:#172b2d;border-radius:6px}.seek{position:relative;margin:9px 0 4px}input[type=range]{width:100%;margin:0;padding:0;accent-color:var(--accent)}.ticks{height:27px;position:relative}.tick{position:absolute;transform:translateX(-50%);top:0;font-size:12px;padding:1px 3px;min-width:18px;color:#101b1a;z-index:1}.tick.a{background:var(--warning)}.tick.b{background:var(--accent)}.tick.hint{background:#75898c;color:#fff;top:15px;padding:0;min-width:9px;height:10px}.chart{width:100%;height:80px;display:block}.empty{height:35px;padding-top:6px}.status{padding:2px 8px;border-radius:4px;background:#334b49}.status.pending{color:var(--warning)}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px}.row span{min-width:45px}.hintlist{display:grid;gap:5px;margin-top:10px}.hintline{display:flex;align-items:baseline;gap:8px}.card{border:1px solid var(--edge);padding:12px 14px;border-radius:6px}.error{color:#ffaf9f}.saved{color:var(--accent)}.media-errors{padding-top:6px}.instruction{display:block;margin-top:4px}a{color:var(--accent)}code{font-size:.9em}
+@media(max-width:720px){header,main{padding:14px}.videos{grid-template-columns:1fr 1fr}.angle:first-child{grid-column:span 2}.tick{font-size:10px}}
+</style>
+</head>
+<body>
+<header>
+<div><h1>RoboDojo r1 / r2 · 问题事件标注</h1><small id="totals"></small></div>
+<div class="bar"><a href="AB_ANNOTATION_GUIDE.md">标注标准</a><button id="export">导出点标注 JSON</button></div>
+</header>
+<main>
+<div class="bar">
+<label>轮次 <select id="round"><option value="1">r1</option><option value="2">r2</option></select></label>
+<label>任务 <select id="task"></select></label>
+<label>状态 <select id="filter"><option value="">全部</option><option value="pending">优先复核</option><option value="automatic">自动初标</option><option value="labeled">视频抽帧复核</option></select></label>
+<label>搜索 <input id="search" type="search" placeholder="selector / layout / ID"></label>
+<button id="prev" aria-label="上一条">上一条</button><label class="grow">轨迹 <select id="episode"></select></label><button id="next" aria-label="下一条">下一条</button>
+</div>
+<section id="content">
+<div class="bar"><h2 id="title"></h2><span id="terminal" class="status"></span><span id="state" class="status"></span></div>
+<small id="instruction" class="instruction"></small>
+<p id="media-errors" class="error media-errors" hidden></p>
+</section>
+<section class="videos">
+<div class="angle"><video id="head" muted playsinline preload="auto"></video><label for="head">头部</label></div>
+<div class="angle"><video id="left_wrist" muted playsinline preload="auto"></video><label for="left_wrist">左腕</label></div>
+<div class="angle"><video id="right_wrist" muted playsinline preload="auto"></video><label for="right_wrist">右腕</label></div>
+</section>
+<section class="timeline">
+<div class="bar"><button id="play">播放</button><button data-step="-1">−1 帧</button><button data-step="1">+1 帧</button><small id="position"></small><label>速度 <select id="rate"><option>.25</option><option>.5</option><option selected>1</option><option>1.5</option><option>2</option></select></label></div>
+<div class="seek"><input id="progress" aria-label="视频进度" type="range" min="0" value="0"><div id="ticks" class="ticks"></div></div>
+<small>RoboDojo 分数曲线 · 控制步近似对齐到视频 <span id="score-value"></span></small>
+<div id="score"></div>
+</section>
+<section class="card">
+<div class="bar"><h2>事件点</h2><small>从第 0 帧开始。b 仅在同一子目标恢复时填写。</small></div>
+<div id="events"></div>
+<div class="row"><button id="add">用当前帧新增 a</button><button id="save" class="primary">保存此条</button><button id="pending">置为待复核</button><small id="feedback" role="status"></small></div>
+<label class="instruction muted">复核备注<textarea id="notes"></textarea></label>
+</section>
+<details id="hint-section" class="card"><summary>回看位置</summary><div id="hints" class="hintlist"></div></details>
+</main>
+<script id="dataset" type="application/json">__DATA__</script>
+<script>
+const data = JSON.parse(document.querySelector('#dataset').textContent);
+const $ = id => document.getElementById(id);
+const cameras = ['head', 'left_wrist', 'right_wrist'];
+const primary = $('head');
+const localKey = 'sim-ab-r1-r2-20261202-v1';
+let local = {};
+try { local = JSON.parse(localStorage.getItem(localKey) || '{}'); }
+catch (_) {}
+let pool = [], current = null, frame = 0, edit = [], savedState = 'pending';
+const option = (value, label) => {
+  const item = document.createElement('option');
+  item.value = value; item.textContent = label; return item;
+};
+const roundEvents = item => local[item.id] || item;
+const stateText = {labeled: '视频抽帧复核', pending: '优先复核', automatic: '自动初标'};
+const updateStats = () => {
+  const done = data.episodes.filter(item => roundEvents(item).status === 'labeled').length;
+  const pending = data.episodes.filter(item => roundEvents(item).status === 'pending').length;
+  $('totals').textContent = data.episodes.length + ' 条 · 视频抽帧复核 ' + done + ' · 优先复核 ' + pending;
+};
+for (const task of Object.keys(data.tasks)) $('task').append(option(task, data.tasks[task].name));
+$('task').addEventListener('change', () => populate());
+$('round').addEventListener('change', () => populate());
+$('search').addEventListener('input', () => populate());
+$('filter').addEventListener('change', () => populate());
+$('episode').addEventListener('change', event => openItem(pool[Number(event.target.value)]));
+$('prev').addEventListener('click', () => move(-1));
+$('next').addEventListener('click', () => move(1));
+
+function populate(keep = '') {
+  const filter = $('filter').value;
+  const find = $('search').value.trim().toLowerCase();
+  pool = data.episodes.filter(item =>
+    item.round === Number($('round').value) && item.task === $('task').value &&
+    (!filter || roundEvents(item).status === filter) &&
+    (!find || (item.id+' selector'+item.selector+' layout'+item.layout).toLowerCase().includes(find))
+  );
+  $('episode').replaceChildren(...pool.map((item, index) => option(index, item.id + ' · ' + stateText[roundEvents(item).status])));
+  const i = Math.max(0, pool.findIndex(item => item.id === keep));
+  $('episode').value = String(i);
+  openItem(pool[i] || null);
+}
+function move(delta) {
+  const i = Number($('episode').value) + delta;
+  if (pool[i]) { $('episode').value = String(i); openItem(pool[i]); }
+}
+function openItem(item) {
+  current = item;
+  frame = 0;
+  for (const video of cameras.map($)) { video.pause(); video.removeAttribute('src'); video.load(); }
+  $('media-errors').hidden = true;
+  $('feedback').textContent = '';
+  $('prev').disabled = !item || Number($('episode').value) === 0;
+  $('next').disabled = !item || Number($('episode').value) >= pool.length - 1;
+  for (const id of ['play','add','save','pending','progress','notes']) $(id).disabled = !item;
+  const state = item ? roundEvents(item) : {};
+  edit = (state.events || []).map(event => ({...event}));
+  savedState = state.status;
+  $('title').textContent = item?.id || '没有匹配的轨迹';
+  $('instruction').textContent = item ? data.tasks[item.task].instruction : '';
+  $('terminal').textContent = item ? '原始终局 ' + (item.success ? '成功' : '失败') : '';
+  $('state').textContent = stateText[savedState] || '';
+  $('state').classList.toggle('pending', savedState === 'pending');
+  $('notes').value = state.notes || '';
+  $('hint-section').open = false;
+  if (item) {
+    $('progress').max = String(item.frames - 1);
+    for (const cam of cameras) {
+      $(cam).src = '../' + item.videos[cam]; $(cam).playbackRate = Number($('rate').value);
+    }
+  }
+  renderRows(); renderHints(); showPosition();
+}
+function setFrame(target) {
+  if (!current) return;
+  frame = Math.min(current.frames - 1, Math.max(0, target));
+  for (const video of cameras.map($)) {
+    video.pause();
+    if (video.readyState >= 1) video.currentTime = (frame + .1) / current.fps;
+  }
+  showPosition();
+}
+function showPosition() {
+  $('progress').value = String(frame);
+  $('position').textContent = current ? '第 ' + frame + ' / ' + (current.frames - 1) + ' 帧 · ' + (frame / current.fps).toFixed(2) + ' 秒' : '';
+  renderScore();
+}
+function renderScore() {
+  const target = $('score');
+  const score = current?.score_curve.filter(pair => pair[1] !== null) || [];
+  $('score-value').textContent = '';
+  if (!score.length) { target.innerHTML = '<div class="empty muted">本条没有过程分数</div>'; return; }
+  const max = Math.max(100,...score.map(pair => pair[1]));
+  const x = step => 1000 * (step - 1) / Math.max(1,current.steps - 1);
+  const y = value => 71 - 63 * value / max;
+  const path = score.map(([step,value],i) => (i ? 'H' : 'M') + x(step).toFixed(1) + (i ? 'V' : ' ') + y(value).toFixed(1)).join(' ');
+  const cursor = 1000 * frame / Math.max(1,current.frames - 1);
+  const sample = score.findLast(([step]) => x(step) <= cursor);
+  if (sample) $('score-value').textContent = ' · 第 ' + sample[0] + ' 步 ' + sample[1] + ' 分';
+  target.innerHTML = '<svg class="chart" viewBox="0 0 1000 80" preserveAspectRatio="none" role="img" aria-label="RoboDojo过程分数"><path d="M0 71H1000 M0 40H1000 M0 8H1000" stroke="#344e4c" fill="none"/><path d="' + path + '" stroke="#8bcadd" stroke-width="2" fill="none"/><path d="M' + cursor + ' 0V80" stroke="#f5d295" fill="none"/></svg>';
+}
+function tick(at, label, kind, title) {
+  const b = document.createElement('button');
+  b.className = 'tick ' + kind;
+  b.style.left = (100 * at / Math.max(1,current.frames-1)) + '%';
+  b.textContent = label; b.title = title; b.addEventListener('click', () => setFrame(at));
+  $('ticks').append(b);
+}
+function renderTicks() {
+  $('ticks').replaceChildren();
+  if (!current) return;
+  for (const [i,e] of edit.entries()) {
+    for (const k of ['a','b']) if (Number.isInteger(e[k]) && e[k]>=0 && e[k]<current.frames) tick(e[k], k+(i+1), k, '第 '+e[k]+' 帧');
+  }
+  if ($('hint-section').open) for (const h of current.hints) tick(h.frame,'','hint','第 '+h.frame+' 帧 · '+h.reason);
+}
+function button(label, handler) {
+  const node = document.createElement('button'); node.textContent = label; node.addEventListener('click', handler); return node;
+}
+function renderRows() {
+  $('events').replaceChildren();
+  if (!edit.length && current) {
+    const msg = document.createElement('small'); msg.className = 'muted instruction';
+    msg.textContent = savedState === 'labeled' ? '本条没有确认到可标事件。' : '尚未定位到事件。';
+    $('events').append(msg);
+  }
+  for (const [i,e] of edit.entries()) {
+    const row = document.createElement('div'); row.className = 'row';
+    for (const k of ['a','b']) {
+      const label = document.createElement('label'); label.textContent = k + (i+1) + ' ';
+      const input = document.createElement('input');
+      input.type = 'number'; input.min = '0'; input.max = current.frames - 1; input.step = '1'; input.value = e[k] ?? '';
+      input.addEventListener('input', () => {
+        if (input.value === '') delete e[k]; else e[k] = Number(input.value);
+        renderTicks();
+      });
+      label.append(input);
+      row.append(label, button('跳到 '+k, () => { if (Number.isInteger(e[k])) setFrame(e[k]); }), button('取当前帧', () => { e[k] = frame; renderRows(); }));
+    }
+    row.append(button('删除该事件', () => { edit.splice(i,1); renderRows(); }));
+    $('events').append(row);
+  }
+  renderTicks();
+}
+function renderHints() {
+  $('hints').replaceChildren();
+  if (!current) { $('hint-section').hidden = true; return; }
+  const h = current.hints;
+  $('hint-section').hidden = !h.length;
+  for (const item of h) {
+    const line = document.createElement('div'); line.className = 'hintline';
+    const reason = document.createElement('span'); reason.textContent = item.reason;
+    line.append(button('第 '+item.frame+' 帧', () => setFrame(item.frame)), reason);
+    $('hints').append(line);
+  }
+}
+function save(status) {
+  if (!current) return;
+  const valid = x => Number.isInteger(x) && x>=0 && x<current.frames;
+  const events = edit.map(e => ({...e})).sort((a,b) => a.a-b.a);
+  const invalid = events.some((e,i) => !valid(e.a) || ('b' in e && (!valid(e.b) || e.b<=e.a)) || (i>0 && events[i-1].a===e.a));
+  if (invalid) { $('feedback').className='error'; $('feedback').textContent='请检查帧号和同一事件 a、b 的顺序。'; return; }
+  $('feedback').textContent = '';
+  const next = {...local,[current.id]:{status,events,notes:$('notes').value,method:'review_page'}};
+  try { localStorage.setItem(localKey,JSON.stringify(next)); }
+  catch (_) { $('feedback').textContent='本次修改已保留在页面内，请导出 JSON。'; }
+  local = next;
+  edit = events;
+  savedState = status;
+  $('state').textContent = stateText[status];
+  $('state').classList.toggle('pending',status === 'pending');
+  $('episode').options[Number($('episode').value)].textContent = current.id + ' · ' + stateText[status];
+  $('feedback').className='saved';
+  $('feedback').textContent ||= '已保存，请导出 JSON 写入标注文件。';
+  renderRows(); updateStats();
+}
+$('progress').addEventListener('input', event => setFrame(Number(event.target.value)));
+$('rate').addEventListener('change', () => { for (const cam of cameras) $(cam).playbackRate = Number($('rate').value); });
+for (const b of document.querySelectorAll('button[data-step]')) b.addEventListener('click', () => setFrame(frame+Number(b.dataset.step)));
+for (const cam of cameras) {
+  $(cam).addEventListener('error', () => {
+    if (!$(cam).getAttribute('src')) return;
+    $('media-errors').hidden = false;
+    $('media-errors').textContent = '视频读取失败。请从交付目录在浏览器中打开此 HTML。';
+  });
+}
+$('play').addEventListener('click', () => {
+  if (!current) return;
+  if (!primary.paused) { for (const cam of cameras) $(cam).pause(); return; }
+  const start = (frame+.1)/current.fps;
+  for (const cam of cameras) {
+    const v=$(cam);
+    if (v.readyState>=1) v.currentTime=start;
+    v.play().catch(() => {});
+  }
+});
+primary.addEventListener('play', () => { $('play').textContent='暂停'; });
+primary.addEventListener('pause', () => {
+  $('play').textContent='播放';
+  for (const cam of cameras.slice(1)) $(cam).pause();
+});
+primary.addEventListener('timeupdate', () => {
+  if (!current || primary.paused) return;
+  frame = Math.min(current.frames-1, Math.floor(primary.currentTime*current.fps+.001));
+  for (const cam of cameras.slice(1)) {
+    if ($(cam).readyState >= 2 && Math.abs($(cam).currentTime-primary.currentTime)>.14) $(cam).currentTime=primary.currentTime;
+  }
+  showPosition();
+});
+$('add').addEventListener('click', () => { if (!edit.some(e => e.a===frame)) edit.push({a:frame}); edit.sort((a,b)=>a.a-b.a); renderRows(); });
+$('save').addEventListener('click', () => save('labeled'));
+$('pending').addEventListener('click', () => save('pending'));
+$('hint-section').addEventListener('toggle', renderTicks);
+$('export').addEventListener('click', () => {
+  const episodes = data.episodes.map(item => {
+    const saved = roundEvents(item);
+    const {id,task,round,selector,layout,success,frames} = item;
+    const record = {id,task,round,selector,layout,success,frames,status:saved.status,method:saved.method,notes:saved.notes,events:saved.events || []};
+    if (!local[id] && item.evidence?.length) record.evidence=item.evidence;
+    return record;
+  });
+  const {rounds,frame_index_base,fps,review_method} = data;
+  const payload = {rounds,frame_index_base,fps,review_method,episodes};
+  const url=URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)+'\n'],{type:'application/json'}));
+  const link=document.createElement('a'); link.download='event_points_ab_r1_r2.json'; link.href=url; link.click(); setTimeout(()=>URL.revokeObjectURL(url),1000);
+});
+updateStats(); populate();
+</script>
+</body>
+</html>

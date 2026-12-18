@@ -1,0 +1,4501 @@
+[
+  {
+    "id": "clean1_make_kong_s0_l0",
+    "success": false,
+    "a": 164,
+    "b": 184,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 193,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l1",
+    "success": false,
+    "a": 210,
+    "b": null,
+    "count": 2,
+    "stable_start": 187,
+    "stable_end": 611,
+    "missing": [
+      10
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l10",
+    "success": false,
+    "a": 164,
+    "b": 184,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 192,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l11",
+    "success": false,
+    "a": 165,
+    "b": null,
+    "count": 2,
+    "stable_start": 142,
+    "stable_end": 611,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l12",
+    "success": true,
+    "a": 165,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 189,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l13",
+    "success": false,
+    "a": 166,
+    "b": null,
+    "count": 2,
+    "stable_start": 143,
+    "stable_end": 611,
+    "missing": [
+      6
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l14",
+    "success": false,
+    "a": 168,
+    "b": null,
+    "count": 2,
+    "stable_start": 145,
+    "stable_end": 611,
+    "missing": [
+      6
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l15",
+    "success": false,
+    "a": 163,
+    "b": null,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 611,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l16",
+    "success": false,
+    "a": 164,
+    "b": 202,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 207,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l17",
+    "success": false,
+    "a": 163,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 189,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l18",
+    "success": false,
+    "a": 164,
+    "b": null,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 611,
+    "missing": [
+      10
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l19",
+    "success": true,
+    "a": 165,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 188,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l2",
+    "success": true,
+    "a": 163,
+    "b": 185,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 193,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l20",
+    "success": true,
+    "a": 166,
+    "b": 181,
+    "count": 2,
+    "stable_start": 142,
+    "stable_end": 189,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l21",
+    "success": true,
+    "a": 164,
+    "b": 178,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 186,
+    "missing": [
+      12
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l22",
+    "success": true,
+    "a": 165,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 189,
+    "missing": [
+      10
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l23",
+    "success": false,
+    "a": 117,
+    "b": 459,
+    "count": 1,
+    "stable_start": 94,
+    "stable_end": 190,
+    "missing": [
+      5,
+      6
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l24",
+    "success": false,
+    "a": 116,
+    "b": null,
+    "count": 1,
+    "stable_start": 93,
+    "stable_end": 611,
+    "missing": [
+      11,
+      12
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l25",
+    "success": true,
+    "a": 166,
+    "b": 180,
+    "count": 2,
+    "stable_start": 142,
+    "stable_end": 188,
+    "missing": [
+      6
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l26",
+    "success": false,
+    "a": 116,
+    "b": null,
+    "count": 1,
+    "stable_start": 93,
+    "stable_end": 611,
+    "missing": [
+      10,
+      12
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l27",
+    "success": false,
+    "a": 166,
+    "b": 181,
+    "count": 2,
+    "stable_start": 143,
+    "stable_end": 190,
+    "missing": [
+      4
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l28",
+    "success": true,
+    "a": 165,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 188,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l29",
+    "success": false,
+    "a": 162,
+    "b": 184,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 193,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l3",
+    "success": false,
+    "a": 116,
+    "b": null,
+    "count": 1,
+    "stable_start": 93,
+    "stable_end": 611,
+    "missing": [
+      10,
+      11
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l30",
+    "success": false,
+    "a": 164,
+    "b": 182,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 189,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l31",
+    "success": false,
+    "a": 211,
+    "b": null,
+    "count": 2,
+    "stable_start": 188,
+    "stable_end": 611,
+    "missing": [
+      6
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l32",
+    "success": false,
+    "a": 163,
+    "b": null,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 611,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l33",
+    "success": true,
+    "a": 167,
+    "b": 182,
+    "count": 2,
+    "stable_start": 143,
+    "stable_end": 189,
+    "missing": [
+      4
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l34",
+    "success": false,
+    "a": 116,
+    "b": null,
+    "count": 1,
+    "stable_start": 93,
+    "stable_end": 611,
+    "missing": [
+      10,
+      12
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l35",
+    "success": false,
+    "a": 162,
+    "b": 185,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 192,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l36",
+    "success": false,
+    "a": 116,
+    "b": null,
+    "count": 1,
+    "stable_start": 93,
+    "stable_end": 611,
+    "missing": [
+      11,
+      12
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l37",
+    "success": false,
+    "a": 157,
+    "b": null,
+    "count": 2,
+    "stable_start": 134,
+    "stable_end": 611,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l38",
+    "success": false,
+    "a": 163,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 188,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l39",
+    "success": false,
+    "a": 162,
+    "b": 207,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 212,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l4",
+    "success": false,
+    "a": 162,
+    "b": 177,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 187,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l40",
+    "success": false,
+    "a": 163,
+    "b": null,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 611,
+    "missing": [
+      12
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l41",
+    "success": true,
+    "a": 167,
+    "b": 182,
+    "count": 2,
+    "stable_start": 143,
+    "stable_end": 189,
+    "missing": [
+      6
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l42",
+    "success": false,
+    "a": 164,
+    "b": 179,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 188,
+    "missing": [
+      4
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l43",
+    "success": false,
+    "a": 163,
+    "b": 190,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 197,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l44",
+    "success": false,
+    "a": 215,
+    "b": null,
+    "count": 2,
+    "stable_start": 192,
+    "stable_end": 611,
+    "missing": [
+      12
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l45",
+    "success": true,
+    "a": 165,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 189,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l46",
+    "success": false,
+    "a": 164,
+    "b": null,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 611,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l47",
+    "success": false,
+    "a": 163,
+    "b": 180,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 189,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l48",
+    "success": false,
+    "a": 164,
+    "b": 187,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 193,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l49",
+    "success": false,
+    "a": 162,
+    "b": null,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 611,
+    "missing": [
+      12
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l5",
+    "success": true,
+    "a": 165,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 188,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l50",
+    "success": false,
+    "a": 161,
+    "b": 181,
+    "count": 2,
+    "stable_start": 138,
+    "stable_end": 191,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l51",
+    "success": false,
+    "a": 163,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 189,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l52",
+    "success": true,
+    "a": 164,
+    "b": 192,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 193,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l53",
+    "success": true,
+    "a": 165,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 189,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l54",
+    "success": false,
+    "a": 162,
+    "b": 187,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 195,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l55",
+    "success": true,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 188,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l56",
+    "success": false,
+    "a": 164,
+    "b": 187,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 196,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l57",
+    "success": true,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 189,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l58",
+    "success": true,
+    "a": 164,
+    "b": 189,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 199,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l59",
+    "success": false,
+    "a": 164,
+    "b": null,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 611,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l6",
+    "success": true,
+    "a": 165,
+    "b": 180,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 189,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l60",
+    "success": true,
+    "a": 162,
+    "b": 184,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 192,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l61",
+    "success": false,
+    "a": 162,
+    "b": null,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 611,
+    "missing": [
+      5
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l62",
+    "success": false,
+    "a": 116,
+    "b": null,
+    "count": 1,
+    "stable_start": 93,
+    "stable_end": 611,
+    "missing": [
+      10,
+      11
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l63",
+    "success": false,
+    "a": 165,
+    "b": 188,
+    "count": 2,
+    "stable_start": 142,
+    "stable_end": 199,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l64",
+    "success": false,
+    "a": 212,
+    "b": null,
+    "count": 2,
+    "stable_start": 189,
+    "stable_end": 611,
+    "missing": [
+      11
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l7",
+    "success": true,
+    "a": 163,
+    "b": 184,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 193,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l8",
+    "success": false,
+    "a": 163,
+    "b": 184,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 192,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s0_l9",
+    "success": true,
+    "a": 164,
+    "b": 179,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 187,
+    "missing": [
+      4
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l0",
+    "success": true,
+    "a": 164,
+    "b": 186,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 194,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l1",
+    "success": false,
+    "a": 215,
+    "b": null,
+    "count": 2,
+    "stable_start": 192,
+    "stable_end": 611,
+    "missing": [
+      10
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l10",
+    "success": true,
+    "a": 162,
+    "b": 186,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 194,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l11",
+    "success": false,
+    "a": 164,
+    "b": 185,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 193,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l12",
+    "success": true,
+    "a": 163,
+    "b": 181,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 190,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l13",
+    "success": false,
+    "a": 211,
+    "b": null,
+    "count": 2,
+    "stable_start": 188,
+    "stable_end": 611,
+    "missing": [
+      5
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l14",
+    "success": true,
+    "a": 166,
+    "b": 179,
+    "count": 2,
+    "stable_start": 142,
+    "stable_end": 187,
+    "missing": [
+      4
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l15",
+    "success": false,
+    "a": 164,
+    "b": 187,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 195,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l16",
+    "success": false,
+    "a": 164,
+    "b": 182,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 189,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l17",
+    "success": false,
+    "a": 175,
+    "b": null,
+    "count": 2,
+    "stable_start": 152,
+    "stable_end": 611,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l18",
+    "success": false,
+    "a": 211,
+    "b": null,
+    "count": 2,
+    "stable_start": 188,
+    "stable_end": 611,
+    "missing": [
+      10
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l19",
+    "success": false,
+    "a": 165,
+    "b": 181,
+    "count": 2,
+    "stable_start": 142,
+    "stable_end": 188,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l2",
+    "success": false,
+    "a": 164,
+    "b": null,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 611,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l20",
+    "success": true,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 189,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l21",
+    "success": false,
+    "a": 116,
+    "b": null,
+    "count": 1,
+    "stable_start": 93,
+    "stable_end": 611,
+    "missing": [
+      10,
+      12
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l22",
+    "success": false,
+    "a": 165,
+    "b": null,
+    "count": 2,
+    "stable_start": 142,
+    "stable_end": 611,
+    "missing": [
+      12
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l23",
+    "success": false,
+    "a": 165,
+    "b": 181,
+    "count": 2,
+    "stable_start": 142,
+    "stable_end": 189,
+    "missing": [
+      4
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l24",
+    "success": false,
+    "a": 163,
+    "b": 177,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 185,
+    "missing": [
+      10
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l25",
+    "success": false,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 190,
+    "missing": [
+      6
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l26",
+    "success": false,
+    "a": 211,
+    "b": null,
+    "count": 2,
+    "stable_start": 188,
+    "stable_end": 611,
+    "missing": [
+      10
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l27",
+    "success": true,
+    "a": 165,
+    "b": 180,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 188,
+    "missing": [
+      5
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l28",
+    "success": true,
+    "a": 165,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 190,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l29",
+    "success": false,
+    "a": 162,
+    "b": null,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 611,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l30",
+    "success": true,
+    "a": 165,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 189,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l31",
+    "success": true,
+    "a": 164,
+    "b": 179,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 187,
+    "missing": [
+      5
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l32",
+    "success": false,
+    "a": 164,
+    "b": null,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 611,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l33",
+    "success": false,
+    "a": 135,
+    "b": null,
+    "count": 1,
+    "stable_start": 111,
+    "stable_end": 611,
+    "missing": [
+      5,
+      6
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l34",
+    "success": false,
+    "a": 115,
+    "b": null,
+    "count": 1,
+    "stable_start": 92,
+    "stable_end": 611,
+    "missing": [
+      10,
+      11
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l35",
+    "success": true,
+    "a": 163,
+    "b": 185,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 193,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l36",
+    "success": false,
+    "a": 117,
+    "b": null,
+    "count": 1,
+    "stable_start": 94,
+    "stable_end": 611,
+    "missing": [
+      11,
+      12
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l37",
+    "success": false,
+    "a": 163,
+    "b": null,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 611,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l38",
+    "success": true,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 188,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l39",
+    "success": true,
+    "a": 165,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 188,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l4",
+    "success": true,
+    "a": 165,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 190,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l40",
+    "success": false,
+    "a": 239,
+    "b": null,
+    "count": 1,
+    "stable_start": 215,
+    "stable_end": 611,
+    "missing": [
+      11,
+      12
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l41",
+    "success": false,
+    "a": 210,
+    "b": null,
+    "count": 2,
+    "stable_start": 187,
+    "stable_end": 611,
+    "missing": [
+      5
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l42",
+    "success": false,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 188,
+    "missing": [
+      6
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l43",
+    "success": false,
+    "a": 165,
+    "b": 187,
+    "count": 2,
+    "stable_start": 142,
+    "stable_end": 197,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l44",
+    "success": true,
+    "a": 169,
+    "b": 179,
+    "count": 2,
+    "stable_start": 145,
+    "stable_end": 187,
+    "missing": [
+      11
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l45",
+    "success": false,
+    "a": 163,
+    "b": 180,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 188,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l46",
+    "success": false,
+    "a": 163,
+    "b": 185,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 193,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l47",
+    "success": true,
+    "a": 164,
+    "b": 180,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 189,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l48",
+    "success": false,
+    "a": 164,
+    "b": 189,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 196,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l49",
+    "success": true,
+    "a": 165,
+    "b": 178,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 186,
+    "missing": [
+      12
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l5",
+    "success": false,
+    "a": 165,
+    "b": null,
+    "count": 2,
+    "stable_start": 142,
+    "stable_end": 611,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l50",
+    "success": false,
+    "a": 162,
+    "b": null,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 611,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l51",
+    "success": true,
+    "a": 164,
+    "b": 182,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 189,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l52",
+    "success": false,
+    "a": 163,
+    "b": null,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 611,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l53",
+    "success": true,
+    "a": 164,
+    "b": 210,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 216,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l54",
+    "success": true,
+    "a": 158,
+    "b": 180,
+    "count": 2,
+    "stable_start": 135,
+    "stable_end": 190,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l55",
+    "success": false,
+    "a": 163,
+    "b": 213,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 219,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l56",
+    "success": false,
+    "a": 162,
+    "b": null,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 611,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l57",
+    "success": true,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 189,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l58",
+    "success": false,
+    "a": 163,
+    "b": 186,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 196,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l59",
+    "success": true,
+    "a": 163,
+    "b": 187,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 196,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l6",
+    "success": true,
+    "a": 162,
+    "b": 177,
+    "count": 2,
+    "stable_start": 138,
+    "stable_end": 185,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l60",
+    "success": false,
+    "a": 163,
+    "b": 184,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 193,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l61",
+    "success": true,
+    "a": 162,
+    "b": 181,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 189,
+    "missing": [
+      4
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l63",
+    "success": false,
+    "a": 217,
+    "b": null,
+    "count": 2,
+    "stable_start": 194,
+    "stable_end": 611,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l64",
+    "success": false,
+    "a": 211,
+    "b": null,
+    "count": 2,
+    "stable_start": 188,
+    "stable_end": 611,
+    "missing": [
+      10
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l7",
+    "success": false,
+    "a": 162,
+    "b": null,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 611,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l8",
+    "success": false,
+    "a": 162,
+    "b": 188,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 196,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s1_l9",
+    "success": false,
+    "a": 165,
+    "b": 180,
+    "count": 2,
+    "stable_start": 142,
+    "stable_end": 187,
+    "missing": [
+      4
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l0",
+    "success": false,
+    "a": 161,
+    "b": null,
+    "count": 2,
+    "stable_start": 138,
+    "stable_end": 611,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l1",
+    "success": false,
+    "a": 212,
+    "b": null,
+    "count": 2,
+    "stable_start": 189,
+    "stable_end": 611,
+    "missing": [
+      11
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l10",
+    "success": false,
+    "a": 164,
+    "b": 187,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 195,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l11",
+    "success": false,
+    "a": 163,
+    "b": 196,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 202,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l12",
+    "success": false,
+    "a": 163,
+    "b": 179,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 187,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l13",
+    "success": false,
+    "a": 208,
+    "b": 219,
+    "count": 2,
+    "stable_start": 185,
+    "stable_end": 226,
+    "missing": [
+      4
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l14",
+    "success": true,
+    "a": 168,
+    "b": 181,
+    "count": 2,
+    "stable_start": 144,
+    "stable_end": 189,
+    "missing": [
+      4
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l15",
+    "success": false,
+    "a": 163,
+    "b": null,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 611,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l16",
+    "success": true,
+    "a": 164,
+    "b": 179,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 188,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l17",
+    "success": false,
+    "a": 159,
+    "b": 175,
+    "count": 2,
+    "stable_start": 136,
+    "stable_end": 184,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l19",
+    "success": false,
+    "a": 181,
+    "b": null,
+    "count": 2,
+    "stable_start": 157,
+    "stable_end": 611,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l2",
+    "success": false,
+    "a": 162,
+    "b": 184,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 192,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l20",
+    "success": true,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 189,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l21",
+    "success": false,
+    "a": 211,
+    "b": null,
+    "count": 2,
+    "stable_start": 188,
+    "stable_end": 611,
+    "missing": [
+      12
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l22",
+    "success": false,
+    "a": 117,
+    "b": null,
+    "count": 1,
+    "stable_start": 94,
+    "stable_end": 611,
+    "missing": [
+      11,
+      12
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l23",
+    "success": true,
+    "a": 168,
+    "b": 181,
+    "count": 2,
+    "stable_start": 144,
+    "stable_end": 189,
+    "missing": [
+      6
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l25",
+    "success": false,
+    "a": 210,
+    "b": null,
+    "count": 2,
+    "stable_start": 187,
+    "stable_end": 611,
+    "missing": [
+      4
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l26",
+    "success": false,
+    "a": 116,
+    "b": null,
+    "count": 1,
+    "stable_start": 93,
+    "stable_end": 611,
+    "missing": [
+      11,
+      12
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l27",
+    "success": true,
+    "a": 165,
+    "b": 180,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 188,
+    "missing": [
+      5
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l28",
+    "success": false,
+    "a": 164,
+    "b": null,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 611,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l29",
+    "success": false,
+    "a": 161,
+    "b": null,
+    "count": 2,
+    "stable_start": 138,
+    "stable_end": 611,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l30",
+    "success": true,
+    "a": 165,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 190,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l31",
+    "success": false,
+    "a": 181,
+    "b": 188,
+    "count": 2,
+    "stable_start": 157,
+    "stable_end": 196,
+    "missing": [
+      4
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l32",
+    "success": false,
+    "a": 239,
+    "b": null,
+    "count": 1,
+    "stable_start": 215,
+    "stable_end": 611,
+    "missing": [
+      7,
+      9
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l33",
+    "success": true,
+    "a": 166,
+    "b": 180,
+    "count": 2,
+    "stable_start": 142,
+    "stable_end": 188,
+    "missing": [
+      6
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l34",
+    "success": false,
+    "a": 211,
+    "b": null,
+    "count": 2,
+    "stable_start": 188,
+    "stable_end": 611,
+    "missing": [
+      11
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l35",
+    "success": true,
+    "a": 164,
+    "b": 186,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 195,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l36",
+    "success": false,
+    "a": 211,
+    "b": null,
+    "count": 2,
+    "stable_start": 188,
+    "stable_end": 611,
+    "missing": [
+      11
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l37",
+    "success": true,
+    "a": 163,
+    "b": 184,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 194,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l38",
+    "success": true,
+    "a": 165,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 190,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l39",
+    "success": true,
+    "a": 163,
+    "b": 181,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 188,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l4",
+    "success": true,
+    "a": 165,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 189,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l40",
+    "success": false,
+    "a": 184,
+    "b": null,
+    "count": 1,
+    "stable_start": 160,
+    "stable_end": 611,
+    "missing": [
+      10,
+      11
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l41",
+    "success": false,
+    "a": 129,
+    "b": null,
+    "count": 1,
+    "stable_start": 105,
+    "stable_end": 611,
+    "missing": [
+      4,
+      5
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l42",
+    "success": true,
+    "a": 161,
+    "b": 178,
+    "count": 2,
+    "stable_start": 138,
+    "stable_end": 187,
+    "missing": [
+      4
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l43",
+    "success": false,
+    "a": 164,
+    "b": null,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 611,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l44",
+    "success": false,
+    "a": 164,
+    "b": null,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 611,
+    "missing": [
+      12
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l45",
+    "success": true,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 190,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l46",
+    "success": false,
+    "a": 163,
+    "b": 184,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 192,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l47",
+    "success": true,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 189,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l48",
+    "success": false,
+    "a": 163,
+    "b": 371,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 376,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l5",
+    "success": true,
+    "a": 165,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 190,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l50",
+    "success": false,
+    "a": 160,
+    "b": 185,
+    "count": 2,
+    "stable_start": 137,
+    "stable_end": 192,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l51",
+    "success": false,
+    "a": 163,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 190,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l52",
+    "success": false,
+    "a": 164,
+    "b": null,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 611,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l53",
+    "success": false,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 190,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l54",
+    "success": false,
+    "a": 163,
+    "b": 185,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 193,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l55",
+    "success": true,
+    "a": 162,
+    "b": 180,
+    "count": 2,
+    "stable_start": 138,
+    "stable_end": 191,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l56",
+    "success": false,
+    "a": 162,
+    "b": 185,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 191,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l57",
+    "success": false,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 189,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l58",
+    "success": false,
+    "a": 163,
+    "b": 187,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 195,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l59",
+    "success": false,
+    "a": 162,
+    "b": null,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 611,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l6",
+    "success": true,
+    "a": 165,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 188,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l60",
+    "success": true,
+    "a": 164,
+    "b": 187,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 194,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l61",
+    "success": false,
+    "a": 119,
+    "b": 134,
+    "count": 1,
+    "stable_start": 96,
+    "stable_end": 141,
+    "missing": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l62",
+    "success": false,
+    "a": 161,
+    "b": null,
+    "count": 2,
+    "stable_start": 138,
+    "stable_end": 611,
+    "missing": [
+      12
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l63",
+    "success": false,
+    "a": 164,
+    "b": null,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 193,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l64",
+    "success": true,
+    "a": 162,
+    "b": 179,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 187,
+    "missing": [
+      11
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l7",
+    "success": false,
+    "a": 162,
+    "b": 185,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 194,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l8",
+    "success": false,
+    "a": 163,
+    "b": 188,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 195,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean1_make_kong_s2_l9",
+    "success": true,
+    "a": 165,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 189,
+    "missing": [
+      6
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l0",
+    "success": false,
+    "a": 162,
+    "b": null,
+    "count": 1,
+    "stable_start": 139,
+    "stable_end": 551,
+    "missing": [
+      7,
+      9
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l1",
+    "success": false,
+    "a": 163,
+    "b": null,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 611,
+    "missing": [
+      12
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l10",
+    "success": false,
+    "a": 214,
+    "b": null,
+    "count": 2,
+    "stable_start": 191,
+    "stable_end": 611,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l11",
+    "success": true,
+    "a": 162,
+    "b": 184,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 193,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l12",
+    "success": true,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 190,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l14",
+    "success": true,
+    "a": 165,
+    "b": 180,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 189,
+    "missing": [
+      6
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l15",
+    "success": false,
+    "a": 162,
+    "b": 186,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 194,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l16",
+    "success": true,
+    "a": 165,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 188,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l17",
+    "success": true,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 190,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l18",
+    "success": false,
+    "a": 117,
+    "b": null,
+    "count": 1,
+    "stable_start": 94,
+    "stable_end": 611,
+    "missing": [
+      10,
+      12
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l19",
+    "success": false,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 190,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l2",
+    "success": false,
+    "a": 164,
+    "b": 183,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 193,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l20",
+    "success": true,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 189,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l21",
+    "success": false,
+    "a": 217,
+    "b": null,
+    "count": 2,
+    "stable_start": 194,
+    "stable_end": 611,
+    "missing": [
+      10
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l22",
+    "success": false,
+    "a": 203,
+    "b": null,
+    "count": 2,
+    "stable_start": 180,
+    "stable_end": 611,
+    "missing": [
+      10
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l23",
+    "success": true,
+    "a": 164,
+    "b": 183,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 192,
+    "missing": [
+      6
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l24",
+    "success": false,
+    "a": 118,
+    "b": null,
+    "count": 1,
+    "stable_start": 95,
+    "stable_end": 611,
+    "missing": [
+      11,
+      12
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l25",
+    "success": true,
+    "a": 166,
+    "b": 181,
+    "count": 2,
+    "stable_start": 142,
+    "stable_end": 189,
+    "missing": [
+      6
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l26",
+    "success": false,
+    "a": 163,
+    "b": null,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 611,
+    "missing": [
+      12
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l27",
+    "success": true,
+    "a": 166,
+    "b": 183,
+    "count": 2,
+    "stable_start": 142,
+    "stable_end": 191,
+    "missing": [
+      4
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l28",
+    "success": false,
+    "a": 163,
+    "b": null,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 611,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l29",
+    "success": false,
+    "a": 163,
+    "b": 187,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 193,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l3",
+    "success": false,
+    "a": 116,
+    "b": 180,
+    "count": 1,
+    "stable_start": 93,
+    "stable_end": 158,
+    "missing": [
+      10,
+      11
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l30",
+    "success": true,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 189,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l31",
+    "success": false,
+    "a": 166,
+    "b": 180,
+    "count": 2,
+    "stable_start": 143,
+    "stable_end": 189,
+    "missing": [
+      4
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l32",
+    "success": true,
+    "a": 163,
+    "b": 184,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 192,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l33",
+    "success": false,
+    "a": 117,
+    "b": null,
+    "count": 1,
+    "stable_start": 94,
+    "stable_end": 194,
+    "missing": [
+      4,
+      5
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l34",
+    "success": false,
+    "a": 217,
+    "b": null,
+    "count": 2,
+    "stable_start": 194,
+    "stable_end": 611,
+    "missing": [
+      12
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l35",
+    "success": false,
+    "a": 163,
+    "b": 186,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 195,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l36",
+    "success": false,
+    "a": 163,
+    "b": null,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 611,
+    "missing": [
+      11
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l37",
+    "success": false,
+    "a": 162,
+    "b": null,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 611,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l38",
+    "success": false,
+    "a": 163,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 190,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l39",
+    "success": false,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 188,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l4",
+    "success": false,
+    "a": 163,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 190,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l40",
+    "success": false,
+    "a": 164,
+    "b": null,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 611,
+    "missing": [
+      12
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l41",
+    "success": false,
+    "a": 166,
+    "b": 181,
+    "count": 2,
+    "stable_start": 143,
+    "stable_end": 189,
+    "missing": [
+      6
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l42",
+    "success": true,
+    "a": 163,
+    "b": 178,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 186,
+    "missing": [
+      4
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l43",
+    "success": true,
+    "a": 163,
+    "b": 189,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 197,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l44",
+    "success": false,
+    "a": 116,
+    "b": null,
+    "count": 1,
+    "stable_start": 93,
+    "stable_end": 611,
+    "missing": [
+      11,
+      12
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l45",
+    "success": false,
+    "a": 163,
+    "b": 180,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 188,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l46",
+    "success": false,
+    "a": 164,
+    "b": 184,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 194,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l47",
+    "success": true,
+    "a": 160,
+    "b": 176,
+    "count": 2,
+    "stable_start": 136,
+    "stable_end": 186,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l48",
+    "success": false,
+    "a": 162,
+    "b": null,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 611,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l5",
+    "success": false,
+    "a": 161,
+    "b": 180,
+    "count": 2,
+    "stable_start": 138,
+    "stable_end": 188,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l50",
+    "success": true,
+    "a": 163,
+    "b": 185,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 193,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l51",
+    "success": true,
+    "a": 166,
+    "b": 181,
+    "count": 2,
+    "stable_start": 142,
+    "stable_end": 190,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l52",
+    "success": false,
+    "a": 164,
+    "b": 184,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 193,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l54",
+    "success": false,
+    "a": 162,
+    "b": null,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 611,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l55",
+    "success": false,
+    "a": 163,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 188,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l56",
+    "success": false,
+    "a": 166,
+    "b": null,
+    "count": 2,
+    "stable_start": 143,
+    "stable_end": 611,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l57",
+    "success": false,
+    "a": 163,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 189,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l58",
+    "success": true,
+    "a": 163,
+    "b": 184,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 194,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l59",
+    "success": false,
+    "a": 164,
+    "b": 186,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 194,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l6",
+    "success": true,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 190,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l60",
+    "success": false,
+    "a": 164,
+    "b": 186,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 196,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l61",
+    "success": true,
+    "a": 166,
+    "b": 181,
+    "count": 2,
+    "stable_start": 142,
+    "stable_end": 189,
+    "missing": [
+      5
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l62",
+    "success": false,
+    "a": 185,
+    "b": null,
+    "count": 2,
+    "stable_start": 161,
+    "stable_end": 611,
+    "missing": [
+      10
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l63",
+    "success": false,
+    "a": 164,
+    "b": null,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 611,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l7",
+    "success": false,
+    "a": 165,
+    "b": 187,
+    "count": 2,
+    "stable_start": 142,
+    "stable_end": 196,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l8",
+    "success": false,
+    "a": 163,
+    "b": 187,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 195,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s0_l9",
+    "success": false,
+    "a": 165,
+    "b": 180,
+    "count": 2,
+    "stable_start": 142,
+    "stable_end": 189,
+    "missing": [
+      4
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l0",
+    "success": false,
+    "a": 164,
+    "b": null,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 611,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l1",
+    "success": false,
+    "a": 219,
+    "b": 417,
+    "count": 2,
+    "stable_start": 196,
+    "stable_end": 424,
+    "missing": [
+      10
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l10",
+    "success": false,
+    "a": 163,
+    "b": 186,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 194,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l11",
+    "success": true,
+    "a": 164,
+    "b": 185,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 194,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l12",
+    "success": true,
+    "a": 163,
+    "b": 197,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 202,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l13",
+    "success": true,
+    "a": 161,
+    "b": 181,
+    "count": 2,
+    "stable_start": 138,
+    "stable_end": 189,
+    "missing": [
+      4
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l14",
+    "success": false,
+    "a": 207,
+    "b": null,
+    "count": 2,
+    "stable_start": 184,
+    "stable_end": 611,
+    "missing": [
+      5
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l15",
+    "success": true,
+    "a": 164,
+    "b": 193,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 204,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l16",
+    "success": true,
+    "a": 165,
+    "b": 182,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 188,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l17",
+    "success": true,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 189,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l18",
+    "success": false,
+    "a": 112,
+    "b": null,
+    "count": 1,
+    "stable_start": 89,
+    "stable_end": 611,
+    "missing": [
+      10,
+      11
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l19",
+    "success": true,
+    "a": 165,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 190,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l2",
+    "success": false,
+    "a": 164,
+    "b": null,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 611,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l20",
+    "success": true,
+    "a": 165,
+    "b": 215,
+    "count": 2,
+    "stable_start": 142,
+    "stable_end": 220,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l21",
+    "success": false,
+    "a": 202,
+    "b": null,
+    "count": 2,
+    "stable_start": 179,
+    "stable_end": 611,
+    "missing": [
+      10
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l22",
+    "success": false,
+    "a": 162,
+    "b": null,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 611,
+    "missing": [
+      12
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l23",
+    "success": false,
+    "a": 166,
+    "b": 181,
+    "count": 2,
+    "stable_start": 143,
+    "stable_end": 189,
+    "missing": [
+      4
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l24",
+    "success": false,
+    "a": 212,
+    "b": null,
+    "count": 2,
+    "stable_start": 189,
+    "stable_end": 611,
+    "missing": [
+      12
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l25",
+    "success": true,
+    "a": 166,
+    "b": 181,
+    "count": 2,
+    "stable_start": 142,
+    "stable_end": 190,
+    "missing": [
+      6
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l26",
+    "success": false,
+    "a": 162,
+    "b": 344,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 354,
+    "missing": [
+      12
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l27",
+    "success": false,
+    "a": 181,
+    "b": null,
+    "count": 2,
+    "stable_start": 157,
+    "stable_end": 611,
+    "missing": [
+      5
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l28",
+    "success": true,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 188,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l29",
+    "success": false,
+    "a": 163,
+    "b": null,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 611,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l3",
+    "success": false,
+    "a": 116,
+    "b": null,
+    "count": 1,
+    "stable_start": 93,
+    "stable_end": 611,
+    "missing": [
+      10,
+      12
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l30",
+    "success": true,
+    "a": 166,
+    "b": 181,
+    "count": 2,
+    "stable_start": 142,
+    "stable_end": 189,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l31",
+    "success": false,
+    "a": 162,
+    "b": 184,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 192,
+    "missing": [
+      5
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l32",
+    "success": false,
+    "a": 163,
+    "b": null,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 611,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l33",
+    "success": false,
+    "a": 165,
+    "b": 180,
+    "count": 2,
+    "stable_start": 142,
+    "stable_end": 187,
+    "missing": [
+      6
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l34",
+    "success": false,
+    "a": 212,
+    "b": null,
+    "count": 2,
+    "stable_start": 189,
+    "stable_end": 611,
+    "missing": [
+      10
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l35",
+    "success": false,
+    "a": 162,
+    "b": null,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 611,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l36",
+    "success": false,
+    "a": 116,
+    "b": null,
+    "count": 1,
+    "stable_start": 93,
+    "stable_end": 611,
+    "missing": [
+      11,
+      12
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l37",
+    "success": false,
+    "a": 164,
+    "b": null,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 611,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l38",
+    "success": false,
+    "a": 162,
+    "b": 181,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 189,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l39",
+    "success": false,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 189,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l4",
+    "success": true,
+    "a": 165,
+    "b": 180,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 188,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l40",
+    "success": false,
+    "a": 219,
+    "b": null,
+    "count": 2,
+    "stable_start": 196,
+    "stable_end": 611,
+    "missing": [
+      11
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l41",
+    "success": false,
+    "a": 213,
+    "b": null,
+    "count": 1,
+    "stable_start": 190,
+    "stable_end": 611,
+    "missing": [
+      4,
+      5
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l42",
+    "success": false,
+    "a": 208,
+    "b": null,
+    "count": 2,
+    "stable_start": 185,
+    "stable_end": 611,
+    "missing": [
+      5
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l43",
+    "success": false,
+    "a": 163,
+    "b": 185,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 194,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l45",
+    "success": false,
+    "a": 162,
+    "b": null,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 611,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l46",
+    "success": false,
+    "a": 163,
+    "b": 187,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 194,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l47",
+    "success": true,
+    "a": 165,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 189,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l48",
+    "success": false,
+    "a": 164,
+    "b": null,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 611,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l49",
+    "success": false,
+    "a": 211,
+    "b": null,
+    "count": 2,
+    "stable_start": 188,
+    "stable_end": 611,
+    "missing": [
+      10
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l5",
+    "success": true,
+    "a": 165,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 189,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l50",
+    "success": true,
+    "a": 162,
+    "b": 188,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 198,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l51",
+    "success": false,
+    "a": 115,
+    "b": null,
+    "count": 1,
+    "stable_start": 92,
+    "stable_end": 611,
+    "missing": [
+      2,
+      3
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l52",
+    "success": false,
+    "a": 162,
+    "b": 189,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 200,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l53",
+    "success": true,
+    "a": 166,
+    "b": 181,
+    "count": 2,
+    "stable_start": 142,
+    "stable_end": 188,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l54",
+    "success": false,
+    "a": 163,
+    "b": 186,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 193,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l55",
+    "success": false,
+    "a": 164,
+    "b": 180,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 188,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l56",
+    "success": false,
+    "a": 162,
+    "b": 186,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 194,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l57",
+    "success": true,
+    "a": 165,
+    "b": 182,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 191,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l58",
+    "success": false,
+    "a": 163,
+    "b": 185,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 193,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l59",
+    "success": false,
+    "a": 216,
+    "b": null,
+    "count": 2,
+    "stable_start": 193,
+    "stable_end": 611,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l6",
+    "success": true,
+    "a": 165,
+    "b": 180,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 188,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l60",
+    "success": false,
+    "a": 162,
+    "b": 188,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 195,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l61",
+    "success": false,
+    "a": 211,
+    "b": null,
+    "count": 1,
+    "stable_start": 188,
+    "stable_end": 611,
+    "missing": [
+      5,
+      6
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l62",
+    "success": false,
+    "a": 163,
+    "b": null,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 354,
+    "missing": [
+      11
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l63",
+    "success": false,
+    "a": 163,
+    "b": 187,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 194,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l64",
+    "success": false,
+    "a": 211,
+    "b": null,
+    "count": 2,
+    "stable_start": 188,
+    "stable_end": 611,
+    "missing": [
+      10
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l7",
+    "success": true,
+    "a": 163,
+    "b": 185,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 193,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l8",
+    "success": false,
+    "a": 164,
+    "b": null,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 611,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s1_l9",
+    "success": false,
+    "a": 163,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 188,
+    "missing": [
+      4
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l0",
+    "success": false,
+    "a": 163,
+    "b": null,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 611,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l1",
+    "success": false,
+    "a": 219,
+    "b": null,
+    "count": 2,
+    "stable_start": 196,
+    "stable_end": 611,
+    "missing": [
+      11
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l10",
+    "success": true,
+    "a": 163,
+    "b": 184,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 192,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l11",
+    "success": true,
+    "a": 164,
+    "b": 186,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 194,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l12",
+    "success": false,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 189,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l13",
+    "success": true,
+    "a": 163,
+    "b": 181,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 189,
+    "missing": [
+      4
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l14",
+    "success": false,
+    "a": 207,
+    "b": null,
+    "count": 1,
+    "stable_start": 184,
+    "stable_end": 611,
+    "missing": [
+      5,
+      6
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l15",
+    "success": false,
+    "a": 163,
+    "b": 187,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 196,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l16",
+    "success": true,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 189,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l17",
+    "success": true,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 189,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l19",
+    "success": false,
+    "a": 163,
+    "b": 179,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 187,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l2",
+    "success": false,
+    "a": 163,
+    "b": 185,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 193,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l20",
+    "success": false,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 190,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l21",
+    "success": false,
+    "a": 166,
+    "b": null,
+    "count": 2,
+    "stable_start": 143,
+    "stable_end": 611,
+    "missing": [
+      11
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l22",
+    "success": false,
+    "a": 164,
+    "b": null,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 611,
+    "missing": [
+      11
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l23",
+    "success": true,
+    "a": 168,
+    "b": 181,
+    "count": 2,
+    "stable_start": 144,
+    "stable_end": 189,
+    "missing": [
+      6
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l25",
+    "success": true,
+    "a": 160,
+    "b": 175,
+    "count": 2,
+    "stable_start": 137,
+    "stable_end": 183,
+    "missing": [
+      5
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l27",
+    "success": false,
+    "a": 163,
+    "b": 179,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 187,
+    "missing": [
+      5
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l28",
+    "success": false,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 189,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l29",
+    "success": false,
+    "a": 163,
+    "b": 186,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 194,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l30",
+    "success": true,
+    "a": 164,
+    "b": 182,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 189,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l31",
+    "success": false,
+    "a": 168,
+    "b": null,
+    "count": 1,
+    "stable_start": 145,
+    "stable_end": 611,
+    "missing": [
+      5,
+      6
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l32",
+    "success": false,
+    "a": 163,
+    "b": null,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 611,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l33",
+    "success": false,
+    "a": 211,
+    "b": null,
+    "count": 2,
+    "stable_start": 188,
+    "stable_end": 611,
+    "missing": [
+      4
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l35",
+    "success": false,
+    "a": 164,
+    "b": 187,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 195,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l37",
+    "success": false,
+    "a": 162,
+    "b": null,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 611,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l38",
+    "success": false,
+    "a": 160,
+    "b": 177,
+    "count": 2,
+    "stable_start": 137,
+    "stable_end": 186,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l39",
+    "success": true,
+    "a": 165,
+    "b": 180,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 188,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l4",
+    "success": true,
+    "a": 165,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 189,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l40",
+    "success": true,
+    "a": 111,
+    "b": 172,
+    "count": 1,
+    "stable_start": 88,
+    "stable_end": 146,
+    "missing": [
+      10,
+      12
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l41",
+    "success": false,
+    "a": 162,
+    "b": null,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 611,
+    "missing": [
+      4
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l42",
+    "success": true,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 189,
+    "missing": [
+      4
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l43",
+    "success": false,
+    "a": 162,
+    "b": 186,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 193,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l44",
+    "success": true,
+    "a": 199,
+    "b": 205,
+    "count": 2,
+    "stable_start": 176,
+    "stable_end": 212,
+    "missing": [
+      12
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l45",
+    "success": true,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 189,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l46",
+    "success": true,
+    "a": 164,
+    "b": 187,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 195,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l47",
+    "success": true,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 189,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l48",
+    "success": true,
+    "a": 164,
+    "b": 184,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 194,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l49",
+    "success": false,
+    "a": 158,
+    "b": null,
+    "count": 2,
+    "stable_start": 135,
+    "stable_end": 611,
+    "missing": [
+      10
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l5",
+    "success": true,
+    "a": 163,
+    "b": 181,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 189,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l50",
+    "success": false,
+    "a": 163,
+    "b": null,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 611,
+    "missing": [
+      7
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l51",
+    "success": false,
+    "a": 163,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 188,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l52",
+    "success": true,
+    "a": 164,
+    "b": 185,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 196,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l53",
+    "success": true,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 190,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l54",
+    "success": false,
+    "a": 162,
+    "b": null,
+    "count": 2,
+    "stable_start": 139,
+    "stable_end": 611,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l55",
+    "success": false,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 189,
+    "missing": [
+      3
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l56",
+    "success": false,
+    "a": 163,
+    "b": 186,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 195,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l57",
+    "success": true,
+    "a": 166,
+    "b": 181,
+    "count": 2,
+    "stable_start": 142,
+    "stable_end": 189,
+    "missing": [
+      1
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l58",
+    "success": false,
+    "a": 163,
+    "b": 186,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 194,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l59",
+    "success": false,
+    "a": 220,
+    "b": null,
+    "count": 2,
+    "stable_start": 197,
+    "stable_end": 611,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l6",
+    "success": true,
+    "a": 164,
+    "b": 181,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 188,
+    "missing": [
+      2
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l60",
+    "success": false,
+    "a": 163,
+    "b": null,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 611,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l61",
+    "success": false,
+    "a": 214,
+    "b": null,
+    "count": 1,
+    "stable_start": 191,
+    "stable_end": 611,
+    "missing": [
+      5,
+      6
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l62",
+    "success": true,
+    "a": 164,
+    "b": 179,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 187,
+    "missing": [
+      12
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l63",
+    "success": false,
+    "a": 160,
+    "b": null,
+    "count": 1,
+    "stable_start": 137,
+    "stable_end": 308,
+    "missing": [
+      7,
+      9
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l7",
+    "success": true,
+    "a": 164,
+    "b": 185,
+    "count": 2,
+    "stable_start": 141,
+    "stable_end": 194,
+    "missing": [
+      9
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l8",
+    "success": true,
+    "a": 163,
+    "b": 185,
+    "count": 2,
+    "stable_start": 140,
+    "stable_end": 195,
+    "missing": [
+      8
+    ]
+  },
+  {
+    "id": "clean2_make_kong_s2_l9",
+    "success": false,
+    "a": 210,
+    "b": null,
+    "count": 2,
+    "stable_start": 187,
+    "stable_end": 611,
+    "missing": [
+      4
+    ]
+  }
+]

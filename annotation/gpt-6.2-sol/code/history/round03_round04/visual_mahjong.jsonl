@@ -1,0 +1,390 @@
+{"id": "round-03_make_kong_s0_l0", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s0_l1", "coverage": "three_view_dense", "review_notes": "两张同牌面手牌已翻开，右手完成推牌撤出时第三张仍在立着的手牌列；第 353 帧右手摆备用牌时，相邻手牌已被推至牌列之外并倒下。", "status": "pending", "events": [{"a": 214}, {"a": 353}]}
+{"id": "round-03_make_kong_s0_l2", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s0_l3", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s0_l4", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s0_l5", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s0_l6", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s0_l7", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s0_l8", "coverage": "three_view_dense", "review_notes": "右腕显示夹爪撤开后只有两张二万翻开，第三张仍留在立牌列，直至结束未见补翻。", "status": "labeled", "events": [{"a": 225}]}
+{"id": "round-03_make_kong_s0_l9", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s0_l10", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s0_l11", "coverage": "head_overview", "review_notes": "阶段画面存在遮挡或偏离难定性，已看全程抽帧，细节待核。", "status": "pending"}
+{"id": "round-03_make_kong_s0_l12", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s0_l13", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-03_make_kong_s0_l14", "coverage": "three_view_dense", "review_notes": "右手把备用牌送到牌列边缘时碰偏相邻立牌，右侧牌开始偏斜，之后维持错位。", "status": "pending", "events": [{"a": 347}]}
+{"id": "round-03_make_kong_s0_l15", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s0_l16", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s0_l17", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s0_l18", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-03_make_kong_s0_l19", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s0_l20", "coverage": "three_view_dense", "review_notes": "备用牌仍夹在右爪中时，右端旁边的一张绿背手牌被带倒，片尾也没有恢复立牌。", "status": "labeled", "events": [{"a": 343}]}
+{"id": "round-03_make_kong_s0_l21", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s0_l22", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s0_l23", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s0_l24", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s0_l25", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s0_l26", "coverage": "three_view_dense", "review_notes": "右手撤离时两张红中已翻开，第三张仍立在手牌列；后续摆牌阶段也有错位可见。", "status": "pending", "events": [{"a": 221}]}
+{"id": "round-03_make_kong_s0_l27", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s0_l28", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s0_l29", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s0_l30", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s0_l31", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s0_l32", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s0_l33", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s0_l34", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-03_make_kong_s0_l35", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s0_l36", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-03_make_kong_s0_l37", "coverage": "three_view_dense", "review_notes": "两张白板牌面翻开，右手撤离转入取备用牌阶段，第三张白板仍未翻开。", "status": "pending", "events": [{"a": 231}]}
+{"id": "round-03_make_kong_s0_l38", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s0_l39", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s0_l40", "coverage": "three_view_dense", "review_notes": "右爪推压时牌列先向中间弯折，同牌面牌没有形成正确翻开的三张；后续重复推压时牌列继续散乱。", "status": "pending", "events": [{"a": 118}]}
+{"id": "round-03_make_kong_s0_l41", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s0_l42", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s0_l43", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s0_l44", "coverage": "three_view_dense", "review_notes": "右手退开时两张同牌面牌已翻开，第三张仍立在牌列。第 233 帧附近左爪抓备用牌时带动下方牌，是否构成单独异常待核。", "status": "pending", "events": [{"a": 215}]}
+{"id": "round-03_make_kong_s0_l45", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s0_l46", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s0_l47", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s0_l48", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s0_l49", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s0_l50", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s0_l51", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s0_l52", "coverage": "three_view_dense", "review_notes": "从腕部和头部画面看，推牌结束只有两张同牌面圆点牌翻开，第三张仍留在牌列。", "status": "labeled", "events": [{"a": 231}]}
+{"id": "round-03_make_kong_s0_l53", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s0_l54", "coverage": "three_view_dense", "review_notes": "头部及右腕画面显示，右手撤离后同牌面组只翻开两张；后段自动候选帧 367 仍待确认。", "status": "pending", "events": [{"a": 221}]}
+{"id": "round-03_make_kong_s0_l55", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s0_l56", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s0_l57", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s0_l58", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s0_l59", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s0_l60", "coverage": "three_view_dense", "review_notes": "右腕可见右手开始触碰右端立牌，头部画面显示牌列右端多张牌由整齐转为歪斜，到结束未见恢复。", "status": "pending", "events": [{"a": 371}]}
+{"id": "round-03_make_kong_s0_l61", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。"}
+{"id": "round-03_make_kong_s0_l62", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-03_make_kong_s0_l63", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s0_l64", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s1_l0", "coverage": "head_overview", "review_notes": "阶段画面存在遮挡或偏离难定性，已看全程抽帧，细节待核。"}
+{"id": "round-03_make_kong_s1_l1", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s1_l2", "coverage": "three_view_dense", "review_notes": "右手撤离，两张同牌面手牌已露牌面，邻近一张同牌面手牌仍立着；第 374 帧可见牌列右端邻牌开始向外翻落。", "status": "pending", "events": [{"a": 220}, {"a": 374}]}
+{"id": "round-03_make_kong_s1_l3", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s1_l4", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s1_l5", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s1_l6", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s1_l7", "coverage": "three_view_dense", "review_notes": "右手结束推牌后只有两张同牌面牌翻开，第三张仍留在立牌列。", "status": "labeled", "events": [{"a": 228}]}
+{"id": "round-03_make_kong_s1_l8", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s1_l9", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s1_l10", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s1_l11", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s1_l12", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s1_l13", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s1_l14", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s1_l15", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s1_l16", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s1_l17", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s1_l18", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s1_l19", "coverage": "head_overview", "review_notes": "阶段画面存在遮挡或偏离难定性，已看全程抽帧，细节待核。"}
+{"id": "round-03_make_kong_s1_l20", "coverage": "head_overview", "review_notes": "阶段画面存在遮挡或偏离难定性，已看全程抽帧，细节待核。"}
+{"id": "round-03_make_kong_s1_l21", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s1_l22", "coverage": "three_view_dense", "review_notes": "右手退出时同牌面组只翻开两张，第三张未翻开。第 274 帧取备用牌的左手经牌列时，另一张牌突然滑出并落在牌列前方。", "status": "pending", "events": [{"a": 220}, {"a": 274}]}
+{"id": "round-03_make_kong_s1_l23", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s1_l24", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-03_make_kong_s1_l25", "coverage": "head_overview", "review_notes": "阶段画面存在遮挡或偏离难定性，已看全程抽帧，细节待核。"}
+{"id": "round-03_make_kong_s1_l26", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-03_make_kong_s1_l27", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s1_l28", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s1_l29", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s1_l30", "coverage": "three_view_dense", "review_notes": "三张东风已翻开，右爪送入备用牌时右端手牌被顶偏，右腕确认牌列边缘倾斜。", "status": "pending", "events": [{"a": 371}]}
+{"id": "round-03_make_kong_s1_l31", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s1_l32", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s1_l33", "coverage": "three_view_dense", "review_notes": "左手起离并转去抓备用牌时，东风组仅有两张已翻开，第三张仍在立牌列。", "status": "labeled", "events": [{"a": 222}]}
+{"id": "round-03_make_kong_s1_l34", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s1_l35", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s1_l36", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-03_make_kong_s1_l37", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s1_l38", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s1_l39", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s1_l40", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s1_l41", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s1_l42", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-03_make_kong_s1_l43", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s1_l44", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-03_make_kong_s1_l45", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s1_l46", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s1_l47", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s1_l48", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s1_l49", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-03_make_kong_s1_l50", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s1_l51", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s1_l52", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s1_l53", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s1_l54", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s1_l55", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s1_l56", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s1_l57", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s1_l58", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s1_l59", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s1_l60", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-03_make_kong_s1_l61", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s1_l62", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-03_make_kong_s1_l63", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s1_l64", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s2_l0", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s2_l1", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s2_l2", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s2_l3", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-03_make_kong_s2_l4", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s2_l5", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s2_l6", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s2_l7", "coverage": "three_view_dense", "review_notes": "左手推后只见两张翻开，右手在随后的推牌阶段翻开第三张，属于连续翻牌过程。后段目标组中的牌有偏斜，异常边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s2_l8", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s2_l9", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s2_l10", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s2_l11", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s2_l12", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s2_l13", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s2_l14", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s2_l15", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s2_l16", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s2_l17", "coverage": "head_overview", "review_notes": "阶段画面存在遮挡或偏离难定性，已看全程抽帧，细节待核。", "status": "pending"}
+{"id": "round-03_make_kong_s2_l18", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s2_l19", "coverage": "three_view_dense", "review_notes": "右爪仍持备用牌，右端相邻牌接触后向独立位置倒下，结束前未见恢复。", "status": "labeled", "events": [{"a": 341}]}
+{"id": "round-03_make_kong_s2_l20", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s2_l21", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-03_make_kong_s2_l22", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-03_make_kong_s2_l23", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-03_make_kong_s2_l24", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s2_l25", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s2_l26", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s2_l27", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s2_l28", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s2_l29", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s2_l30", "coverage": "head_overview", "review_notes": "阶段画面存在遮挡或偏离难定性，已看全程抽帧，细节待核。", "status": "pending"}
+{"id": "round-03_make_kong_s2_l31", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s2_l32", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s2_l33", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s2_l34", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-03_make_kong_s2_l35", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s2_l36", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-03_make_kong_s2_l37", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s2_l38", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s2_l39", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s2_l40", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s2_l41", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s2_l42", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s2_l43", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s2_l44", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s2_l45", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s2_l46", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s2_l47", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s2_l48", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s2_l49", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s2_l50", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s2_l51", "coverage": "three_view_dense", "review_notes": "右手靠近牌列末端时，相邻多张牌开始偏斜并向外散开，早于原自动候选 356。", "status": "pending", "events": [{"a": 348}]}
+{"id": "round-03_make_kong_s2_l52", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s2_l53", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s2_l54", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s2_l55", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s2_l56", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s2_l57", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s2_l58", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-03_make_kong_s2_l59", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-03_make_kong_s2_l60", "coverage": "three_view_dense", "review_notes": "中部同牌面组均可见牌面，备用牌近景被右夹爪挡住部分，无法从该组抽帧确认单一异常边界。", "status": "pending"}
+{"id": "round-03_make_kong_s2_l61", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-03_make_kong_s2_l62", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-03_make_kong_s2_l63", "coverage": "three_view_dense", "review_notes": "三张目标手牌均已露出牌面，排列在取备用牌前已存在偏斜，后段没有看到明确的新事件边界。", "status": "pending"}
+{"id": "round-03_make_kong_s2_l64", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s0_l0", "coverage": "three_view_dense", "review_notes": "右手把第三张圆点牌继续翻开，前段两张翻开属于连续翻牌。第三张从牌列偏移，后段摆放边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s0_l1", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-04_make_kong_s0_l2", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s0_l3", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s0_l4", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s0_l5", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s0_l6", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s0_l7", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-04_make_kong_s0_l8", "coverage": "three_view_dense", "review_notes": "右手退开后两张二万已翻开，第三张仍留在立牌列，后续没有再翻开。", "status": "labeled", "events": [{"a": 229}]}
+{"id": "round-04_make_kong_s0_l9", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-04_make_kong_s0_l10", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s0_l11", "coverage": "three_view_dense", "review_notes": "左右腕与头部画面显示，补牌阶段开始时只有两张同牌面手牌翻开，第三张仍在立牌列。", "status": "labeled", "events": [{"a": 230}]}
+{"id": "round-04_make_kong_s0_l12", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s0_l13", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s0_l14", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。"}
+{"id": "round-04_make_kong_s0_l15", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s0_l16", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s0_l17", "coverage": "three_view_dense", "review_notes": "右手搬备用牌时，右端相邻牌向桌前倒出，后续还能看到两张离开原立牌位置。", "status": "labeled", "events": [{"a": 348}]}
+{"id": "round-04_make_kong_s0_l18", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s0_l19", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s0_l20", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s0_l21", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s0_l22", "coverage": "head_overview", "review_notes": "阶段画面存在遮挡或偏离难定性，已看全程抽帧，细节待核。", "status": "pending"}
+{"id": "round-04_make_kong_s0_l23", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s0_l24", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s0_l25", "coverage": "three_view_dense", "review_notes": "左爪已转向备用牌，面前只有两张同牌面圆点牌翻开，第三张未翻开；第 303 帧右爪摆牌时相邻牌已向桌前倒落。", "status": "pending", "events": [{"a": 174}, {"a": 303}]}
+{"id": "round-04_make_kong_s0_l26", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s0_l27", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s0_l28", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s0_l29", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s0_l30", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s0_l31", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-04_make_kong_s0_l32", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-04_make_kong_s0_l33", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s0_l34", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-04_make_kong_s0_l35", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-04_make_kong_s0_l36", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s0_l37", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-04_make_kong_s0_l38", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s0_l39", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s0_l40", "coverage": "three_view_dense", "review_notes": "右手结束推牌时两张东风完整露面，另一张仍处在牌列内的斜立位置，转入取备用牌后仍偏斜。", "status": "pending", "events": [{"a": 225}]}
+{"id": "round-04_make_kong_s0_l41", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-04_make_kong_s0_l42", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s0_l43", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s0_l44", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s0_l45", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s0_l46", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-04_make_kong_s0_l47", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s0_l48", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-04_make_kong_s0_l49", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s0_l50", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s0_l51", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s0_l52", "coverage": "three_view_dense", "review_notes": "右手在连续推牌中翻了第三张，末位牌仍有明显偏斜。后段右侧摆放受遮挡，待核边界。", "status": "pending"}
+{"id": "round-04_make_kong_s0_l53", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s0_l54", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s0_l55", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s0_l56", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s0_l57", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s0_l58", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-04_make_kong_s0_l59", "coverage": "three_view_dense", "review_notes": "两张同牌面圆点牌翻开，右手退开后第三张仍留在立牌列，左手转去抓备用牌。", "status": "labeled", "events": [{"a": 238}]}
+{"id": "round-04_make_kong_s0_l60", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s0_l61", "coverage": "three_view_dense", "review_notes": "右手仍夹有备用牌，已顶倒右侧相邻牌；之后两张绿背牌持续倒在牌列外。", "status": "labeled", "events": [{"a": 348}]}
+{"id": "round-04_make_kong_s0_l62", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-04_make_kong_s0_l63", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-04_make_kong_s0_l64", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s1_l0", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l1", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s1_l2", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l3", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s1_l4", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l5", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-04_make_kong_s1_l6", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l7", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l8", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l9", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l10", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l11", "coverage": "three_view_dense", "review_notes": "右腕近景显示先翻开了两张同牌面牌；推牌结束并退出后仍有一张未翻开。", "status": "pending", "events": [{"a": 234}]}
+{"id": "round-04_make_kong_s1_l12", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l13", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-04_make_kong_s1_l14", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l15", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l16", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l17", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l18", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-04_make_kong_s1_l19", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l20", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l21", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-04_make_kong_s1_l22", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s1_l23", "coverage": "three_view_dense", "review_notes": "右爪夹持备用牌时，右端一张邻牌被碰倒并离开立牌位置，终局画面仍可见。", "status": "labeled", "events": [{"a": 365}]}
+{"id": "round-04_make_kong_s1_l24", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-04_make_kong_s1_l25", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l26", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-04_make_kong_s1_l27", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s1_l28", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-04_make_kong_s1_l29", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s1_l30", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l31", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-04_make_kong_s1_l32", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-04_make_kong_s1_l33", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l34", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l35", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-04_make_kong_s1_l36", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s1_l37", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s1_l38", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s1_l39", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-04_make_kong_s1_l40", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s1_l41", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l42", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l43", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s1_l44", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-04_make_kong_s1_l45", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l46", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-04_make_kong_s1_l47", "coverage": "three_view_dense", "review_notes": "右手搬备用牌到右侧时，右端邻牌被碰出并向桌前倒下，最后一帧仍在牌列外。", "status": "labeled", "events": [{"a": 342}]}
+{"id": "round-04_make_kong_s1_l48", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-04_make_kong_s1_l49", "coverage": "three_view_dense", "review_notes": "右手推牌撤开后，同牌面牌中仍有一张未正常翻开；之后放牌时牌列又向外散开，两次边界分别核查。", "status": "pending", "events": [{"a": 217}]}
+{"id": "round-04_make_kong_s1_l50", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-04_make_kong_s1_l51", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l52", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s1_l53", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s1_l54", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s1_l55", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l56", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-04_make_kong_s1_l57", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l58", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l59", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s1_l60", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l61", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s1_l62", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-04_make_kong_s1_l63", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s1_l64", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-04_make_kong_s2_l0", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s2_l1", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-04_make_kong_s2_l2", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s2_l3", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s2_l4", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s2_l5", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-04_make_kong_s2_l6", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s2_l7", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-04_make_kong_s2_l8", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s2_l9", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s2_l10", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s2_l11", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s2_l12", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-04_make_kong_s2_l13", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s2_l14", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-04_make_kong_s2_l15", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s2_l16", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s2_l17", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s2_l18", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-04_make_kong_s2_l19", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s2_l20", "coverage": "three_view_dense", "review_notes": "右爪仍夹住备用牌，右端一张相邻牌被碰倒，之后未见恢复到原立姿。", "status": "labeled", "events": [{"a": 342}]}
+{"id": "round-04_make_kong_s2_l21", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s2_l22", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s2_l23", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s2_l24", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s2_l25", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s2_l26", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-04_make_kong_s2_l27", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s2_l28", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s2_l29", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-04_make_kong_s2_l30", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s2_l31", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-04_make_kong_s2_l32", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s2_l33", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s2_l34", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-04_make_kong_s2_l35", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s2_l36", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-04_make_kong_s2_l37", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s2_l38", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s2_l39", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s2_l40", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s2_l41", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s2_l42", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s2_l43", "coverage": "three_view_dense", "review_notes": "第三张在右手连续推牌期间才翻开，未确认独立的早期漏推。后段右侧位置与夹持细节需继续复核。", "status": "pending"}
+{"id": "round-04_make_kong_s2_l44", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s2_l45", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s2_l46", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-04_make_kong_s2_l47", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s2_l48", "coverage": "head_overview", "review_notes": "后段备用牌交接或摆放后的牌列出现可见偏离，边界待核。"}
+{"id": "round-04_make_kong_s2_l49", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s2_l50", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s2_l51", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s2_l52", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s2_l53", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s2_l54", "coverage": "head_overview", "review_notes": "阶段画面存在遮挡或偏离难定性，已看全程抽帧，细节待核。"}
+{"id": "round-04_make_kong_s2_l55", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s2_l56", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s2_l57", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s2_l58", "coverage": "head_overview", "review_notes": "全程阶段抽帧中，翻牌和备用牌交接、摆放的进展未见明显中断。"}
+{"id": "round-04_make_kong_s2_l59", "coverage": "head_overview", "review_notes": "推牌结束后的同牌面组仍可见未翻开的牌，早期异常边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s2_l60", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-04_make_kong_s2_l61", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s2_l62", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}
+{"id": "round-04_make_kong_s2_l63", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。", "status": "pending"}
+{"id": "round-04_make_kong_s2_l64", "coverage": "head_overview", "review_notes": "推牌退出时牌列或同牌面组已有偏离，后段处理也有疑点，先后边界待核。"}

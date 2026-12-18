@@ -1,0 +1,12 @@
+{"id": "clean1_make_kong_s0_l1", "coverage": "three_view_dense", "status": "pending", "events": [{"a": 214}, {"a": 347}], "notes": "右腕撤离时两张同牌面竹纹牌已翻开，第三张仍斜在手牌列。之后右手摆备用牌，旁边的牌被带偏并离开原站位。"}
+{"id": "clean1_make_kong_s0_l14", "coverage": "three_view_dense", "status": "pending", "events": [{"a": 215}, {"a": 352}], "notes": "左腕撤离时只两张同牌面的红图案牌翻开，另一张斜立。后续右手摆备用牌，邻近绿背牌向桌前倒出。"}
+{"id": "clean1_make_kong_s0_l15", "coverage": "three_view_dense", "status": "pending", "events": [{"a": 223}], "notes": "右腕结束处理时两张八万翻开，第三张仍留在手牌列，左腕已转向取备用牌。"}
+{"id": "clean1_make_kong_s0_l31", "coverage": "three_view_dense", "status": "pending", "events": [{"a": 215}], "notes": "左手离开原牌列并转向取备用牌时，目标组两张三万翻开，第三张仍未平放。"}
+{"id": "clean1_make_kong_s0_l40", "coverage": "three_view_dense", "status": "pending", "events": [{"a": 215}], "notes": "右腕撤离时两张同牌面手牌已翻开，第三张仍斜靠手牌列。"}
+{"id": "clean2_make_kong_s0_l37", "coverage": "three_view_dense", "status": "pending", "events": [{"a": 227}], "notes": "右腕退开时两张白板翻开，第三张仍斜在手牌列。左手取备用牌后再次尝试靠近牌组，已检查的片段仍未出现补翻。"}
+{"id": "clean1_make_kong_s0_l45", "coverage": "three_view_dense", "review_notes": "对照腕部画面，推牌阶段结束前三张目标手牌均已翻开。"}
+{"id": "clean2_make_kong_s0_l6", "coverage": "three_view_dense", "review_notes": "对照腕部画面，推牌阶段结束前三张目标手牌均已翻开。"}
+{"id": "clean2_make_kong_s0_l11", "coverage": "three_view_dense", "review_notes": "对照腕部画面，推牌阶段结束前三张目标手牌均已翻开。"}
+{"id": "clean2_make_kong_s0_l35", "coverage": "three_view_dense", "review_notes": "对照腕部画面，推牌阶段结束前三张目标手牌均已翻开。"}
+{"id": "clean2_make_kong_s0_l51", "coverage": "three_view_dense", "review_notes": "对照腕部画面，推牌阶段结束前三张目标手牌均已翻开。"}
+{"id": "clean2_make_kong_s0_l2", "coverage": "three_view_dense", "status": "pending", "review_notes": "三张南风牌在推牌阶段均已翻开，后段备用牌落位方向有变化，第 369 帧附近的边界仍待核。"}

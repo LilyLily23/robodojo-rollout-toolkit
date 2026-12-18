@@ -1,0 +1,330 @@
+{"id": "clean1_pour_liquid_into_cup_s0_l0", "coverage": "head_overview", "head_frames": [0, 45, 90, 105, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l1", "coverage": "head_overview", "head_frames": [0, 45, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l2", "coverage": "head_overview", "head_frames": [0, 17, 34, 51, 68, 86, 103, 120, 137, 155]}
+{"id": "clean1_pour_liquid_into_cup_s0_l3", "coverage": "head_overview", "head_frames": [0, 16, 33, 50, 67, 83, 100, 117, 134, 151]}
+{"id": "clean1_pour_liquid_into_cup_s0_l4", "coverage": "head_overview", "head_frames": [0, 18, 36, 55, 73, 92, 110, 129, 147, 166]}
+{"id": "clean1_pour_liquid_into_cup_s0_l5", "coverage": "head_overview", "head_frames": [0, 45, 79, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l6", "coverage": "head_overview", "head_frames": [0, 45, 90, 135, 141, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l7", "coverage": "head_overview", "head_frames": [0, 45, 90, 104, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l8", "coverage": "head_overview", "head_frames": [0, 21, 42, 64, 85, 107, 128, 150, 171, 193]}
+{"id": "clean1_pour_liquid_into_cup_s0_l9", "coverage": "head_overview", "head_frames": [0, 45, 73, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l10", "coverage": "head_overview", "head_frames": [0, 45, 90, 95, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l11", "coverage": "head_overview", "head_frames": [0, 22, 44, 67, 89, 111, 134, 156, 178, 201]}
+{"id": "clean1_pour_liquid_into_cup_s0_l12", "coverage": "head_overview", "head_frames": [0, 45, 72, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l13", "coverage": "head_overview", "head_frames": [0, 23, 46, 69, 92, 116, 139, 162, 185, 209]}
+{"id": "clean1_pour_liquid_into_cup_s0_l14", "coverage": "head_overview", "head_frames": [0, 24, 48, 72, 96, 120, 144, 168, 192, 217]}
+{"id": "clean1_pour_liquid_into_cup_s0_l15", "coverage": "head_overview", "head_frames": [0, 45, 80, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l16", "coverage": "head_overview", "head_frames": [0, 45, 90, 107, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l17", "coverage": "head_overview", "head_frames": [0, 19, 39, 58, 78, 97, 117, 136, 156, 176]}
+{"id": "clean1_pour_liquid_into_cup_s0_l18", "coverage": "head_overview", "head_frames": [0, 45, 90, 135, 155, 160, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l19", "coverage": "three_view_dense", "head_frames": [0, 45, 90, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [112, 179], "review_notes": "加密画面可见杯口维持对准并有液体进入，之后撤瓶。没有确认能定位的阻断动作，保留既有点位结论。"}
+{"id": "clean1_pour_liquid_into_cup_s0_l20", "coverage": "head_overview", "head_frames": [0, 45, 87, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l21", "coverage": "three_view_dense", "head_frames": [0, 34, 45, 74, 90, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [34, 39, 74, 331, 345, 348], "status": "pending", "events": [{"a": 39}, {"a": 348}], "notes": "首次抬瓶后，瓶身相对左爪滑动并偏斜。后段第 348 帧起，左腕可见瓶口远离杯口时出液。早段和后段之间的手部接触仍待核。"}
+{"id": "clean1_pour_liquid_into_cup_s0_l22", "coverage": "head_overview", "head_frames": [0, 45, 86, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l23", "coverage": "head_overview", "head_frames": [0, 45, 87, 90, 135, 180, 185, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l24", "coverage": "head_overview", "head_frames": [0, 45, 90, 99, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l25", "coverage": "head_overview", "head_frames": [0, 22, 44, 67, 89, 112, 134, 157, 179, 202]}
+{"id": "clean1_pour_liquid_into_cup_s0_l26", "coverage": "head_overview", "head_frames": [0, 45, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l27", "coverage": "head_overview", "head_frames": [0, 22, 44, 66, 88, 111, 133, 155, 177, 200]}
+{"id": "clean1_pour_liquid_into_cup_s0_l28", "coverage": "head_overview", "head_frames": [0, 45, 90, 94, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l29", "coverage": "head_overview", "head_frames": [0, 23, 46, 69, 92, 115, 138, 161, 184, 207]}
+{"id": "clean1_pour_liquid_into_cup_s0_l30", "coverage": "head_overview", "head_frames": [0, 42, 45, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l31", "coverage": "head_overview", "head_frames": [0, 45, 81, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l32", "coverage": "head_overview", "head_frames": [0, 21, 43, 65, 87, 109, 131, 153, 175, 197]}
+{"id": "clean1_pour_liquid_into_cup_s0_l33", "coverage": "head_overview", "head_frames": [0, 18, 37, 56, 75, 94, 113, 132, 151, 170]}
+{"id": "clean1_pour_liquid_into_cup_s0_l34", "coverage": "head_overview", "head_frames": [0, 21, 42, 63, 84, 105, 126, 147, 168, 190]}
+{"id": "clean1_pour_liquid_into_cup_s0_l35", "coverage": "head_overview", "head_frames": [0, 45, 90, 100, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l36", "coverage": "head_overview", "head_frames": [0, 21, 43, 65, 86, 108, 130, 151, 173, 195]}
+{"id": "clean1_pour_liquid_into_cup_s0_l37", "coverage": "head_overview", "head_frames": [0, 45, 79, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l38", "coverage": "head_overview", "head_frames": [0, 45, 90, 94, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l39", "coverage": "head_overview", "head_frames": [0, 17, 34, 52, 69, 86, 104, 121, 125, 138, 156]}
+{"id": "clean1_pour_liquid_into_cup_s0_l40", "coverage": "head_overview", "head_frames": [0, 45, 86, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l41", "coverage": "head_overview", "head_frames": [0, 22, 45, 68, 91, 114, 137, 160, 183, 206]}
+{"id": "clean1_pour_liquid_into_cup_s0_l42", "coverage": "head_overview", "head_frames": [0, 19, 39, 59, 79, 98, 118, 138, 158, 178]}
+{"id": "clean1_pour_liquid_into_cup_s0_l43", "coverage": "head_overview", "head_frames": [0, 45, 85, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l44", "coverage": "head_overview", "head_frames": [0, 45, 90, 115, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l45", "coverage": "head_overview", "head_frames": [0, 19, 38, 57, 76, 95, 114, 133, 152, 171]}
+{"id": "clean1_pour_liquid_into_cup_s0_l46", "coverage": "three_view_dense", "head_frames": [0, 45, 90, 103, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [103, 119], "review_notes": "画面显示杯体先歪斜，随后倒下并洒液，这段连贯变化支持既有杯体失稳点。"}
+{"id": "clean1_pour_liquid_into_cup_s0_l47", "coverage": "head_overview", "head_frames": [0, 45, 90, 97, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l48", "coverage": "head_overview", "head_frames": [0, 45, 90, 133, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l49", "coverage": "head_overview", "head_frames": [0, 22, 44, 67, 89, 111, 134, 156, 178, 201]}
+{"id": "clean1_pour_liquid_into_cup_s0_l50", "coverage": "head_overview", "head_frames": [0, 20, 40, 61, 81, 101, 122, 142, 162, 183]}
+{"id": "clean1_pour_liquid_into_cup_s0_l51", "coverage": "head_overview", "head_frames": [0, 45, 90, 99, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l52", "coverage": "head_overview", "head_frames": [0, 23, 47, 71, 95, 119, 143, 167, 191, 215]}
+{"id": "clean1_pour_liquid_into_cup_s0_l53", "coverage": "head_overview", "head_frames": [0, 45, 90, 94, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s0_l54", "coverage": "head_overview", "head_frames": [0, 45, 90, 94, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l0", "coverage": "head_overview", "head_frames": [0, 45, 67, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l1", "coverage": "head_overview", "head_frames": [0, 45, 90, 96, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l2", "coverage": "three_view_dense", "head_frames": [0, 45, 90, 135, 155, 180, 208, 226, 271, 316, 361, 407], "dense_centers": [155, 208, 359], "status": "labeled", "events": [{"a": 155}, {"a": 208}], "notes": "先有杯外滴落，积液逐渐扩大。撤瓶之后腕部画面出现瓶颈退出夹持区域，瓶身偏转，后段再次持瓶未见有效入杯。"}
+{"id": "clean1_pour_liquid_into_cup_s1_l3", "coverage": "head_overview", "head_frames": [0, 45, 83, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l4", "coverage": "head_overview", "head_frames": [0, 18, 36, 54, 72, 90, 108, 126, 144, 163]}
+{"id": "clean1_pour_liquid_into_cup_s1_l5", "coverage": "head_overview", "head_frames": [0, 18, 37, 56, 74, 93, 99, 112, 130, 149, 168]}
+{"id": "clean1_pour_liquid_into_cup_s1_l6", "coverage": "head_overview", "head_frames": [0, 45, 87, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l7", "coverage": "head_overview", "head_frames": [0, 24, 45, 90, 135, 180, 226, 271, 316, 355, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l8", "coverage": "head_overview", "head_frames": [0, 45, 90, 97, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l9", "coverage": "head_overview", "head_frames": [0, 21, 43, 64, 86, 107, 129, 150, 172, 194]}
+{"id": "clean1_pour_liquid_into_cup_s1_l10", "coverage": "head_overview", "head_frames": [0, 19, 38, 57, 76, 95, 114, 133, 152, 171]}
+{"id": "clean1_pour_liquid_into_cup_s1_l11", "coverage": "head_overview", "head_frames": [0, 22, 44, 67, 89, 112, 134, 157, 179, 202]}
+{"id": "clean1_pour_liquid_into_cup_s1_l12", "coverage": "head_overview", "head_frames": [0, 45, 90, 116, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l13", "coverage": "head_overview", "head_frames": [0, 19, 38, 57, 76, 95, 114, 133, 152, 172]}
+{"id": "clean1_pour_liquid_into_cup_s1_l14", "coverage": "head_overview", "head_frames": [0, 45, 78, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l15", "coverage": "head_overview", "head_frames": [0, 45, 86, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l16", "coverage": "head_overview", "head_frames": [0, 45, 90, 115, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l17", "coverage": "head_overview", "head_frames": [0, 45, 90, 94, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l18", "coverage": "head_overview", "head_frames": [0, 22, 45, 78, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l19", "coverage": "head_overview", "head_frames": [0, 45, 90, 123, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l20", "coverage": "head_overview", "head_frames": [0, 45, 77, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l21", "coverage": "head_overview", "head_frames": [0, 22, 45, 68, 91, 113, 136, 159, 182, 205]}
+{"id": "clean1_pour_liquid_into_cup_s1_l22", "coverage": "three_view_dense", "head_frames": [0, 33, 43, 45, 90, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [40, 387, 400], "status": "pending", "events": [{"a": 43}, {"a": 406}], "notes": "右爪第一次抬瓶后，瓶身相对夹爪转动脱离。片尾第 406 帧出现远离杯口的杯外出液，两个问题分开。两段之间的夹持稳定性仍待核。"}
+{"id": "clean1_pour_liquid_into_cup_s1_l23", "coverage": "head_overview", "head_frames": [0, 45, 90, 109, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l24", "coverage": "head_overview", "head_frames": [0, 45, 90, 100, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l25", "coverage": "head_overview", "head_frames": [0, 45, 90, 114, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l26", "coverage": "head_overview", "head_frames": [0, 16, 32, 49, 65, 81, 98, 114, 130, 147]}
+{"id": "clean1_pour_liquid_into_cup_s1_l27", "coverage": "head_overview", "head_frames": [0, 45, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l28", "coverage": "head_overview", "head_frames": [0, 45, 88, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l29", "coverage": "head_overview", "head_frames": [0, 22, 44, 67, 89, 112, 134, 157, 179, 202]}
+{"id": "clean1_pour_liquid_into_cup_s1_l30", "coverage": "head_overview", "head_frames": [0, 22, 44, 66, 88, 111, 133, 155, 177, 200]}
+{"id": "clean1_pour_liquid_into_cup_s1_l31", "coverage": "head_overview", "head_frames": [0, 45, 83, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l32", "coverage": "head_overview", "head_frames": [0, 45, 90, 103, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l33", "coverage": "three_view_dense", "head_frames": [0, 45, 66, 90, 135, 147, 180, 226, 271, 316, 361, 407], "dense_centers": [66, 147], "status": "labeled", "events": [{"a": 69}, {"a": 147}], "notes": "第 69 帧蓝色液流已偏向杯沿外，随后形成积液。后续左腕显示瓶身沿夹爪滑动并离开。"}
+{"id": "clean1_pour_liquid_into_cup_s1_l34", "coverage": "head_overview", "head_frames": [0, 19, 39, 58, 78, 97, 117, 136, 156, 176]}
+{"id": "clean1_pour_liquid_into_cup_s1_l35", "coverage": "head_overview", "head_frames": [0, 45, 90, 97, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l36", "coverage": "head_overview", "head_frames": [0, 45, 50, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l37", "coverage": "three_view_dense", "head_frames": [0, 45, 90, 135, 158, 180, 226, 271, 316, 361, 407], "dense_centers": [158], "review_notes": "杯口附近持续有液体，原候选第 158 帧头部和双腕还无法确认外溢的首帧。", "status": "pending"}
+{"id": "clean1_pour_liquid_into_cup_s1_l38", "coverage": "head_overview", "head_frames": [0, 45, 90, 121, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l39", "coverage": "head_overview", "head_frames": [0, 45, 87, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l40", "coverage": "head_overview", "head_frames": [0, 45, 90, 93, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l41", "coverage": "head_overview", "head_frames": [0, 45, 79, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l42", "coverage": "head_overview", "head_frames": [0, 45, 90, 105, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l43", "coverage": "head_overview", "head_frames": [0, 22, 45, 67, 90, 112, 135, 157, 180, 203]}
+{"id": "clean1_pour_liquid_into_cup_s1_l44", "coverage": "head_overview", "head_frames": [0, 45, 90, 108, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l45", "coverage": "head_overview", "head_frames": [0, 45, 81, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l46", "coverage": "head_overview", "head_frames": [0, 45, 90, 135, 180, 218, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l47", "coverage": "head_overview", "head_frames": [0, 45, 90, 100, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l48", "coverage": "head_overview", "head_frames": [0, 45, 85, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l49", "coverage": "head_overview", "head_frames": [0, 19, 39, 59, 78, 98, 118, 137, 157, 177]}
+{"id": "clean1_pour_liquid_into_cup_s1_l50", "coverage": "three_view_dense", "head_frames": [0, 45, 49, 90, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [49, 85], "review_notes": "左腕离开瓶颈时瓶身仍留在桌面，支持既有抓取失稳点。"}
+{"id": "clean1_pour_liquid_into_cup_s1_l51", "coverage": "head_overview", "head_frames": [0, 24, 49, 74, 99, 124, 149, 174, 199, 224]}
+{"id": "clean1_pour_liquid_into_cup_s1_l52", "coverage": "head_overview", "head_frames": [0, 45, 85, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l53", "coverage": "head_overview", "head_frames": [0, 45, 90, 102, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s1_l54", "coverage": "head_overview", "head_frames": [0, 18, 36, 54, 72, 90, 108, 126, 144, 163]}
+{"id": "clean1_pour_liquid_into_cup_s2_l0", "coverage": "head_overview", "head_frames": [0, 45, 90, 112, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s2_l1", "coverage": "head_overview", "head_frames": [0, 19, 38, 57, 76, 95, 114, 133, 152, 172]}
+{"id": "clean1_pour_liquid_into_cup_s2_l2", "coverage": "head_overview", "head_frames": [0, 23, 47, 71, 95, 118, 142, 166, 190, 214]}
+{"id": "clean1_pour_liquid_into_cup_s2_l3", "coverage": "three_view_dense", "head_frames": [0, 45, 49, 61, 90, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [50, 192, 219, 224, 233], "status": "labeled", "events": [{"a": 60, "b": 198}, {"a": 227}], "notes": "首次抬瓶后，腕部在第 60 帧看到瓶身与夹爪开始分离。第 198 帧重抓后瓶身随右爪稳定抬升。第 227 帧液流明显偏在杯口外侧，随后形成杯外积液。"}
+{"id": "clean1_pour_liquid_into_cup_s2_l4", "coverage": "head_overview", "head_frames": [0, 45, 90, 98, 135, 164, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s2_l5", "coverage": "head_overview", "head_frames": [0, 45, 87, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s2_l6", "coverage": "head_overview", "head_frames": [0, 21, 43, 65, 86, 108, 130, 151, 173, 195]}
+{"id": "clean1_pour_liquid_into_cup_s2_l7", "coverage": "head_overview", "head_frames": [0, 23, 47, 70, 94, 117, 141, 164, 188, 212]}
+{"id": "clean1_pour_liquid_into_cup_s2_l8", "coverage": "head_overview", "head_frames": [0, 20, 41, 62, 82, 103, 124, 144, 165, 186]}
+{"id": "clean1_pour_liquid_into_cup_s2_l9", "coverage": "head_overview", "head_frames": [0, 45, 90, 98, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s2_l10", "coverage": "head_overview", "head_frames": [0, 45, 90, 97, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s2_l11", "coverage": "head_overview", "head_frames": [0, 18, 37, 56, 74, 93, 112, 130, 149, 168]}
+{"id": "clean1_pour_liquid_into_cup_s2_l12", "coverage": "head_overview", "head_frames": [0, 17, 34, 51, 68, 86, 103, 120, 137, 155]}
+{"id": "clean1_pour_liquid_into_cup_s2_l13", "coverage": "head_overview", "head_frames": [0, 22, 44, 66, 88, 111, 133, 155, 177, 200]}
+{"id": "clean1_pour_liquid_into_cup_s2_l14", "coverage": "three_view_dense", "head_frames": [0, 45, 73, 90, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [73, 85], "review_notes": "头部画面可见杯体先开始歪斜，随后倾倒，杯外液体紧接出现，支持原有倾倒事件点。"}
+{"id": "clean1_pour_liquid_into_cup_s2_l15", "coverage": "head_overview", "head_frames": [0, 23, 47, 71, 95, 119, 143, 167, 191, 215]}
+{"id": "clean1_pour_liquid_into_cup_s2_l16", "coverage": "head_overview", "head_frames": [0, 23, 46, 70, 93, 117, 140, 164, 187, 211]}
+{"id": "clean1_pour_liquid_into_cup_s2_l17", "coverage": "head_overview", "head_frames": [0, 45, 83, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s2_l18", "coverage": "head_overview", "head_frames": [0, 45, 90, 117, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s2_l19", "coverage": "head_overview", "head_frames": [0, 18, 37, 56, 75, 94, 109, 113, 132, 151, 170]}
+{"id": "clean1_pour_liquid_into_cup_s2_l20", "coverage": "head_overview", "head_frames": [0, 45, 90, 102, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s2_l21", "coverage": "head_overview", "head_frames": [0, 45, 90, 109, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s2_l22", "coverage": "head_overview", "head_frames": [0, 22, 44, 67, 89, 112, 134, 157, 179, 202]}
+{"id": "clean1_pour_liquid_into_cup_s2_l23", "coverage": "head_overview", "head_frames": [0, 45, 90, 100, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s2_l24", "coverage": "head_overview", "head_frames": [0, 22, 45, 68, 91, 113, 136, 140, 159, 182, 205]}
+{"id": "clean1_pour_liquid_into_cup_s2_l25", "coverage": "head_overview", "head_frames": [0, 45, 90, 111, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s2_l26", "coverage": "three_view_dense", "head_frames": [0, 44, 45, 78, 90, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [44, 78, 79, 186, 221], "status": "pending", "events": [{"a": 85}, {"a": 192}], "notes": "首次抬瓶后，右腕在第 85 帧可分辨瓶身与夹爪离开，瓶身倒在桌面。第 192 帧右腕已能看到杯口外、瓶嘴前方的液体，后段需复核是否有稳定重抓。"}
+{"id": "clean1_pour_liquid_into_cup_s2_l27", "coverage": "head_overview", "head_frames": [0, 22, 44, 66, 88, 110, 132, 154, 176, 199]}
+{"id": "clean1_pour_liquid_into_cup_s2_l28", "coverage": "head_overview", "head_frames": [0, 17, 35, 52, 70, 87, 105, 122, 140, 158]}
+{"id": "clean1_pour_liquid_into_cup_s2_l29", "coverage": "head_overview", "head_frames": [0, 20, 41, 62, 83, 103, 124, 145, 166, 187]}
+{"id": "clean1_pour_liquid_into_cup_s2_l30", "coverage": "head_overview", "head_frames": [0, 20, 40, 60, 80, 101, 121, 141, 161, 182]}
+{"id": "clean1_pour_liquid_into_cup_s2_l31", "coverage": "head_overview", "head_frames": [0, 45, 72, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s2_l32", "coverage": "head_overview", "head_frames": [0, 45, 75, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s2_l33", "coverage": "head_overview", "head_frames": [0, 45, 90, 130, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s2_l34", "coverage": "head_overview", "head_frames": [0, 45, 82, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s2_l35", "coverage": "head_overview", "head_frames": [0, 45, 90, 92, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s2_l36", "coverage": "head_overview", "head_frames": [0, 45, 90, 94, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s2_l37", "coverage": "head_overview", "head_frames": [0, 19, 39, 59, 78, 98, 118, 137, 157, 177]}
+{"id": "clean1_pour_liquid_into_cup_s2_l38", "coverage": "head_overview", "head_frames": [0, 45, 90, 102, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s2_l39", "coverage": "head_overview", "head_frames": [0, 45, 80, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s2_l40", "coverage": "head_overview", "head_frames": [0, 21, 43, 65, 87, 109, 131, 153, 175, 197]}
+{"id": "clean1_pour_liquid_into_cup_s2_l41", "coverage": "head_overview", "head_frames": [0, 33, 45, 64, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s2_l42", "coverage": "head_overview", "head_frames": [0, 45, 90, 101, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s2_l43", "coverage": "head_overview", "head_frames": [0, 45, 90, 123, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s2_l44", "coverage": "head_overview", "head_frames": [0, 18, 37, 55, 74, 92, 111, 129, 148, 167]}
+{"id": "clean1_pour_liquid_into_cup_s2_l45", "coverage": "head_overview", "head_frames": [0, 18, 37, 56, 74, 93, 112, 130, 149, 168]}
+{"id": "clean1_pour_liquid_into_cup_s2_l46", "coverage": "head_overview", "head_frames": [0, 23, 46, 69, 92, 115, 138, 161, 184, 207]}
+{"id": "clean1_pour_liquid_into_cup_s2_l47", "coverage": "head_overview", "head_frames": [0, 45, 84, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s2_l48", "coverage": "three_view_dense", "head_frames": [0, 45, 78, 90, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [78, 109], "status": "labeled", "events": [{"a": 84}], "notes": "头部可见第 84 帧开始液流越过杯口边缘，随后桌面形成一片积液。杯体仍保持竖立。"}
+{"id": "clean1_pour_liquid_into_cup_s2_l49", "coverage": "head_overview", "head_frames": [0, 45, 78, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s2_l50", "coverage": "head_overview", "head_frames": [0, 23, 47, 71, 95, 118, 142, 166, 190, 214]}
+{"id": "clean1_pour_liquid_into_cup_s2_l51", "coverage": "head_overview", "head_frames": [0, 45, 79, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s2_l52", "coverage": "head_overview", "head_frames": [0, 45, 90, 92, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s2_l53", "coverage": "head_overview", "head_frames": [0, 45, 90, 100, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean1_pour_liquid_into_cup_s2_l54", "coverage": "three_view_dense", "head_frames": [0, 45, 90, 135, 180, 226, 271, 277, 316, 361, 407], "dense_centers": [277], "review_notes": "原第 277 帧候选处未能从三机位确认液体外溢。杯体保持竖立，片尾仍未看到入杯，需复核具体受阻动作。", "status": "pending"}
+{"id": "clean2_pour_liquid_into_cup_s0_l0", "coverage": "head_overview", "head_frames": [0, 21, 42, 63, 84, 105, 126, 147, 168, 190]}
+{"id": "clean2_pour_liquid_into_cup_s0_l1", "coverage": "three_view_dense", "head_frames": [0, 45, 90, 95, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [95, 263], "status": "labeled", "events": [{"a": 95}], "notes": "第 95 帧红杯外侧出现可分辨液滴，后续扩大为积液。后段另一只夹爪靠近时未见它碰倒杯体。"}
+{"id": "clean2_pour_liquid_into_cup_s0_l2", "coverage": "head_overview", "head_frames": [0, 45, 89, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s0_l3", "coverage": "three_view_dense", "head_frames": [0, 45, 90, 103, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [103, 261, 330], "status": "labeled", "events": [{"a": 109}], "notes": "倒液初段杯内先可见液体，第 109 帧杯旁出现蓝色积液，后段再次靠近杯口时未确认恢复了持续入杯。"}
+{"id": "clean2_pour_liquid_into_cup_s0_l4", "coverage": "head_overview", "head_frames": [0, 45, 88, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s0_l5", "coverage": "head_overview", "head_frames": [0, 45, 90, 92, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s0_l6", "coverage": "head_overview", "head_frames": [0, 45, 90, 130, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s0_l7", "coverage": "head_overview", "head_frames": [0, 45, 90, 101, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s0_l8", "coverage": "head_overview", "head_frames": [0, 22, 44, 66, 88, 110, 132, 154, 176, 198]}
+{"id": "clean2_pour_liquid_into_cup_s0_l9", "coverage": "head_overview", "head_frames": [0, 22, 45, 68, 91, 114, 137, 160, 183, 206]}
+{"id": "clean2_pour_liquid_into_cup_s0_l10", "coverage": "three_view_dense", "head_frames": [0, 24, 49, 74, 98, 123, 148, 172, 197, 222], "dense_centers": [141, 202], "review_notes": "抽帧显示大部分液体持续落入杯内，杯把附近少量零散液滴未见阻断后续进展。"}
+{"id": "clean2_pour_liquid_into_cup_s0_l11", "coverage": "head_overview", "head_frames": [0, 18, 36, 54, 72, 90, 108, 126, 144, 163]}
+{"id": "clean2_pour_liquid_into_cup_s0_l12", "coverage": "head_overview", "head_frames": [0, 45, 79, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s0_l13", "coverage": "head_overview", "head_frames": [0, 45, 85, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s0_l14", "coverage": "head_overview", "head_frames": [0, 27, 55, 83, 111, 138, 166, 194, 222, 250]}
+{"id": "clean2_pour_liquid_into_cup_s0_l15", "coverage": "head_overview", "head_frames": [0, 45, 72, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s0_l16", "coverage": "head_overview", "head_frames": [0, 20, 41, 62, 83, 103, 124, 145, 166, 187]}
+{"id": "clean2_pour_liquid_into_cup_s0_l17", "coverage": "head_overview", "head_frames": [0, 22, 44, 67, 89, 112, 134, 157, 179, 202]}
+{"id": "clean2_pour_liquid_into_cup_s0_l18", "coverage": "three_view_dense", "head_frames": [0, 45, 46, 90, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [46, 277, 299, 345, 350], "status": "labeled", "events": [{"a": 52, "b": 287}, {"a": 348}], "notes": "第一次抬瓶后，右腕在第 52 帧看到瓶身开始偏离夹持。第 287 帧重新抓稳后开始稳定搬起同一瓶。第 348 帧蓝色液滴落在红杯外侧并逐渐扩展。"}
+{"id": "clean2_pour_liquid_into_cup_s0_l19", "coverage": "head_overview", "head_frames": [0, 22, 45, 68, 91, 114, 137, 160, 183, 206]}
+{"id": "clean2_pour_liquid_into_cup_s0_l20", "coverage": "head_overview", "head_frames": [0, 45, 85, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s0_l21", "coverage": "head_overview", "head_frames": [0, 45, 83, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s0_l22", "coverage": "head_overview", "head_frames": [0, 45, 83, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s0_l23", "coverage": "three_view_dense", "head_frames": [0, 45, 90, 111, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [111, 149], "status": "labeled", "events": [{"a": 117}], "notes": "第 117 帧白杯前方首次出现可辨杯外液滴，此后持续流入同一区域并积聚，未见稳定调整。"}
+{"id": "clean2_pour_liquid_into_cup_s0_l24", "coverage": "head_overview", "head_frames": [0, 45, 84, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s0_l25", "coverage": "head_overview", "head_frames": [0, 22, 44, 67, 89, 111, 128, 134, 156, 178, 201]}
+{"id": "clean2_pour_liquid_into_cup_s0_l26", "coverage": "head_overview", "head_frames": [0, 45, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s0_l27", "coverage": "head_overview", "head_frames": [0, 45, 90, 99, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s0_l28", "coverage": "head_overview", "head_frames": [0, 45, 90, 95, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s0_l29", "coverage": "head_overview", "head_frames": [0, 45, 83, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s0_l30", "coverage": "head_overview", "head_frames": [0, 45, 75, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s0_l31", "coverage": "head_overview", "head_frames": [0, 45, 90, 94, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s0_l32", "coverage": "head_overview", "head_frames": [0, 45, 90, 111, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s0_l33", "coverage": "head_overview", "head_frames": [0, 45, 81, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s0_l34", "coverage": "head_overview", "head_frames": [0, 20, 40, 61, 81, 101, 122, 142, 162, 183]}
+{"id": "clean2_pour_liquid_into_cup_s0_l35", "coverage": "three_view_dense", "head_frames": [0, 33, 44, 45, 90, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [41, 358, 395], "review_notes": "腕部看到台面已经有远离杯口的蓝色液体，原候选第 44 帧只对应瓶身滑动。后段杯外出液起点需扩大回看。", "status": "pending"}
+{"id": "clean2_pour_liquid_into_cup_s0_l36", "coverage": "head_overview", "head_frames": [0, 23, 46, 70, 93, 116, 140, 163, 186, 210]}
+{"id": "clean2_pour_liquid_into_cup_s0_l37", "coverage": "head_overview", "head_frames": [0, 18, 37, 56, 74, 93, 112, 130, 149, 168]}
+{"id": "clean2_pour_liquid_into_cup_s0_l38", "coverage": "head_overview", "head_frames": [0, 45, 80, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s0_l39", "coverage": "three_view_dense", "head_frames": [0, 32, 45, 90, 132, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [35, 269, 278, 329], "status": "labeled", "events": [{"a": 38, "b": 284}, {"a": 332}], "notes": "第一次抬瓶后第 38 帧，左腕显示瓶身开始滑脱。第 284 帧重抓后瓶身稳定随夹爪离开桌面。第 332 帧杯右前方出现液滴，后续形成明显积液。"}
+{"id": "clean2_pour_liquid_into_cup_s0_l40", "coverage": "head_overview", "head_frames": [0, 45, 90, 108, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s0_l41", "coverage": "head_overview", "head_frames": [0, 22, 44, 66, 88, 111, 133, 155, 177, 200]}
+{"id": "clean2_pour_liquid_into_cup_s0_l42", "coverage": "head_overview", "head_frames": [0, 21, 42, 64, 85, 106, 128, 149, 170, 192]}
+{"id": "clean2_pour_liquid_into_cup_s0_l43", "coverage": "head_overview", "head_frames": [0, 45, 90, 103, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s0_l44", "coverage": "three_view_dense", "head_frames": [0, 45, 70, 75, 90, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [73, 307, 320, 331, 353], "status": "labeled", "events": [{"a": 76, "b": 304}, {"a": 331}], "notes": "首次抬瓶时第 76 帧瓶身已脱离稳定夹持，后续掉在桌面。第 304 帧重抓后瓶身随左爪稳定抬起。第 331 帧蓝色液流落到杯口外，随后在杯后侧形成积液。"}
+{"id": "clean2_pour_liquid_into_cup_s0_l45", "coverage": "head_overview", "head_frames": [0, 45, 87, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s0_l46", "coverage": "head_overview", "head_frames": [0, 18, 36, 55, 73, 91, 110, 128, 146, 165]}
+{"id": "clean2_pour_liquid_into_cup_s0_l47", "coverage": "three_view_dense", "head_frames": [0, 34, 43, 45, 90, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [40, 165, 196, 202], "review_notes": "后段曾重新带动瓶身，但瓶身到第 199 帧再次脱离夹手并滚到杯旁。抽样之间尚无法确认何时形成持续稳定的搬运。", "status": "pending"}
+{"id": "clean2_pour_liquid_into_cup_s0_l48", "coverage": "head_overview", "head_frames": [0, 18, 37, 56, 74, 93, 112, 130, 149, 168]}
+{"id": "clean2_pour_liquid_into_cup_s0_l49", "coverage": "head_overview", "head_frames": [0, 23, 46, 70, 93, 116, 140, 163, 186, 210]}
+{"id": "clean2_pour_liquid_into_cup_s0_l50", "coverage": "three_view_dense", "head_frames": [0, 45, 80, 90, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [80, 89], "status": "labeled", "events": [{"a": 80}], "notes": "第 80 帧白杯明显向前倾斜，后续倒在桌面且液体洒出。到片尾未看到杯体复位。"}
+{"id": "clean2_pour_liquid_into_cup_s0_l51", "coverage": "head_overview", "head_frames": [0, 45, 90, 99, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s0_l52", "coverage": "head_overview", "head_frames": [0, 45, 90, 100, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s0_l53", "coverage": "head_overview", "head_frames": [0, 30, 45, 80, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s0_l54", "coverage": "three_view_dense", "head_frames": [0, 45, 57, 90, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [57, 104, 189], "review_notes": "左腕近景显示杯身先被带起并倾倒，瓶仍留在原位附近；支持既有杯体失稳点。"}
+{"id": "clean2_pour_liquid_into_cup_s1_l0", "coverage": "head_overview", "head_frames": [0, 22, 45, 68, 91, 114, 137, 160, 183, 206]}
+{"id": "clean2_pour_liquid_into_cup_s1_l1", "coverage": "head_overview", "head_frames": [0, 45, 90, 97, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l2", "coverage": "three_view_dense", "head_frames": [0, 45, 90, 114, 115, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [114, 154], "status": "labeled", "events": [{"a": 114}], "notes": "第 114 帧右腕可见瓶身开始偏离夹爪。之后瓶身滑落横卧在杯旁。三机位未见这一刻有独立的液体洒漏。"}
+{"id": "clean2_pour_liquid_into_cup_s1_l3", "coverage": "head_overview", "head_frames": [0, 45, 81, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l4", "coverage": "head_overview", "head_frames": [0, 45, 75, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l5", "coverage": "head_overview", "head_frames": [0, 45, 82, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l6", "coverage": "head_overview", "head_frames": [0, 45, 79, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l7", "coverage": "three_view_dense", "head_frames": [0, 34, 45, 46, 90, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [41, 257, 263, 321, 322], "status": "labeled", "events": [{"a": 41, "b": 266}, {"a": 324}], "notes": "第 41 帧右腕可见初次抓瓶后瓶身偏斜脱离。第 266 帧夹爪重新抓牢并持续搬起同一瓶。第 324 帧杯左边出现蓝色液流，随后形成积液。"}
+{"id": "clean2_pour_liquid_into_cup_s1_l8", "coverage": "head_overview", "head_frames": [0, 45, 90, 93, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l9", "coverage": "head_overview", "head_frames": [0, 21, 43, 64, 86, 107, 129, 150, 172, 194]}
+{"id": "clean2_pour_liquid_into_cup_s1_l10", "coverage": "head_overview", "head_frames": [0, 45, 82, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l11", "coverage": "head_overview", "head_frames": [0, 23, 47, 70, 94, 117, 141, 164, 188, 212]}
+{"id": "clean2_pour_liquid_into_cup_s1_l12", "coverage": "three_view_dense", "head_frames": [0, 41, 45, 90, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [41, 203, 230, 268], "status": "labeled", "events": [{"a": 47, "b": 206}, {"a": 268}], "notes": "左腕可见首次抬瓶后第 47 帧瓶身滑脱。第 206 帧再次夹稳后稳定抬瓶。第 268 帧杯前侧出现蓝色液滴，后续扩大为积液。"}
+{"id": "clean2_pour_liquid_into_cup_s1_l13", "coverage": "head_overview", "head_frames": [0, 18, 37, 56, 74, 93, 112, 130, 149, 168]}
+{"id": "clean2_pour_liquid_into_cup_s1_l14", "coverage": "head_overview", "head_frames": [0, 19, 39, 58, 78, 97, 117, 136, 156, 176]}
+{"id": "clean2_pour_liquid_into_cup_s1_l15", "coverage": "head_overview", "head_frames": [0, 45, 65, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l16", "coverage": "head_overview", "head_frames": [0, 45, 90, 104, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l17", "coverage": "three_view_dense", "head_frames": [0, 45, 64, 90, 135, 180, 226, 269, 271, 316, 361, 407], "dense_centers": [64, 269], "review_notes": "初次倒液出现明显杯外积液。第 269 帧后瓶身有相对夹爪位移，需跟踪后段是否构成独立滑脱。", "status": "pending"}
+{"id": "clean2_pour_liquid_into_cup_s1_l18", "coverage": "head_overview", "head_frames": [0, 38, 44, 45, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l19", "coverage": "head_overview", "head_frames": [0, 45, 79, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l20", "coverage": "head_overview", "head_frames": [0, 45, 90, 101, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l21", "coverage": "head_overview", "head_frames": [0, 19, 39, 58, 78, 97, 117, 136, 156, 176]}
+{"id": "clean2_pour_liquid_into_cup_s1_l22", "coverage": "three_view_dense", "head_frames": [0, 32, 45, 90, 121, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [32, 121, 365], "status": "pending", "events": [{"a": 38}], "notes": "右腕在第 38 帧出现瓶身滑脱；第 121 帧附近爪又接触瓶身，但未确认重新形成持续搬运或独立的另一事件。"}
+{"id": "clean2_pour_liquid_into_cup_s1_l23", "coverage": "head_overview", "head_frames": [0, 21, 42, 64, 85, 107, 128, 150, 171, 193]}
+{"id": "clean2_pour_liquid_into_cup_s1_l24", "coverage": "head_overview", "head_frames": [0, 45, 89, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l25", "coverage": "head_overview", "head_frames": [0, 45, 88, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l26", "coverage": "head_overview", "head_frames": [0, 22, 44, 66, 88, 111, 133, 155, 177, 200]}
+{"id": "clean2_pour_liquid_into_cup_s1_l27", "coverage": "head_overview", "head_frames": [0, 19, 38, 57, 76, 96, 115, 134, 153, 173]}
+{"id": "clean2_pour_liquid_into_cup_s1_l28", "coverage": "head_overview", "head_frames": [0, 45, 90, 98, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l29", "coverage": "head_overview", "head_frames": [0, 19, 38, 57, 76, 95, 114, 133, 152, 172]}
+{"id": "clean2_pour_liquid_into_cup_s1_l30", "coverage": "head_overview", "head_frames": [0, 25, 51, 77, 103, 128, 154, 180, 206, 232]}
+{"id": "clean2_pour_liquid_into_cup_s1_l31", "coverage": "head_overview", "head_frames": [0, 45, 80, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l32", "coverage": "three_view_dense", "head_frames": [0, 40, 45, 90, 135, 180, 208, 226, 271, 316, 361, 407], "dense_centers": [40, 275, 278, 382, 388], "status": "labeled", "events": [{"a": 43, "b": 281}, {"a": 388}], "notes": "首次抬瓶后右腕显示瓶身滑动离开。第 281 帧重抓后稳定抬瓶。第 388 帧接近杯口时瓶身相对夹爪下降并滑落，最终横卧在杯旁。"}
+{"id": "clean2_pour_liquid_into_cup_s1_l33", "coverage": "head_overview", "head_frames": [0, 45, 67, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l34", "coverage": "head_overview", "head_frames": [0, 22, 44, 67, 89, 111, 134, 156, 178, 201]}
+{"id": "clean2_pour_liquid_into_cup_s1_l35", "coverage": "head_overview", "head_frames": [0, 45, 90, 126, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l36", "coverage": "three_view_dense", "head_frames": [0, 44, 45, 50, 90, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [47, 227, 249], "status": "pending", "events": [{"a": 47, "b": 224}, {"a": 230}], "notes": "右腕第 47 帧显示瓶身开始滑脱，随后瓶身倒在桌面。第 224 帧重新夹起并抬离桌面，第 230 帧瓶身再次向下滑落。后段还需确认是否再次持续抬起。"}
+{"id": "clean2_pour_liquid_into_cup_s1_l37", "coverage": "head_overview", "head_frames": [0, 24, 48, 72, 96, 121, 145, 169, 193, 218]}
+{"id": "clean2_pour_liquid_into_cup_s1_l38", "coverage": "head_overview", "head_frames": [0, 45, 90, 108, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l39", "coverage": "head_overview", "head_frames": [0, 45, 82, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l40", "coverage": "head_overview", "head_frames": [0, 45, 89, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l41", "coverage": "head_overview", "head_frames": [0, 45, 78, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l42", "coverage": "head_overview", "head_frames": [0, 23, 47, 71, 94, 118, 142, 165, 189, 213]}
+{"id": "clean2_pour_liquid_into_cup_s1_l43", "coverage": "head_overview", "head_frames": [0, 45, 90, 98, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l44", "coverage": "head_overview", "head_frames": [0, 45, 89, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l45", "coverage": "head_overview", "head_frames": [0, 45, 86, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l46", "coverage": "three_view_dense", "head_frames": [0, 45, 60, 90, 135, 139, 180, 226, 271, 316, 361, 407], "dense_centers": [60, 139], "status": "pending", "events": [{"a": 57}], "notes": "右腕显示第 57 帧瓶身脱离夹爪并倒向桌面。此后夹手反复接近，但未形成可见的稳定持瓶或出液。"}
+{"id": "clean2_pour_liquid_into_cup_s1_l47", "coverage": "head_overview", "head_frames": [0, 24, 48, 73, 97, 122, 146, 171, 195, 220]}
+{"id": "clean2_pour_liquid_into_cup_s1_l48", "coverage": "head_overview", "head_frames": [0, 19, 38, 58, 77, 97, 116, 136, 155, 175]}
+{"id": "clean2_pour_liquid_into_cup_s1_l49", "coverage": "head_overview", "head_frames": [0, 45, 88, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l50", "coverage": "head_overview", "head_frames": [0, 45, 88, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l51", "coverage": "head_overview", "head_frames": [0, 19, 38, 58, 77, 96, 116, 135, 154, 174]}
+{"id": "clean2_pour_liquid_into_cup_s1_l52", "coverage": "head_overview", "head_frames": [0, 45, 82, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l53", "coverage": "head_overview", "head_frames": [0, 45, 89, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s1_l54", "coverage": "head_overview", "head_frames": [0, 45, 82, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l0", "coverage": "head_overview", "head_frames": [0, 16, 33, 50, 67, 83, 100, 117, 134, 151]}
+{"id": "clean2_pour_liquid_into_cup_s2_l1", "coverage": "head_overview", "head_frames": [0, 45, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l2", "coverage": "head_overview", "head_frames": [0, 45, 90, 95, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l3", "coverage": "head_overview", "head_frames": [0, 45, 90, 119, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l4", "coverage": "head_overview", "head_frames": [0, 45, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l5", "coverage": "head_overview", "head_frames": [0, 45, 83, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l6", "coverage": "head_overview", "head_frames": [0, 45, 90, 115, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l7", "coverage": "head_overview", "head_frames": [0, 23, 46, 69, 92, 115, 138, 161, 184, 208]}
+{"id": "clean2_pour_liquid_into_cup_s2_l8", "coverage": "head_overview", "head_frames": [0, 19, 39, 58, 78, 97, 117, 136, 156, 176]}
+{"id": "clean2_pour_liquid_into_cup_s2_l9", "coverage": "head_overview", "head_frames": [0, 24, 48, 73, 97, 121, 146, 170, 194, 219]}
+{"id": "clean2_pour_liquid_into_cup_s2_l10", "coverage": "head_overview", "head_frames": [0, 45, 90, 117, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l11", "coverage": "head_overview", "head_frames": [0, 18, 37, 56, 74, 93, 112, 130, 149, 168]}
+{"id": "clean2_pour_liquid_into_cup_s2_l12", "coverage": "head_overview", "head_frames": [0, 45, 75, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l13", "coverage": "three_view_dense", "head_frames": [0, 18, 36, 55, 73, 91, 110, 128, 146, 149, 165], "dense_centers": [149], "review_notes": "杯底附近仅见少量零散蓝点，杯内液位继续增长到片尾。原候选是否影响进展无法确认。", "status": "pending"}
+{"id": "clean2_pour_liquid_into_cup_s2_l14", "coverage": "head_overview", "head_frames": [0, 45, 81, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l15", "coverage": "head_overview", "head_frames": [0, 45, 75, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l16", "coverage": "head_overview", "head_frames": [0, 21, 43, 65, 87, 108, 130, 152, 174, 196]}
+{"id": "clean2_pour_liquid_into_cup_s2_l17", "coverage": "head_overview", "head_frames": [0, 45, 90, 92, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l18", "coverage": "head_overview", "head_frames": [0, 16, 33, 50, 67, 83, 100, 117, 134, 151]}
+{"id": "clean2_pour_liquid_into_cup_s2_l19", "coverage": "head_overview", "head_frames": [0, 45, 87, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l20", "coverage": "head_overview", "head_frames": [0, 45, 90, 105, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l21", "coverage": "three_view_dense", "head_frames": [0, 45, 56, 90, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [50, 201], "status": "pending", "events": [{"a": 56}], "notes": "第 56 帧左腕可见瓶身离开夹爪内侧，随后近桌面反复尝试接触，没有形成可确认的持续入杯。"}
+{"id": "clean2_pour_liquid_into_cup_s2_l22", "coverage": "head_overview", "head_frames": [0, 45, 90, 92, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l23", "coverage": "head_overview", "head_frames": [0, 45, 85, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l24", "coverage": "head_overview", "head_frames": [0, 24, 49, 73, 98, 122, 138, 147, 171, 196, 221]}
+{"id": "clean2_pour_liquid_into_cup_s2_l25", "coverage": "head_overview", "head_frames": [0, 45, 90, 97, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l26", "coverage": "three_view_dense", "head_frames": [0, 43, 45, 90, 135, 180, 200, 226, 271, 316, 361, 407], "dense_centers": [43, 163, 200, 248], "status": "labeled", "events": [{"a": 46, "b": 173}, {"a": 203}], "notes": "第 46 帧瓶体相对右爪滑动并留回桌面。第 173 帧重抓后稳定带起瓶子。第 203 帧再次失去抓持，瓶身跌到桌面上。"}
+{"id": "clean2_pour_liquid_into_cup_s2_l27", "coverage": "head_overview", "head_frames": [0, 45, 90, 135, 174, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l28", "coverage": "head_overview", "head_frames": [0, 21, 43, 65, 87, 109, 131, 153, 175, 197]}
+{"id": "clean2_pour_liquid_into_cup_s2_l29", "coverage": "head_overview", "head_frames": [0, 45, 90, 94, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l30", "coverage": "head_overview", "head_frames": [0, 16, 33, 50, 67, 84, 101, 118, 135, 152]}
+{"id": "clean2_pour_liquid_into_cup_s2_l31", "coverage": "head_overview", "head_frames": [0, 45, 73, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l32", "coverage": "head_overview", "head_frames": [0, 45, 78, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l33", "coverage": "three_view_dense", "head_frames": [0, 45, 51, 72, 90, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [60, 248, 275], "review_notes": "后段右腕看见远离杯口的杯外积液，原第 72 帧处主要是瓶身失稳。需补查首次可辨出液边界。", "status": "pending"}
+{"id": "clean2_pour_liquid_into_cup_s2_l34", "coverage": "head_overview", "head_frames": [0, 45, 80, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l35", "coverage": "head_overview", "head_frames": [0, 45, 90, 115, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l36", "coverage": "head_overview", "head_frames": [0, 45, 84, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l37", "coverage": "head_overview", "head_frames": [0, 45, 90, 115, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l38", "coverage": "head_overview", "head_frames": [0, 45, 86, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l39", "coverage": "head_overview", "head_frames": [0, 45, 79, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l40", "coverage": "three_view_dense", "head_frames": [0, 19, 45, 90, 135, 180, 226, 271, 316, 339, 361, 407], "dense_centers": [19, 280, 339, 348], "status": "pending", "events": [{"a": 351}], "notes": "第 351 帧右腕明确看到瓶口附近有液体滴落，头部画面显示杯口仍在较远位置。早段抓瓶受阻及可能恢复的精确起点仍待核。"}
+{"id": "clean2_pour_liquid_into_cup_s2_l41", "coverage": "head_overview", "head_frames": [0, 45, 80, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l42", "coverage": "head_overview", "head_frames": [0, 45, 89, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l43", "coverage": "head_overview", "head_frames": [0, 22, 45, 67, 90, 112, 135, 157, 180, 203]}
+{"id": "clean2_pour_liquid_into_cup_s2_l44", "coverage": "three_view_dense", "head_frames": [0, 45, 89, 90, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [89, 117], "status": "labeled", "events": [{"a": 89}], "notes": "第 89 帧杯体已开始歪斜，随后向前倒到桌面并形成积液，晚段未见杯体复位。"}
+{"id": "clean2_pour_liquid_into_cup_s2_l45", "coverage": "head_overview", "head_frames": [0, 45, 90, 113, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l46", "coverage": "head_overview", "head_frames": [0, 19, 38, 57, 76, 96, 111, 115, 134, 153, 173]}
+{"id": "clean2_pour_liquid_into_cup_s2_l47", "coverage": "three_view_dense", "head_frames": [0, 45, 79, 90, 135, 168, 180, 226, 271, 316, 361, 407], "dense_centers": [79, 168, 307], "review_notes": "第 82 帧附近已有明显杯外液流。后段腕部显示瓶身脱离与重新接触，仍需配对是否形成持续抓稳。", "status": "pending"}
+{"id": "clean2_pour_liquid_into_cup_s2_l48", "coverage": "head_overview", "head_frames": [0, 45, 90, 103, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l49", "coverage": "head_overview", "head_frames": [0, 45, 75, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l50", "coverage": "head_overview", "head_frames": [0, 23, 47, 71, 95, 118, 142, 166, 190, 214]}
+{"id": "clean2_pour_liquid_into_cup_s2_l51", "coverage": "head_overview", "head_frames": [0, 45, 89, 90, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l52", "coverage": "head_overview", "head_frames": [0, 45, 90, 100, 135, 180, 226, 271, 316, 361, 407]}
+{"id": "clean2_pour_liquid_into_cup_s2_l53", "coverage": "head_overview", "head_frames": [0, 23, 46, 69, 92, 115, 138, 161, 184, 208]}
+{"id": "clean2_pour_liquid_into_cup_s2_l54", "coverage": "three_view_dense", "head_frames": [0, 45, 90, 135, 180, 226, 271, 316, 361, 407], "dense_centers": [133, 199, 203, 329], "review_notes": "三机位显示右爪多次从瓶所在方向撤回，瓶仍在桌上、杯口无液体。首次失去可靠抓持的时刻仍受遮挡，暂未定点。", "status": "pending"}

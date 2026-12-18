@@ -1,0 +1,195 @@
+--- a/objstate.py
++++ b/objstate.py
+@@ -766,6 +766,18 @@
+     report = {"row": int(k), "step": int(np.asarray(data["step_idx"])[k]), "types": {},
+               "skipped_types": sorted(skip)}
+     missing = []
++    # USD (render-side) pose writes: the PhysX tensor-view teleport above does
++    # not reach the prims Hydra renders while the simulation is not stepping.
++    usd_render = {"ok": 0, "other": {}}
++
++    def _mirror(pos, quat, obj):
++        if not sync_usd:
++            return
++        res = write_render_pose(obj, pos, quat, verbose=verbose)
++        if res == "ok":
++            usd_render["ok"] += 1
++        else:
++            usd_render["other"][res] = usd_render["other"].get(res, 0) + 1
+ 
+     def _v(a):
+         return _np(a).reshape(-1)
+@@ -797,6 +809,7 @@
+                     gp = _np(obj.get_world_pose()[0]).reshape(3)
+                 errs.append(float(np.abs(gp - p).max()))
+                 n_done += 1
++                _mirror(p, q, obj)
+             except Exception as exc:  # noqa: BLE001
+                 missing.append(f"{key}({type(exc).__name__}:{exc})")
+         report["types"]["rigid"] = {
+@@ -831,6 +844,10 @@
+                 if root_all is not None:
+                     obj.set_world_pose(position=_np(root_all[k][j][:3]),
+                                        orientation=_np(root_all[k][j][3:7]))
++                    # (no USD mirror: rigid/dynamic bodies are the broken
++                    # path; scene articulations were already correct --
++                    # measured put_bottles s1/l41 step 200 with articulations
++                    # skipped, arm links match the recorded frame)
+                 cur = _v(obj.get_current_joint_positions())
+                 n = min(len(cur), int(mask.sum()))
+                 errs.append(float(np.abs(cur[:n] - p[mask][:n]).max()) if n else 0.0)
+@@ -871,6 +888,11 @@
+                 try:
+                     obj.set_world_pose(position=_np(roots[k][j][:3]),
+                                        orientation=_np(roots[k][j][3:7]))
++                    # NOTE: do NOT mirror the garment root into USD. The cloth
++                    # *points* are written straight into the USD points
++                    # attribute (the render source); adding the root xform on
++                    # top made the frame worse (measured fold_clothes s0/l0
++                    # step 200: ncc 0.9958 -> 0.9890, strong-diff 0.28 % -> 2.53 %).
+                     res["root"] = "ok"
+                 except Exception as exc:  # noqa: BLE001
+                     res["root"] = f"failed({type(exc).__name__})"
+@@ -916,6 +938,7 @@
+ 
+     report["missing"] = missing
+     if sync_usd:
++        report["usd_render"] = usd_render
+         report["usd_synced"] = sync_sim_to_usd(verbose=verbose)
+     # a failed robot write is as fatal as a missing object: the scene would be
+     # half-restored and every frame produced from it is silently wrong
+@@ -1032,24 +1055,116 @@
+     return per
+ 
+ 
++def _usd_stage():
++    import omni.usd
++
++    return omni.usd.get_context().get_stage()
++
++
++def write_render_pose(obj, position, orientation, verbose: bool = False) -> str:
++    """Write an object's world pose into the **USD prim that Hydra renders**.
++
++    Why this exists (root cause of the "restore worked but the picture did not
++    move" bug, measured 2026-11-11 on put_bottles s1/l41 step 200):
++
++    ``RigidPrim.set_world_pose`` (isaacsim.core.prims, used by
++    ``RigidObject.set_world_pose``) writes the *PhysX tensor view* only -- a
++    read-back through ``get_world_pose()`` is exact (0.000000), but the USD
++    ``xformOp:translate``/``xformOp:orient`` of the body prim is left at
++    whatever value the last physics **step** wrote. This project renders with
++    ``use_fabric=False`` (verified at runtime: ``/physics/fabricEnabled=false``,
++    ``SimulationManager.get_backend() == 'torch'``, ``sim._fabric_iface is
++    None``), so Hydra reads USD -> the first frames after a teleport show the
++    pre-teleport scene.
++
++    ``IPhysx.update_transformations(True, True)`` does **not** close that gap on
++    Isaac Sim 5.1 / physx 107.3 with the CPU backend: it returns without
++    raising, but measured USD position error stays at 0.56954 m and the
++    rendered frame does not change. A physics step does close it (write-back
++    happens inside ``simulate()``), but a step moves the state by one dt.
++
++    Writing the USD xform directly keeps ``--restore-settle 0`` exact:
++    measured strong-diff vs the recorded frame 2.96 % -> 0.11 % (ncc 0.9251 ->
++    0.9964) and the USD error drops to 0.000000 m.
++
++    Returns a short status string ("ok", "no_prim", ...) for the report.
++    """
++    try:
++        from pxr import Gf, Usd, UsdGeom
++    except Exception as exc:  # noqa: BLE001
++        return f"no_pxr({type(exc).__name__})"
++    path = _path_of(obj)
++    if not path:
++        return "no_path"
++    try:
++        stage = _usd_stage()
++    except Exception:  # noqa: BLE001
++        return "no_stage"
++    if stage is None:
++        return "no_stage"
++    prim = stage.GetPrimAtPath(path)
++    if not prim or not prim.IsValid():
++        return "no_prim"
++    p = _np(position).reshape(3).astype(float)
++    q = _np(orientation).reshape(4).astype(float)
++    nq = float(np.linalg.norm(q))
++    if nq > 0:
++        q = q / nq
++    try:
++        xf = UsdGeom.Xformable(prim)
++        ops = {op.GetOpName(): op for op in xf.GetOrderedXformOps()}
++        tr_op = ops.get("xformOp:translate")
++        rot_op = ops.get("xformOp:orient")
++        if tr_op is None and rot_op is None:
++            return "no_xform_ops"
++        # world -> local (the body prim sits under the env root, which carries
++        # the env origin; ignore it and the prim jumps by the env spacing)
++        cache = UsdGeom.XformCache(Usd.TimeCode.Default())
++        parent_world = cache.GetLocalToWorldTransform(prim.GetParent())
++        world = Gf.Matrix4d().SetRotate(
++            Gf.Quatd(float(q[0]), Gf.Vec3d(float(q[1]), float(q[2]), float(q[3]))))
++        world.SetTranslateOnly(Gf.Vec3d(float(p[0]), float(p[1]), float(p[2])))
++        local = world * parent_world.GetInverse()
++        t = local.ExtractTranslation()
++        if tr_op is not None:
++            prec = tr_op.GetPrecision()
++            if prec == UsdGeom.XformOp.PrecisionDouble:
++                tr_op.Set(Gf.Vec3d(t[0], t[1], t[2]))
++            else:
++                tr_op.Set(Gf.Vec3f(t[0], t[1], t[2]))
++        if rot_op is not None:
++            quat = local.ExtractRotationQuat()
++            imag = quat.GetImaginary()
++            real = quat.GetReal()
++            if rot_op.GetPrecision() == UsdGeom.XformOp.PrecisionDouble:
++                rot_op.Set(Gf.Quatd(real, Gf.Vec3d(imag[0], imag[1], imag[2])))
++            else:
++                rot_op.Set(Gf.Quatf(real, Gf.Vec3f(imag[0], imag[1], imag[2])))
++        return "ok"
++    except Exception as exc:  # noqa: BLE001
++        if verbose:
++            print(f"[objstate] WARN usd pose write failed {path}: "
++                  f"{type(exc).__name__}: {exc}", flush=True)
++        return f"failed({type(exc).__name__})"
++
++
+ def sync_sim_to_usd(verbose: bool = False) -> bool:
+-    """Push the teleported physics state into USD *without* stepping physics.
++    """Ask PhysX to push its transforms into USD without stepping.
+ 
+-    The renderer reads USD (this project runs with ``use_fabric=False``) and
+-    PhysX only writes its result back to USD while simulating, so the first
+-    frame rendered after a teleport would otherwise still show the pre-teleport
+-    scene -- measured: 9.6 % strong-diff for a perfect teleport versus 0.005 %
+-    for the replay path. ``PhysX.update_transformations(True, True)`` performs
+-    that write-back directly (``updateToFastCache``, ``updateToUsd``), so the
+-    suffix frame 0 can stay aligned with the rollout's switch frame with
+-    ``--restore-settle 0``.
++    Kept for compatibility, but on this build it is a no-op for teleported
++    rigid bodies: measured USD error 0.56954 m before *and* after the call and
++    no change in the rendered frame, even though the call returns without
++    raising. The actual fix is :func:`write_render_pose`, which the restore
++    path calls for every object it teleports; this function is still useful on
++    fabric-based setups (`/physics/fabricEnabled=true`) and costs microseconds.
+     """
+     try:
+         import omni.physx
+         iface = omni.physx.get_physx_interface()
+         iface.update_transformations(True, True)
+         if verbose:
+-            print("[objstate] PhysX -> USD transformation sync done", flush=True)
++            print("[objstate] PhysX update_transformations(True, True) called "
++                  "(no-op for teleports when use_fabric=False)", flush=True)
+         return True
+     except Exception as exc:  # noqa: BLE001
+         if verbose:
+@@ -1148,6 +1263,7 @@
+     "restore_task_state",
+     "sync_sim_to_usd",
+     "warm_render_state",
++    "write_render_pose",
+     "settle",
+     "step_index",
+ ]

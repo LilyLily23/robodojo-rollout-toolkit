@@ -1,0 +1,330 @@
+{"id": "clean1_stack_bowls_s0_l0", "coverage": "head_overview", "head_frames": [0, 35, 70, 105, 140, 176, 211, 246, 281, 317]}
+{"id": "clean1_stack_bowls_s0_l1", "coverage": "head_overview", "head_frames": [0, 90, 181, 255, 271, 362, 452, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s0_l2", "coverage": "head_overview", "head_frames": [0, 31, 63, 95, 127, 159, 191, 223, 255, 287]}
+{"id": "clean1_stack_bowls_s0_l3", "coverage": "head_overview", "head_frames": [0, 53, 106, 159, 212, 265, 318, 371, 424, 477]}
+{"id": "clean1_stack_bowls_s0_l4", "coverage": "head_overview", "head_frames": [0, 59, 119, 179, 239, 299, 359, 419, 479, 539]}
+{"id": "clean1_stack_bowls_s0_l5", "coverage": "head_overview", "head_frames": [0, 38, 76, 114, 152, 190, 228, 266, 304, 343]}
+{"id": "clean1_stack_bowls_s0_l6", "coverage": "head_overview", "head_frames": [0, 51, 103, 155, 207, 209, 259, 311, 363, 380, 415, 467]}
+{"id": "clean1_stack_bowls_s0_l7", "coverage": "head_overview", "head_frames": [0, 59, 118, 178, 237, 297, 356, 416, 475, 535]}
+{"id": "clean1_stack_bowls_s0_l8", "coverage": "head_overview", "head_frames": [0, 49, 99, 149, 198, 248, 298, 347, 397, 447]}
+{"id": "clean1_stack_bowls_s0_l9", "coverage": "head_overview", "head_frames": [0, 60, 120, 180, 240, 301, 361, 421, 481, 542]}
+{"id": "clean1_stack_bowls_s0_l10", "coverage": "head_overview", "head_frames": [0, 35, 70, 106, 141, 177, 212, 248, 283, 319]}
+{"id": "clean1_stack_bowls_s0_l11", "coverage": "head_overview", "head_frames": [0, 87, 174, 262, 290, 349, 437, 524, 612, 699, 725, 787]}
+{"id": "clean1_stack_bowls_s0_l12", "coverage": "head_overview", "head_frames": [0, 90, 181, 258, 271, 362, 452, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s0_l13", "coverage": "head_overview", "head_frames": [0, 42, 84, 127, 169, 211, 254, 296, 338, 381]}
+{"id": "clean1_stack_bowls_s0_l14", "coverage": "head_overview", "head_frames": [0, 68, 137, 206, 275, 344, 413, 482, 551, 620]}
+{"id": "clean1_stack_bowls_s0_l15", "coverage": "head_overview", "head_frames": [0, 67, 134, 202, 269, 337, 404, 472, 539, 607]}
+{"id": "clean1_stack_bowls_s0_l16", "coverage": "head_overview", "head_frames": [0, 29, 59, 88, 118, 147, 177, 206, 236, 266]}
+{"id": "clean1_stack_bowls_s0_l17", "coverage": "head_overview", "head_frames": [0, 68, 137, 206, 275, 344, 413, 482, 551, 620]}
+{"id": "clean1_stack_bowls_s0_l18", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 418, 452, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s0_l19", "coverage": "head_overview", "head_frames": [0, 90, 181, 251, 271, 362, 452, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s0_l20", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 488, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s0_l21", "coverage": "head_overview", "head_frames": [0, 53, 107, 161, 214, 268, 322, 375, 429, 483]}
+{"id": "clean1_stack_bowls_s0_l22", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 491, 522, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s0_l23", "coverage": "head_overview", "head_frames": [0, 31, 62, 93, 124, 155, 186, 217, 248, 279]}
+{"id": "clean1_stack_bowls_s0_l24", "coverage": "head_overview", "head_frames": [0, 45, 90, 135, 180, 225, 270, 315, 360, 405]}
+{"id": "clean1_stack_bowls_s0_l25", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 290, 362, 452, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s0_l26", "coverage": "head_overview", "head_frames": [0, 65, 130, 196, 261, 327, 392, 458, 523, 589]}
+{"id": "clean1_stack_bowls_s0_l27", "coverage": "head_overview", "head_frames": [0, 90, 181, 255, 271, 362, 412, 452, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s0_l28", "coverage": "three_view_dense", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 724, 815], "dense_centers": [160, 220, 254, 320, 407], "status": "pending", "notes": "第 316 帧附近左爪结束一次抓取尝试时，左侧白碗随开爪留在桌面，后续未确认它与中间碗稳定合并。先前抓放阶段仍需对照。", "events": [{"a": 316}]}
+{"id": "clean1_stack_bowls_s0_l29", "coverage": "head_overview", "head_frames": [0, 48, 96, 145, 193, 242, 290, 339, 387, 436]}
+{"id": "clean1_stack_bowls_s0_l30", "coverage": "head_overview", "head_frames": [0, 58, 117, 176, 234, 293, 352, 410, 469, 528]}
+{"id": "clean1_stack_bowls_s0_l31", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 543, 548, 633, 724, 745, 815]}
+{"id": "clean1_stack_bowls_s0_l32", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 543, 613, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s0_l33", "coverage": "head_overview", "head_frames": [0, 90, 181, 263, 271, 362, 452, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s0_l34", "coverage": "head_overview", "head_frames": [0, 55, 110, 165, 220, 275, 330, 385, 440, 496]}
+{"id": "clean1_stack_bowls_s0_l35", "coverage": "head_overview", "head_frames": [0, 60, 120, 180, 240, 300, 360, 420, 480, 541]}
+{"id": "clean1_stack_bowls_s0_l36", "coverage": "head_overview", "head_frames": [0, 45, 91, 137, 183, 228, 274, 320, 366, 412]}
+{"id": "clean1_stack_bowls_s0_l37", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 396, 452, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s0_l38", "coverage": "head_overview", "head_frames": [0, 49, 99, 148, 198, 247, 297, 346, 396, 446]}
+{"id": "clean1_stack_bowls_s0_l39", "coverage": "head_overview", "head_frames": [0, 82, 164, 247, 308, 329, 412, 494, 577, 659, 673, 742]}
+{"id": "clean1_stack_bowls_s0_l40", "coverage": "head_overview", "head_frames": [0, 64, 128, 193, 257, 321, 386, 450, 514, 579]}
+{"id": "clean1_stack_bowls_s0_l41", "coverage": "head_overview", "head_frames": [0, 47, 94, 142, 189, 237, 284, 332, 379, 427]}
+{"id": "clean1_stack_bowls_s0_l42", "coverage": "head_overview", "head_frames": [0, 53, 107, 161, 215, 268, 322, 376, 430, 484]}
+{"id": "clean1_stack_bowls_s0_l43", "coverage": "head_overview", "head_frames": [0, 52, 104, 157, 209, 262, 314, 367, 419, 472]}
+{"id": "clean1_stack_bowls_s0_l44", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 457, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s0_l45", "coverage": "head_overview", "head_frames": [0, 47, 94, 141, 188, 235, 282, 329, 376, 424]}
+{"id": "clean1_stack_bowls_s0_l46", "coverage": "three_view_dense", "head_frames": [0, 48, 96, 145, 193, 242, 263, 290, 339, 387, 436], "dense_centers": [263, 318, 338, 355], "status": "labeled", "notes": "左爪将白碗靠在另一碗上以后，碗沿错开，两个碗在第 267 帧可辨地相互分离。第 363 帧左爪重新稳住桌上的白碗并朝邻碗抬起移动，随后形成稳定碗摞。", "events": [{"a": 267, "b": 363}]}
+{"id": "clean1_stack_bowls_s0_l47", "coverage": "head_overview", "head_frames": [0, 42, 84, 127, 169, 212, 254, 297, 339, 382]}
+{"id": "clean1_stack_bowls_s0_l48", "coverage": "head_overview", "head_frames": [0, 64, 129, 193, 258, 322, 387, 451, 516, 581]}
+{"id": "clean1_stack_bowls_s0_l49", "coverage": "head_overview", "head_frames": [0, 46, 92, 139, 185, 232, 278, 325, 371, 418]}
+{"id": "clean1_stack_bowls_s0_l50", "coverage": "head_overview", "head_frames": [0, 59, 119, 179, 238, 298, 358, 417, 477, 537]}
+{"id": "clean1_stack_bowls_s0_l51", "coverage": "head_overview", "head_frames": [0, 61, 123, 184, 246, 307, 369, 430, 492, 554]}
+{"id": "clean1_stack_bowls_s0_l52", "coverage": "head_overview", "head_frames": [0, 72, 144, 216, 288, 303, 360, 432, 504, 567, 576, 648]}
+{"id": "clean1_stack_bowls_s0_l53", "coverage": "head_overview", "head_frames": [0, 44, 89, 133, 178, 222, 267, 311, 356, 401]}
+{"id": "clean1_stack_bowls_s0_l54", "coverage": "head_overview", "head_frames": [0, 44, 88, 132, 176, 220, 264, 308, 352, 396]}
+{"id": "clean1_stack_bowls_s1_l0", "coverage": "head_overview", "head_frames": [0, 63, 126, 190, 253, 317, 380, 444, 507, 571]}
+{"id": "clean1_stack_bowls_s1_l1", "coverage": "head_overview", "head_frames": [0, 50, 101, 152, 203, 253, 304, 355, 406, 457]}
+{"id": "clean1_stack_bowls_s1_l2", "coverage": "head_overview", "head_frames": [0, 54, 108, 162, 216, 270, 324, 378, 432, 486]}
+{"id": "clean1_stack_bowls_s1_l3", "coverage": "head_overview", "head_frames": [0, 58, 116, 174, 232, 290, 348, 406, 464, 522]}
+{"id": "clean1_stack_bowls_s1_l4", "coverage": "head_overview", "head_frames": [0, 58, 117, 176, 234, 293, 352, 410, 469, 528]}
+{"id": "clean1_stack_bowls_s1_l5", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s1_l6", "coverage": "head_overview", "head_frames": [0, 77, 154, 231, 308, 385, 462, 514, 539, 616, 621, 693]}
+{"id": "clean1_stack_bowls_s1_l7", "coverage": "head_overview", "head_frames": [0, 59, 119, 178, 238, 297, 357, 416, 476, 536]}
+{"id": "clean1_stack_bowls_s1_l8", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 543, 621, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s1_l9", "coverage": "head_overview", "head_frames": [0, 46, 92, 138, 184, 230, 276, 322, 368, 415]}
+{"id": "clean1_stack_bowls_s1_l10", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 356, 362, 452, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s1_l11", "coverage": "head_overview", "head_frames": [0, 53, 106, 160, 213, 266, 320, 373, 426, 480]}
+{"id": "clean1_stack_bowls_s1_l12", "coverage": "head_overview", "head_frames": [0, 40, 81, 122, 163, 203, 244, 285, 326, 367]}
+{"id": "clean1_stack_bowls_s1_l13", "coverage": "head_overview", "head_frames": [0, 40, 81, 122, 162, 203, 244, 284, 325, 366]}
+{"id": "clean1_stack_bowls_s1_l14", "coverage": "head_overview", "head_frames": [0, 56, 112, 169, 225, 281, 338, 394, 450, 507]}
+{"id": "clean1_stack_bowls_s1_l15", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 543, 562, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s1_l16", "coverage": "head_overview", "head_frames": [0, 68, 136, 205, 273, 341, 410, 478, 546, 615]}
+{"id": "clean1_stack_bowls_s1_l17", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 277, 321, 362, 452, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s1_l18", "coverage": "head_overview", "head_frames": [0, 54, 108, 162, 216, 270, 324, 378, 432, 486]}
+{"id": "clean1_stack_bowls_s1_l19", "coverage": "head_overview", "head_frames": [0, 54, 108, 163, 217, 271, 326, 380, 434, 489]}
+{"id": "clean1_stack_bowls_s1_l20", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 468, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s1_l21", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 405, 452, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s1_l22", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 543, 621, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s1_l23", "coverage": "head_overview", "head_frames": [0, 61, 123, 185, 246, 308, 370, 431, 493, 555]}
+{"id": "clean1_stack_bowls_s1_l24", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 318, 352, 362, 452, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s1_l25", "coverage": "head_overview", "head_frames": [0, 76, 153, 230, 307, 383, 441, 460, 537, 614, 625, 691]}
+{"id": "clean1_stack_bowls_s1_l26", "coverage": "head_overview", "head_frames": [0, 79, 158, 237, 316, 395, 474, 553, 632, 711]}
+{"id": "clean1_stack_bowls_s1_l27", "coverage": "head_overview", "head_frames": [0, 67, 134, 202, 269, 337, 404, 472, 539, 607]}
+{"id": "clean1_stack_bowls_s1_l28", "coverage": "head_overview", "head_frames": [0, 41, 82, 124, 165, 207, 248, 290, 331, 373]}
+{"id": "clean1_stack_bowls_s1_l29", "coverage": "head_overview", "head_frames": [0, 42, 85, 128, 171, 214, 257, 300, 343, 386]}
+{"id": "clean1_stack_bowls_s1_l30", "coverage": "head_overview", "head_frames": [0, 59, 119, 179, 239, 298, 358, 418, 478, 538]}
+{"id": "clean1_stack_bowls_s1_l31", "coverage": "head_overview", "head_frames": [0, 42, 85, 127, 157, 170, 212, 255, 297, 310, 340, 383]}
+{"id": "clean1_stack_bowls_s1_l32", "coverage": "three_view_dense", "head_frames": [0, 74, 148, 156, 222, 296, 370, 444, 518, 592, 612, 666], "dense_centers": [156, 230, 300, 366, 394, 612], "status": "pending", "review_notes": "第 160 帧，夹爪附近的蓝碗发生倾斜并与另一只碗分离。由于后续两只蓝碗交错，恢复配对和第 612 帧的候选仍需确认。"}
+{"id": "clean1_stack_bowls_s1_l33", "coverage": "head_overview", "head_frames": [0, 39, 78, 117, 156, 195, 234, 273, 312, 351]}
+{"id": "clean1_stack_bowls_s1_l34", "coverage": "head_overview", "head_frames": [0, 40, 80, 121, 161, 201, 242, 282, 322, 363]}
+{"id": "clean1_stack_bowls_s1_l35", "coverage": "head_overview", "head_frames": [0, 26, 53, 80, 107, 134, 161, 188, 215, 242]}
+{"id": "clean1_stack_bowls_s1_l36", "coverage": "head_overview", "head_frames": [0, 29, 58, 88, 117, 147, 176, 206, 235, 265]}
+{"id": "clean1_stack_bowls_s1_l37", "coverage": "head_overview", "head_frames": [0, 28, 56, 84, 112, 140, 168, 196, 224, 253]}
+{"id": "clean1_stack_bowls_s1_l38", "coverage": "head_overview", "head_frames": [0, 78, 156, 235, 313, 391, 470, 548, 626, 705]}
+{"id": "clean1_stack_bowls_s1_l39", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 645, 678, 724, 815]}
+{"id": "clean1_stack_bowls_s1_l40", "coverage": "head_overview", "head_frames": [0, 28, 56, 84, 112, 140, 168, 196, 224, 252]}
+{"id": "clean1_stack_bowls_s1_l41", "coverage": "head_overview", "head_frames": [0, 46, 93, 139, 186, 232, 279, 325, 372, 419]}
+{"id": "clean1_stack_bowls_s1_l42", "coverage": "head_overview", "head_frames": [0, 90, 175, 181, 271, 362, 452, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s1_l43", "coverage": "head_overview", "head_frames": [0, 70, 140, 211, 281, 352, 422, 493, 563, 634]}
+{"id": "clean1_stack_bowls_s1_l44", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 653, 724, 815]}
+{"id": "clean1_stack_bowls_s1_l45", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 691, 724, 815]}
+{"id": "clean1_stack_bowls_s1_l46", "coverage": "head_overview", "head_frames": [0, 40, 80, 120, 160, 200, 240, 280, 320, 361]}
+{"id": "clean1_stack_bowls_s1_l47", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 724, 815], "review_notes": "后段头部抽帧仅能看到一个相互重叠的绿色碗组，未从该画面确认稳定嵌套，保留已有结论。"}
+{"id": "clean1_stack_bowls_s1_l48", "coverage": "head_overview", "head_frames": [0, 40, 81, 121, 162, 202, 243, 283, 324, 365]}
+{"id": "clean1_stack_bowls_s1_l49", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 289, 362, 426, 452, 543, 633, 651, 724, 815]}
+{"id": "clean1_stack_bowls_s1_l50", "coverage": "head_overview", "head_frames": [0, 63, 126, 189, 252, 316, 379, 442, 505, 569]}
+{"id": "clean1_stack_bowls_s1_l51", "coverage": "head_overview", "head_frames": [0, 52, 104, 156, 208, 261, 313, 365, 417, 470]}
+{"id": "clean1_stack_bowls_s1_l52", "coverage": "head_overview", "head_frames": [0, 29, 58, 88, 117, 146, 176, 205, 234, 264]}
+{"id": "clean1_stack_bowls_s1_l53", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s1_l54", "coverage": "head_overview", "head_frames": [0, 90, 141, 181, 271, 362, 452, 543, 633, 724, 758, 815]}
+{"id": "clean1_stack_bowls_s2_l0", "coverage": "head_overview", "head_frames": [0, 90, 181, 257, 271, 362, 381, 452, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s2_l1", "coverage": "three_view_dense", "head_frames": [0, 76, 152, 228, 304, 380, 456, 532, 608, 646, 684], "dense_centers": [646, 664], "status": "pending", "review_notes": "第 638 至 680 帧显示右爪持续托住黑碗，到退开时形成重叠碗摞。第 646 帧的初标可能是正常放置，请检查这一段更早的邻碗动作。"}
+{"id": "clean1_stack_bowls_s2_l2", "coverage": "head_overview", "head_frames": [0, 61, 123, 185, 246, 308, 370, 431, 493, 555]}
+{"id": "clean1_stack_bowls_s2_l3", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 379, 407, 452, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s2_l4", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 479, 543, 632, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s2_l5", "coverage": "head_overview", "head_frames": [0, 48, 97, 146, 195, 244, 293, 342, 391, 440]}
+{"id": "clean1_stack_bowls_s2_l6", "coverage": "head_overview", "head_frames": [0, 90, 181, 266, 271, 362, 372, 452, 543, 559, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s2_l7", "coverage": "head_overview", "head_frames": [0, 54, 108, 162, 216, 270, 324, 378, 432, 487]}
+{"id": "clean1_stack_bowls_s2_l8", "coverage": "head_overview", "head_frames": [0, 90, 181, 221, 271, 362, 452, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s2_l9", "coverage": "head_overview", "head_frames": [0, 90, 118, 181, 271, 362, 412, 425, 452, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s2_l10", "coverage": "head_overview", "head_frames": [0, 64, 128, 192, 256, 320, 384, 448, 512, 577]}
+{"id": "clean1_stack_bowls_s2_l11", "coverage": "head_overview", "head_frames": [0, 90, 135, 181, 271, 362, 452, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s2_l12", "coverage": "head_overview", "head_frames": [0, 38, 77, 116, 155, 193, 232, 271, 310, 349]}
+{"id": "clean1_stack_bowls_s2_l13", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 663, 724, 815]}
+{"id": "clean1_stack_bowls_s2_l14", "coverage": "head_overview", "head_frames": [0, 58, 116, 174, 232, 290, 348, 406, 464, 523]}
+{"id": "clean1_stack_bowls_s2_l15", "coverage": "head_overview", "head_frames": [0, 68, 136, 204, 272, 340, 408, 476, 544, 613]}
+{"id": "clean1_stack_bowls_s2_l16", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 347, 362, 452, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s2_l17", "coverage": "head_overview", "head_frames": [0, 43, 86, 129, 172, 216, 259, 302, 345, 389]}
+{"id": "clean1_stack_bowls_s2_l18", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 373, 452, 497, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s2_l19", "coverage": "head_overview", "head_frames": [0, 47, 94, 142, 189, 236, 284, 331, 378, 426]}
+{"id": "clean1_stack_bowls_s2_l20", "coverage": "head_overview", "head_frames": [0, 30, 60, 90, 120, 150, 180, 210, 240, 271]}
+{"id": "clean1_stack_bowls_s2_l21", "coverage": "head_overview", "head_frames": [0, 46, 92, 138, 184, 231, 277, 323, 369, 416]}
+{"id": "clean1_stack_bowls_s2_l22", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 417, 452, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s2_l23", "coverage": "head_overview", "head_frames": [0, 25, 50, 76, 101, 127, 152, 178, 203, 229]}
+{"id": "clean1_stack_bowls_s2_l24", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 388, 426, 452, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s2_l25", "coverage": "head_overview", "head_frames": [0, 40, 80, 120, 160, 200, 240, 280, 320, 360]}
+{"id": "clean1_stack_bowls_s2_l26", "coverage": "head_overview", "head_frames": [0, 33, 66, 99, 132, 166, 199, 232, 265, 299]}
+{"id": "clean1_stack_bowls_s2_l27", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 352, 362, 452, 543, 633, 702, 722, 724, 815]}
+{"id": "clean1_stack_bowls_s2_l28", "coverage": "head_overview", "head_frames": [0, 82, 165, 248, 330, 413, 496, 578, 661, 744]}
+{"id": "clean1_stack_bowls_s2_l29", "coverage": "head_overview", "head_frames": [0, 41, 82, 123, 164, 205, 246, 287, 328, 369]}
+{"id": "clean1_stack_bowls_s2_l30", "coverage": "three_view_dense", "head_frames": [0, 48, 96, 142, 144, 192, 241, 289, 337, 385, 434], "dense_centers": [142, 203, 356], "status": "pending", "review_notes": "右腕近景显示叠合碗沿发生转动，第 203 帧附近再次抓取，但未据此确认已恢复同一个叠放动作。"}
+{"id": "clean1_stack_bowls_s2_l31", "coverage": "head_overview", "head_frames": [0, 59, 119, 179, 238, 298, 358, 417, 477, 537]}
+{"id": "clean1_stack_bowls_s2_l32", "coverage": "head_overview", "head_frames": [0, 90, 181, 253, 271, 362, 452, 518, 543, 633, 640, 724, 815]}
+{"id": "clean1_stack_bowls_s2_l33", "coverage": "head_overview", "head_frames": [0, 62, 124, 186, 248, 311, 373, 435, 497, 560]}
+{"id": "clean1_stack_bowls_s2_l34", "coverage": "head_overview", "head_frames": [0, 54, 109, 164, 218, 273, 328, 382, 437, 492]}
+{"id": "clean1_stack_bowls_s2_l35", "coverage": "head_overview", "head_frames": [0, 42, 84, 127, 169, 211, 254, 296, 338, 381]}
+{"id": "clean1_stack_bowls_s2_l36", "coverage": "head_overview", "head_frames": [0, 56, 112, 168, 224, 281, 337, 393, 449, 506]}
+{"id": "clean1_stack_bowls_s2_l37", "coverage": "head_overview", "head_frames": [0, 67, 134, 201, 268, 335, 402, 469, 536, 604]}
+{"id": "clean1_stack_bowls_s2_l38", "coverage": "head_overview", "head_frames": [0, 26, 53, 80, 107, 133, 160, 187, 214, 241]}
+{"id": "clean1_stack_bowls_s2_l39", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 303, 362, 402, 452, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s2_l40", "coverage": "head_overview", "head_frames": [0, 34, 69, 104, 139, 174, 209, 244, 279, 314]}
+{"id": "clean1_stack_bowls_s2_l41", "coverage": "head_overview", "head_frames": [0, 35, 71, 107, 143, 179, 215, 251, 287, 323]}
+{"id": "clean1_stack_bowls_s2_l42", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 498, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s2_l43", "coverage": "head_overview", "head_frames": [0, 70, 140, 210, 280, 350, 420, 490, 560, 630]}
+{"id": "clean1_stack_bowls_s2_l44", "coverage": "head_overview", "head_frames": [0, 50, 101, 152, 203, 253, 304, 355, 406, 457]}
+{"id": "clean1_stack_bowls_s2_l45", "coverage": "head_overview", "head_frames": [0, 34, 69, 104, 138, 173, 208, 242, 277, 312]}
+{"id": "clean1_stack_bowls_s2_l46", "coverage": "three_view_dense", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 724, 815], "dense_centers": [510, 522, 636, 764], "status": "pending", "notes": "第 522 帧左爪撤开时，两组白碗仍分离，近侧白碗沿桌面倾斜留下。后续右爪另有多次抓放，是否恢复同一叠放子目标需核对。", "events": [{"a": 522}]}
+{"id": "clean1_stack_bowls_s2_l47", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 293, 362, 452, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s2_l48", "coverage": "head_overview", "head_frames": [0, 54, 109, 163, 218, 272, 327, 381, 436, 491]}
+{"id": "clean1_stack_bowls_s2_l49", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 479, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s2_l50", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 525, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s2_l51", "coverage": "head_overview", "head_frames": [0, 90, 175, 181, 271, 362, 452, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s2_l52", "coverage": "head_overview", "head_frames": [0, 70, 141, 212, 283, 354, 399, 425, 496, 567, 571, 638]}
+{"id": "clean1_stack_bowls_s2_l53", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 281, 362, 452, 543, 633, 724, 815]}
+{"id": "clean1_stack_bowls_s2_l54", "coverage": "head_overview", "head_frames": [0, 53, 107, 161, 214, 268, 322, 375, 429, 483]}
+{"id": "clean2_stack_bowls_s0_l0", "coverage": "head_overview", "head_frames": [0, 46, 92, 139, 185, 232, 278, 325, 371, 418]}
+{"id": "clean2_stack_bowls_s0_l1", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 423, 452, 525, 543, 633, 663, 724, 815]}
+{"id": "clean2_stack_bowls_s0_l2", "coverage": "head_overview", "head_frames": [0, 90, 181, 251, 271, 294, 362, 452, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s0_l3", "coverage": "head_overview", "head_frames": [0, 54, 108, 162, 216, 270, 324, 378, 432, 486]}
+{"id": "clean2_stack_bowls_s0_l4", "coverage": "head_overview", "head_frames": [0, 90, 181, 214, 271, 362, 452, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s0_l5", "coverage": "head_overview", "head_frames": [0, 65, 130, 195, 260, 326, 391, 456, 521, 587]}
+{"id": "clean2_stack_bowls_s0_l6", "coverage": "head_overview", "head_frames": [0, 90, 97, 181, 271, 295, 362, 452, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s0_l7", "coverage": "head_overview", "head_frames": [0, 39, 78, 117, 156, 195, 234, 273, 312, 351]}
+{"id": "clean2_stack_bowls_s0_l8", "coverage": "head_overview", "head_frames": [0, 54, 109, 164, 219, 274, 329, 384, 439, 494]}
+{"id": "clean2_stack_bowls_s0_l9", "coverage": "head_overview", "head_frames": [0, 62, 124, 187, 249, 312, 374, 437, 499, 562]}
+{"id": "clean2_stack_bowls_s0_l10", "coverage": "head_overview", "head_frames": [0, 60, 120, 180, 240, 300, 360, 420, 480, 540]}
+{"id": "clean2_stack_bowls_s0_l11", "coverage": "three_view_dense", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 724, 815], "dense_centers": [608, 622, 636, 703], "status": "pending", "notes": "左爪放下青碗后，第 699 帧已见碗沿相互错开、其中一只从叠合位置斜出。两个碗的错位持续到片尾。", "events": [{"a": 699}]}
+{"id": "clean2_stack_bowls_s0_l12", "coverage": "head_overview", "head_frames": [0, 58, 116, 175, 233, 291, 350, 408, 466, 525]}
+{"id": "clean2_stack_bowls_s0_l13", "coverage": "head_overview", "head_frames": [0, 46, 92, 139, 185, 232, 278, 325, 371, 418]}
+{"id": "clean2_stack_bowls_s0_l14", "coverage": "head_overview", "head_frames": [0, 41, 83, 125, 167, 208, 250, 292, 334, 376]}
+{"id": "clean2_stack_bowls_s0_l15", "coverage": "head_overview", "head_frames": [0, 82, 165, 248, 331, 413, 496, 579, 662, 745]}
+{"id": "clean2_stack_bowls_s0_l16", "coverage": "head_overview", "head_frames": [0, 30, 60, 90, 120, 150, 180, 210, 240, 271]}
+{"id": "clean2_stack_bowls_s0_l17", "coverage": "head_overview", "head_frames": [0, 71, 143, 215, 287, 359, 431, 503, 575, 647]}
+{"id": "clean2_stack_bowls_s0_l18", "coverage": "head_overview", "head_frames": [0, 53, 106, 160, 213, 266, 320, 373, 426, 480]}
+{"id": "clean2_stack_bowls_s0_l19", "coverage": "three_view_dense", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 724, 815], "dense_centers": [330, 347, 458, 585, 687], "status": "pending", "notes": "第 351 帧右爪向旁撤开，原来接触的青碗没有留在邻碗上。后续左爪反复尝试，未确认是哪一次持续推进同一叠放。", "events": [{"a": 351}]}
+{"id": "clean2_stack_bowls_s0_l20", "coverage": "three_view_dense", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 724, 815], "dense_centers": [173, 210, 228, 252, 510], "status": "pending", "notes": "右腕画面第 214 帧夹爪已经脱离碗沿，目标白碗仍留在原处；之后再次靠近仍未抓稳。后段另有抓取尝试，恢复关系待确认。", "events": [{"a": 214}]}
+{"id": "clean2_stack_bowls_s0_l21", "coverage": "head_overview", "head_frames": [0, 64, 128, 193, 257, 321, 386, 450, 514, 579]}
+{"id": "clean2_stack_bowls_s0_l22", "coverage": "head_overview", "head_frames": [0, 40, 81, 122, 162, 203, 244, 284, 325, 366]}
+{"id": "clean2_stack_bowls_s0_l23", "coverage": "head_overview", "head_frames": [0, 26, 52, 78, 104, 130, 156, 182, 208, 235]}
+{"id": "clean2_stack_bowls_s0_l24", "coverage": "head_overview", "head_frames": [0, 53, 106, 159, 212, 265, 318, 371, 424, 478]}
+{"id": "clean2_stack_bowls_s0_l25", "coverage": "head_overview", "head_frames": [0, 73, 146, 220, 293, 366, 440, 513, 586, 660]}
+{"id": "clean2_stack_bowls_s0_l26", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 639, 694, 724, 815]}
+{"id": "clean2_stack_bowls_s0_l27", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 543, 594, 633, 648, 724, 815]}
+{"id": "clean2_stack_bowls_s0_l28", "coverage": "three_view_dense", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 724, 815], "dense_centers": [160, 279, 407, 410, 424], "status": "pending", "notes": "第 420 帧，左爪从近侧白碗上撤开，碗仍在桌面且与另一组白碗分离。后续尝试没有形成清楚的稳定叠放。", "events": [{"a": 420}]}
+{"id": "clean2_stack_bowls_s0_l29", "coverage": "head_overview", "head_frames": [0, 38, 76, 114, 152, 190, 228, 266, 304, 343]}
+{"id": "clean2_stack_bowls_s0_l30", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 323, 404, 485, 495, 566, 633, 647, 728]}
+{"id": "clean2_stack_bowls_s0_l31", "coverage": "head_overview", "head_frames": [0, 59, 118, 178, 237, 297, 356, 416, 475, 535]}
+{"id": "clean2_stack_bowls_s0_l32", "coverage": "head_overview", "head_frames": [0, 39, 78, 118, 157, 196, 236, 275, 314, 354]}
+{"id": "clean2_stack_bowls_s0_l33", "coverage": "head_overview", "head_frames": [0, 90, 181, 260, 271, 362, 452, 543, 633, 724, 767, 815]}
+{"id": "clean2_stack_bowls_s0_l34", "coverage": "head_overview", "head_frames": [0, 58, 116, 174, 232, 290, 348, 406, 464, 522]}
+{"id": "clean2_stack_bowls_s0_l35", "coverage": "head_overview", "head_frames": [0, 61, 123, 185, 247, 309, 371, 433, 495, 557]}
+{"id": "clean2_stack_bowls_s0_l36", "coverage": "head_overview", "head_frames": [0, 90, 181, 197, 271, 362, 452, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s0_l37", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 358, 362, 452, 543, 592, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s0_l38", "coverage": "head_overview", "head_frames": [0, 53, 106, 159, 212, 265, 318, 371, 424, 478]}
+{"id": "clean2_stack_bowls_s0_l39", "coverage": "head_overview", "head_frames": [0, 77, 154, 231, 308, 385, 462, 539, 616, 693]}
+{"id": "clean2_stack_bowls_s0_l40", "coverage": "head_overview", "head_frames": [0, 64, 128, 192, 256, 320, 384, 448, 512, 577]}
+{"id": "clean2_stack_bowls_s0_l41", "coverage": "head_overview", "head_frames": [0, 55, 110, 165, 220, 276, 331, 386, 441, 497]}
+{"id": "clean2_stack_bowls_s0_l42", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 463, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s0_l43", "coverage": "head_overview", "head_frames": [0, 64, 128, 193, 257, 321, 386, 450, 514, 579]}
+{"id": "clean2_stack_bowls_s0_l44", "coverage": "three_view_dense", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 724, 815], "dense_centers": [198, 217, 230, 690, 710, 731], "status": "pending", "notes": "第 718 帧左爪准备撤开，近旁两个黑碗仍相互错开。直到片尾仍可看到分离；此前相似的抓放需进一步逐帧核对。", "events": [{"a": 718}]}
+{"id": "clean2_stack_bowls_s0_l45", "coverage": "head_overview", "head_frames": [0, 53, 106, 160, 213, 266, 320, 373, 426, 480]}
+{"id": "clean2_stack_bowls_s0_l46", "coverage": "head_overview", "head_frames": [0, 48, 97, 146, 195, 244, 293, 342, 391, 440]}
+{"id": "clean2_stack_bowls_s0_l47", "coverage": "head_overview", "head_frames": [0, 36, 72, 109, 145, 182, 218, 255, 291, 328]}
+{"id": "clean2_stack_bowls_s0_l48", "coverage": "head_overview", "head_frames": [0, 68, 136, 204, 272, 341, 409, 477, 545, 614]}
+{"id": "clean2_stack_bowls_s0_l49", "coverage": "head_overview", "head_frames": [0, 46, 93, 139, 186, 232, 279, 325, 372, 419]}
+{"id": "clean2_stack_bowls_s0_l50", "coverage": "head_overview", "head_frames": [0, 52, 104, 156, 208, 261, 313, 365, 417, 470]}
+{"id": "clean2_stack_bowls_s0_l51", "coverage": "head_overview", "head_frames": [0, 60, 121, 182, 243, 303, 364, 425, 486, 547]}
+{"id": "clean2_stack_bowls_s0_l52", "coverage": "head_overview", "head_frames": [0, 65, 130, 195, 260, 326, 391, 456, 521, 587]}
+{"id": "clean2_stack_bowls_s0_l53", "coverage": "head_overview", "head_frames": [0, 57, 115, 121, 173, 231, 289, 347, 405, 436, 463, 521]}
+{"id": "clean2_stack_bowls_s0_l54", "coverage": "head_overview", "head_frames": [0, 64, 129, 194, 259, 324, 389, 454, 519, 584]}
+{"id": "clean2_stack_bowls_s1_l0", "coverage": "head_overview", "head_frames": [0, 46, 92, 139, 185, 231, 278, 324, 370, 417]}
+{"id": "clean2_stack_bowls_s1_l1", "coverage": "head_overview", "head_frames": [0, 55, 110, 165, 220, 275, 330, 385, 440, 496]}
+{"id": "clean2_stack_bowls_s1_l2", "coverage": "head_overview", "head_frames": [0, 52, 104, 157, 209, 262, 314, 367, 419, 472]}
+{"id": "clean2_stack_bowls_s1_l3", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 333, 362, 452, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s1_l4", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 335, 362, 452, 482, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s1_l5", "coverage": "head_overview", "head_frames": [0, 36, 72, 109, 145, 181, 218, 254, 290, 327]}
+{"id": "clean2_stack_bowls_s1_l6", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 350, 362, 452, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s1_l7", "coverage": "head_overview", "head_frames": [0, 57, 115, 173, 231, 289, 347, 405, 463, 521]}
+{"id": "clean2_stack_bowls_s1_l8", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 428, 452, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s1_l9", "coverage": "head_overview", "head_frames": [0, 46, 93, 139, 186, 232, 279, 325, 372, 419]}
+{"id": "clean2_stack_bowls_s1_l10", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 702, 724, 766, 815]}
+{"id": "clean2_stack_bowls_s1_l11", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 321, 362, 452, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s1_l12", "coverage": "head_overview", "head_frames": [0, 41, 83, 125, 166, 208, 250, 291, 333, 375]}
+{"id": "clean2_stack_bowls_s1_l13", "coverage": "head_overview", "head_frames": [0, 37, 75, 113, 151, 188, 226, 264, 302, 340]}
+{"id": "clean2_stack_bowls_s1_l14", "coverage": "head_overview", "head_frames": [0, 54, 108, 163, 217, 272, 326, 381, 435, 490]}
+{"id": "clean2_stack_bowls_s1_l15", "coverage": "head_overview", "head_frames": [0, 90, 181, 210, 239, 271, 362, 452, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s1_l16", "coverage": "head_overview", "head_frames": [0, 67, 135, 203, 271, 338, 406, 474, 542, 610]}
+{"id": "clean2_stack_bowls_s1_l17", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 709, 724, 815]}
+{"id": "clean2_stack_bowls_s1_l18", "coverage": "head_overview", "head_frames": [0, 39, 78, 117, 156, 195, 234, 273, 312, 352]}
+{"id": "clean2_stack_bowls_s1_l19", "coverage": "head_overview", "head_frames": [0, 48, 97, 146, 195, 243, 292, 341, 390, 439]}
+{"id": "clean2_stack_bowls_s1_l20", "coverage": "head_overview", "head_frames": [0, 75, 150, 210, 226, 301, 376, 452, 527, 579, 602, 678]}
+{"id": "clean2_stack_bowls_s1_l21", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 348, 362, 452, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s1_l22", "coverage": "head_overview", "head_frames": [0, 69, 90, 181, 271, 362, 452, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s1_l23", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 536, 543, 633, 668, 724, 815]}
+{"id": "clean2_stack_bowls_s1_l24", "coverage": "head_overview", "head_frames": [0, 30, 60, 90, 120, 150, 180, 210, 240, 270]}
+{"id": "clean2_stack_bowls_s1_l25", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 543, 608, 633, 724, 735, 740, 815]}
+{"id": "clean2_stack_bowls_s1_l26", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 636, 724, 815]}
+{"id": "clean2_stack_bowls_s1_l27", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 540, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s1_l28", "coverage": "head_overview", "head_frames": [0, 41, 83, 125, 166, 208, 250, 291, 333, 375]}
+{"id": "clean2_stack_bowls_s1_l29", "coverage": "head_overview", "head_frames": [0, 65, 130, 195, 260, 326, 391, 456, 521, 587]}
+{"id": "clean2_stack_bowls_s1_l30", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 543, 582, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s1_l31", "coverage": "head_overview", "head_frames": [0, 35, 70, 105, 140, 175, 210, 245, 280, 316]}
+{"id": "clean2_stack_bowls_s1_l32", "coverage": "head_overview", "head_frames": [0, 90, 181, 225, 271, 362, 452, 493, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s1_l33", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 368, 400, 452, 500, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s1_l34", "coverage": "head_overview", "head_frames": [0, 63, 126, 190, 253, 316, 380, 443, 506, 570]}
+{"id": "clean2_stack_bowls_s1_l35", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 477, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s1_l36", "coverage": "head_overview", "head_frames": [0, 30, 60, 90, 120, 150, 180, 210, 240, 270]}
+{"id": "clean2_stack_bowls_s1_l37", "coverage": "head_overview", "head_frames": [0, 27, 55, 83, 110, 138, 166, 193, 221, 249]}
+{"id": "clean2_stack_bowls_s1_l38", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 285, 362, 452, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s1_l39", "coverage": "head_overview", "head_frames": [0, 41, 82, 124, 165, 206, 248, 289, 330, 372]}
+{"id": "clean2_stack_bowls_s1_l40", "coverage": "head_overview", "head_frames": [0, 26, 53, 80, 107, 133, 160, 187, 214, 241]}
+{"id": "clean2_stack_bowls_s1_l41", "coverage": "head_overview", "head_frames": [0, 54, 108, 162, 216, 270, 324, 378, 432, 487]}
+{"id": "clean2_stack_bowls_s1_l42", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 513, 543, 633, 708, 724, 815]}
+{"id": "clean2_stack_bowls_s1_l43", "coverage": "head_overview", "head_frames": [0, 76, 152, 229, 305, 382, 458, 535, 611, 688]}
+{"id": "clean2_stack_bowls_s1_l44", "coverage": "head_overview", "head_frames": [0, 90, 181, 255, 271, 362, 452, 543, 610, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s1_l45", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 292, 351, 362, 452, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s1_l46", "coverage": "head_overview", "head_frames": [0, 30, 60, 90, 120, 151, 181, 211, 241, 272]}
+{"id": "clean2_stack_bowls_s1_l47", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 543, 554, 633, 724, 730, 815]}
+{"id": "clean2_stack_bowls_s1_l48", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 494, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s1_l49", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 724, 815], "review_notes": "片尾头部抽帧由分离白碗变为重叠外观，不能从俯视图确认全部碗沿，保留已有结论。"}
+{"id": "clean2_stack_bowls_s1_l50", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 339, 362, 452, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s1_l51", "coverage": "head_overview", "head_frames": [0, 50, 100, 150, 200, 250, 300, 350, 400, 451]}
+{"id": "clean2_stack_bowls_s1_l52", "coverage": "head_overview", "head_frames": [0, 29, 58, 87, 116, 145, 174, 203, 232, 261]}
+{"id": "clean2_stack_bowls_s1_l53", "coverage": "head_overview", "head_frames": [0, 87, 175, 263, 351, 439, 527, 615, 703, 791]}
+{"id": "clean2_stack_bowls_s1_l54", "coverage": "head_overview", "head_frames": [0, 42, 84, 126, 168, 210, 252, 294, 336, 378]}
+{"id": "clean2_stack_bowls_s2_l0", "coverage": "head_overview", "head_frames": [0, 51, 102, 154, 205, 256, 308, 359, 410, 462]}
+{"id": "clean2_stack_bowls_s2_l1", "coverage": "head_overview", "head_frames": [0, 70, 141, 212, 282, 353, 424, 494, 565, 636]}
+{"id": "clean2_stack_bowls_s2_l2", "coverage": "head_overview", "head_frames": [0, 61, 122, 183, 244, 305, 366, 427, 488, 550]}
+{"id": "clean2_stack_bowls_s2_l3", "coverage": "head_overview", "head_frames": [0, 48, 96, 144, 192, 240, 288, 336, 384, 433]}
+{"id": "clean2_stack_bowls_s2_l4", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 724, 815], "review_notes": "片尾头部抽帧只剩一处重叠的白碗外观，腕部未在这一轮加查，保留已有结论。"}
+{"id": "clean2_stack_bowls_s2_l5", "coverage": "head_overview", "head_frames": [0, 32, 65, 98, 131, 164, 197, 230, 263, 296]}
+{"id": "clean2_stack_bowls_s2_l6", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 666, 720, 724, 815]}
+{"id": "clean2_stack_bowls_s2_l7", "coverage": "head_overview", "head_frames": [0, 34, 68, 102, 136, 171, 205, 239, 273, 308]}
+{"id": "clean2_stack_bowls_s2_l8", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 403, 452, 454, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s2_l9", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 307, 355, 362, 452, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s2_l10", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 450, 452, 519, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s2_l11", "coverage": "three_view_dense", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 724, 815], "dense_centers": [248, 279, 310, 330, 355, 396], "status": "labeled", "notes": "第 346 帧左爪撤离后，三只黑碗仍以碗沿立在桌上，未成为稳定的水平碗摞。后续无恢复动作。", "events": [{"a": 346}]}
+{"id": "clean2_stack_bowls_s2_l12", "coverage": "head_overview", "head_frames": [0, 40, 80, 120, 160, 200, 240, 280, 320, 361]}
+{"id": "clean2_stack_bowls_s2_l13", "coverage": "head_overview", "head_frames": [0, 63, 127, 191, 255, 319, 383, 447, 511, 575]}
+{"id": "clean2_stack_bowls_s2_l14", "coverage": "head_overview", "head_frames": [0, 58, 116, 174, 232, 290, 348, 406, 464, 522]}
+{"id": "clean2_stack_bowls_s2_l15", "coverage": "head_overview", "head_frames": [0, 53, 107, 160, 214, 267, 321, 374, 428, 482]}
+{"id": "clean2_stack_bowls_s2_l16", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 384, 452, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s2_l17", "coverage": "head_overview", "head_frames": [0, 43, 86, 129, 172, 215, 258, 301, 344, 387]}
+{"id": "clean2_stack_bowls_s2_l18", "coverage": "head_overview", "head_frames": [0, 65, 131, 196, 262, 327, 393, 458, 524, 590]}
+{"id": "clean2_stack_bowls_s2_l19", "coverage": "head_overview", "head_frames": [0, 70, 140, 210, 280, 350, 420, 490, 560, 631]}
+{"id": "clean2_stack_bowls_s2_l20", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 345, 362, 394, 452, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s2_l21", "coverage": "three_view_dense", "head_frames": [0, 37, 74, 111, 148, 185, 222, 259, 263, 296, 334], "dense_centers": [259, 286, 298, 306, 311], "status": "pending", "review_notes": "第 263 帧附近碗沿发生明显转动，但左爪持续控住碗摞，释放后逐渐立稳。需核对该候选是否只是正常放置。"}
+{"id": "clean2_stack_bowls_s2_l22", "coverage": "three_view_dense", "head_frames": [0, 76, 153, 230, 283, 307, 383, 460, 537, 614, 691], "dense_centers": [283, 474, 580, 607, 636], "status": "pending", "notes": "初标附近右爪持黑碗靠近时，目标碗沿仍未套入邻碗。后半段左爪在第 628 帧把稳住的一组黑碗移向剩余黑碗，随后形成稳定叠放。", "events": [{"a": 283, "b": 628}]}
+{"id": "clean2_stack_bowls_s2_l23", "coverage": "head_overview", "head_frames": [0, 25, 51, 77, 103, 128, 154, 180, 206, 232]}
+{"id": "clean2_stack_bowls_s2_l24", "coverage": "head_overview", "head_frames": [0, 76, 152, 229, 305, 382, 458, 535, 611, 688]}
+{"id": "clean2_stack_bowls_s2_l25", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 285, 319, 362, 452, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s2_l26", "coverage": "head_overview", "head_frames": [0, 81, 162, 243, 324, 406, 487, 568, 649, 731]}
+{"id": "clean2_stack_bowls_s2_l27", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 680, 707, 724, 815]}
+{"id": "clean2_stack_bowls_s2_l28", "coverage": "head_overview", "head_frames": [0, 69, 138, 207, 276, 345, 414, 483, 552, 621]}
+{"id": "clean2_stack_bowls_s2_l29", "coverage": "head_overview", "head_frames": [0, 40, 81, 122, 163, 203, 244, 285, 326, 367]}
+{"id": "clean2_stack_bowls_s2_l30", "coverage": "head_overview", "head_frames": [0, 40, 80, 120, 160, 201, 241, 281, 321, 362]}
+{"id": "clean2_stack_bowls_s2_l31", "coverage": "head_overview", "head_frames": [0, 63, 126, 189, 252, 315, 378, 441, 504, 568]}
+{"id": "clean2_stack_bowls_s2_l32", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 525, 543, 633, 710, 724, 815]}
+{"id": "clean2_stack_bowls_s2_l33", "coverage": "head_overview", "head_frames": [0, 63, 127, 190, 254, 317, 381, 444, 508, 572]}
+{"id": "clean2_stack_bowls_s2_l34", "coverage": "head_overview", "head_frames": [0, 68, 136, 204, 272, 340, 408, 476, 544, 613]}
+{"id": "clean2_stack_bowls_s2_l35", "coverage": "head_overview", "head_frames": [0, 90, 181, 257, 271, 343, 362, 452, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s2_l36", "coverage": "head_overview", "head_frames": [0, 57, 114, 171, 228, 285, 342, 399, 456, 513]}
+{"id": "clean2_stack_bowls_s2_l37", "coverage": "three_view_dense", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 724, 815], "dense_centers": [135, 423, 534, 548], "status": "pending", "notes": "第 139 帧右爪离开，右侧原目标碗仍留在桌上。第 548 帧左爪搬运另一只黑碗时与碗沿失去接触，碗滑回桌面。未确认各自的恢复配对。", "events": [{"a": 139}, {"a": 548}]}
+{"id": "clean2_stack_bowls_s2_l38", "coverage": "head_overview", "head_frames": [0, 46, 93, 140, 187, 233, 280, 327, 374, 421]}
+{"id": "clean2_stack_bowls_s2_l39", "coverage": "head_overview", "head_frames": [0, 61, 123, 185, 246, 308, 370, 431, 493, 555]}
+{"id": "clean2_stack_bowls_s2_l40", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 465, 503, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s2_l41", "coverage": "head_overview", "head_frames": [0, 90, 181, 263, 271, 303, 362, 452, 543, 633, 724, 815]}
+{"id": "clean2_stack_bowls_s2_l42", "coverage": "three_view_dense", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 724, 815], "dense_centers": [272, 498], "status": "pending", "review_notes": "头部帧显示后段看似已经聚为一摞，左腕局部只有部分碗沿可见。现有视角不足以判断最终嵌套是否完全，未定位可确认事件。"}
+{"id": "clean2_stack_bowls_s2_l43", "coverage": "head_overview", "head_frames": [0, 69, 138, 207, 276, 345, 414, 483, 552, 622]}
+{"id": "clean2_stack_bowls_s2_l44", "coverage": "three_view_dense", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 724, 815], "dense_centers": [248, 257, 372, 560, 662], "status": "pending", "review_notes": "头部帧后段外观看似有重叠白碗，腕部加密帧仍不能确认最终每一只均稳定嵌套。保留待复核。"}
+{"id": "clean2_stack_bowls_s2_l45", "coverage": "head_overview", "head_frames": [0, 33, 67, 101, 135, 168, 202, 236, 270, 304]}
+{"id": "clean2_stack_bowls_s2_l46", "coverage": "head_overview", "head_frames": [0, 59, 119, 179, 239, 298, 358, 418, 478, 538]}
+{"id": "clean2_stack_bowls_s2_l47", "coverage": "head_overview", "head_frames": [0, 37, 75, 113, 151, 189, 227, 265, 303, 341]}
+{"id": "clean2_stack_bowls_s2_l48", "coverage": "head_overview", "head_frames": [0, 54, 108, 163, 217, 271, 326, 380, 434, 489]}
+{"id": "clean2_stack_bowls_s2_l49", "coverage": "head_overview", "head_frames": [0, 59, 119, 179, 239, 299, 359, 419, 479, 539]}
+{"id": "clean2_stack_bowls_s2_l50", "coverage": "head_overview", "head_frames": [0, 59, 119, 178, 238, 297, 357, 416, 476, 536]}
+{"id": "clean2_stack_bowls_s2_l51", "coverage": "three_view_dense", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 724, 815], "dense_centers": [122, 248, 498], "status": "pending", "review_notes": "抓取、搬运和放置阶段均可见，但末段白碗正面高度重叠，未确认独立的可见异常。"}
+{"id": "clean2_stack_bowls_s2_l52", "coverage": "head_overview", "head_frames": [0, 52, 105, 157, 210, 262, 315, 367, 420, 473]}
+{"id": "clean2_stack_bowls_s2_l53", "coverage": "head_overview", "head_frames": [0, 90, 181, 271, 362, 452, 543, 633, 724, 748, 815]}
+{"id": "clean2_stack_bowls_s2_l54", "coverage": "three_view_dense", "head_frames": [0, 67, 135, 203, 222, 271, 339, 407, 475, 543, 611], "dense_centers": [222, 490, 517, 535, 560], "status": "pending", "notes": "第 226 帧在左爪附近刚接触的白碗边缘错开，随后仍能看到两个白碗分离。第 551 帧右爪抓稳剩余白碗并朝另一组移动，之后完成嵌套。", "events": [{"a": 226, "b": 551}]}

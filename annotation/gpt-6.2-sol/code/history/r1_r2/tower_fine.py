@@ -1,0 +1,28 @@
+from tower_dense import draw
+from collections import OrderedDict
+att=OrderedDict()
+def window(episode,*starts):
+    att[episode]=[t for s in starts for t in range(s,s+12,2)]
+window(22,294,306,486)
+window(24,494,506)
+window(35,494,506,672,684)
+window(97,492,504,674,686)
+window(103,494,506)
+window(109,492,504)
+window(122,494,506)
+window(132,504,516)
+window(151,494,506)
+window(159,494,506,704,716)
+window(161,494,506)
+window(169,494,506)
+window(190,494,506)
+window(200,494,506,672,684)
+window(209,494,506)
+window(226,474,486,498)
+window(227,494,506)
+window(231,494,506)
+window(238,494,506,672,684)
+window(285,494,506,672,684)
+window(320,496,508)
+window(321,492,504)
+draw(att,prefix='fine')

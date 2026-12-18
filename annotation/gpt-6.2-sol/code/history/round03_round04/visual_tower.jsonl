@@ -1,0 +1,330 @@
+{"id": "round-03_build_tower_s0_l0", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l1", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l2", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l3", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l4", "coverage": "three_view_dense", "status": "pending", "events": [{"a": 501}], "notes": "两爪开始向塔身上抬时，第二层板已离开夹持区域并留在前方桌面。后段重抓的边界待核。"}
+{"id": "round-03_build_tower_s0_l5", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l6", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l7", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l8", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l9", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l10", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l11", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l12", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l13", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l14", "coverage": "head_overview", "status": "pending", "review_notes": "顶层绿色块从第 594 帧到片尾仍在塔外。夹爪曾向其靠近，需回查顶块抓取阶段。"}
+{"id": "round-03_build_tower_s0_l15", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l16", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l17", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l18", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l19", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l20", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l21", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l22", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l23", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l24", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l25", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l26", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l27", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l28", "coverage": "three_view_dense", "status": "pending", "events": [{"a": 295}], "notes": "左爪撤离时，白色支撑块与底板脱开，底板左端失去支撑而偏斜。后段叠放另待核。"}
+{"id": "round-03_build_tower_s0_l29", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l30", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l31", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l32", "coverage": "head_overview", "status": "pending", "review_notes": "第 356 帧白色支撑块仍有一件未进入底板上方，后续第二层板倾斜落到一侧。需回查支撑块放置与叠板接触。"}
+{"id": "round-03_build_tower_s0_l33", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l34", "coverage": "three_view_dense", "status": "pending", "events": [{"a": 651}], "notes": "左腕可见夹爪上提时绿色顶块从两指间留在桌面，后续又试夹并始终未搭到塔顶。更早的尝试待核。"}
+{"id": "round-03_build_tower_s0_l35", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l36", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l37", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l38", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l39", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l40", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l41", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l42", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l43", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l44", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l45", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l46", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l47", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l48", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l49", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l50", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l51", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l52", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s0_l53", "coverage": "three_view_dense", "status": "pending", "events": [{"a": 504}], "notes": "双爪离开抓取位置，上层板仍留在前方桌面。末段再次抬板，恢复的起始边界待核。"}
+{"id": "round-03_build_tower_s0_l54", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l0", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l1", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l2", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l3", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l4", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l5", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l6", "coverage": "three_view_dense", "status": "pending", "events": [{"a": 490}], "notes": "第二层板离开双爪间的稳定位置时与原底板发生交叉接触，随后白色支撑块脱离且上层未搭稳。后段另待核。"}
+{"id": "round-03_build_tower_s1_l7", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l8", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l9", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l10", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l11", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l12", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l13", "coverage": "three_view_dense", "status": "pending", "events": [{"a": 295}], "notes": "左手操作后白块与底板接触位置错开，底板明显偏斜。后段仍未恢复底座的支撑。"}
+{"id": "round-03_build_tower_s1_l14", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l15", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l16", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l17", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l18", "coverage": "head_overview", "status": "pending", "review_notes": "第 594 帧第二层板仍在桌上。夹爪改抓木块后才重新尝试放板，需回查第 501 帧起的抓取和释放。"}
+{"id": "round-03_build_tower_s1_l19", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l20", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l21", "coverage": "head_overview", "status": "pending", "review_notes": "双爪首次搬板后第 594 帧第二层板仍在桌面，后续多次重抓。需回查首次放板。"}
+{"id": "round-03_build_tower_s1_l22", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l23", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l24", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l25", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l26", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l27", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l28", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l29", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l30", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l31", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l32", "coverage": "head_overview", "status": "pending", "review_notes": "第 594 帧上层板已经斜放，绿色顶块一直留在侧边。需回查叠板和顶块阶段。"}
+{"id": "round-03_build_tower_s1_l33", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l34", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l35", "coverage": "head_overview", "status": "pending", "review_notes": "第 594 帧两块长板已经交叉，白色支柱未形成稳定支撑。需回查上层板落位前后的过程。"}
+{"id": "round-03_build_tower_s1_l36", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l37", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l38", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l39", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l40", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l41", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l42", "coverage": "three_view_dense", "status": "pending", "events": [{"a": 507, "b": 687}], "notes": "第 507 帧两爪带不走第二层板。第 687 帧双爪重新将同一块板抬离桌面，随后稳定地搭放。后面的棕块和绿块操作仍待核。"}
+{"id": "round-03_build_tower_s1_l43", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l44", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l45", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l46", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l47", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l48", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l49", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l50", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l51", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l52", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l53", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s1_l54", "coverage": "three_view_dense", "status": "labeled", "events": [{"a": 503, "b": 679}], "notes": "第一次两爪抬起时第二层板仍留在桌面。第 679 帧再次抓稳并抬起同一块板，随后稳定搭放完成。整体最终成功。"}
+{"id": "round-03_build_tower_s2_l0", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l1", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l2", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l3", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l4", "coverage": "three_view_dense", "status": "labeled", "events": [{"a": 507}], "notes": "双爪向上抬离后第二层板仍留在桌上，后续重复尝试但没有将该板持续移上塔身。"}
+{"id": "round-03_build_tower_s2_l5", "coverage": "head_overview", "status": "pending", "review_notes": "首次运板后未搭到白色支撑块上，第 599 帧板仍留在桌面，后续仍未解决。"}
+{"id": "round-03_build_tower_s2_l6", "coverage": "head_overview", "status": "pending", "review_notes": "第 594 帧未见第二层板落在支撑块上，后段重抓后板与支撑已错位。"}
+{"id": "round-03_build_tower_s2_l7", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l8", "coverage": "three_view_dense", "status": "pending", "events": [{"a": 552}], "notes": "左手持顶块靠近时，上层板明显斜脱、白色支撑随即散开。之前的板位偏移及后段另待核。"}
+{"id": "round-03_build_tower_s2_l9", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l10", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l11", "coverage": "head_overview", "status": "pending", "review_notes": "第 594 帧第二层板留在桌面，后段双爪再次抬板。片尾仍有白块在塔外。"}
+{"id": "round-03_build_tower_s2_l12", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l13", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l14", "coverage": "head_overview", "status": "pending", "review_notes": "第 599 帧第二层板仍在桌上，后段重新搭上，需定位两段间的受阻和恢复。"}
+{"id": "round-03_build_tower_s2_l15", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l16", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l17", "coverage": "head_overview", "status": "pending", "review_notes": "多次抓第二层板后仍把板留在桌面，后续进展中断。"}
+{"id": "round-03_build_tower_s2_l18", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l19", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l20", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l21", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l22", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l23", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l24", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l25", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l26", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l27", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l28", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l29", "coverage": "three_view_dense", "status": "pending", "events": [{"a": 517}], "notes": "两爪移向塔身时第二层板留在原来的桌面上。直到片尾仍未搭上，后续重复尝试边界待核。"}
+{"id": "round-03_build_tower_s2_l30", "coverage": "head_overview", "status": "pending", "review_notes": "第 713 帧后白色支撑块散开、第二层板始终留在桌面。需回查支撑失稳。"}
+{"id": "round-03_build_tower_s2_l31", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l32", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l33", "coverage": "head_overview", "status": "pending", "review_notes": "第 515 帧第二层板已经斜落到桌面，片尾仍未搭上。需回查放板前后。"}
+{"id": "round-03_build_tower_s2_l34", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l35", "coverage": "three_view_dense", "status": "pending", "events": [{"a": 656}], "notes": "左腕可见夹爪抬起并远离棕块，棕块留在原桌面位置，之后也未放到塔顶。前段核对未发现这一尝试的稳定抬起。"}
+{"id": "round-03_build_tower_s2_l36", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l37", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l38", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l39", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l40", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l41", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l42", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l43", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l44", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l45", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l46", "coverage": "three_view_dense", "status": "pending", "events": [{"a": 502}], "notes": "左腕和头部均看到上层板在接近白色支撑时向一侧扭斜，随后没有正确搭上。后段顶块操作待核。"}
+{"id": "round-03_build_tower_s2_l47", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l48", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l49", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l50", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l51", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l52", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l53", "coverage": "head_overview"}
+{"id": "round-03_build_tower_s2_l54", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l0", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l1", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l2", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l3", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l4", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l5", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l6", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l7", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l8", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l9", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l10", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l11", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l12", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l13", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l14", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l15", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l16", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l17", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l18", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l19", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l20", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l21", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l22", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l23", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l24", "coverage": "head_overview", "status": "pending", "review_notes": "第 594 帧第二层板仍在桌面。后续多次重抓，直到末尾才再次抬起，搭上情况与起点待核。"}
+{"id": "round-04_build_tower_s0_l25", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l26", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l27", "coverage": "head_overview", "status": "pending", "review_notes": "第 594 帧第二层板仍在原桌面，后段双手重试未搭上，棕块改放到底部。"}
+{"id": "round-04_build_tower_s0_l28", "coverage": "three_view_dense", "status": "pending", "review_notes": "第 280 帧底板已斜放，右腕见白色支撑块留在底板外。加密窗口开始时偏移已存在，需向前定位。"}
+{"id": "round-04_build_tower_s0_l29", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l30", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l31", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l32", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l33", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l34", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l35", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l36", "coverage": "head_overview", "status": "pending", "review_notes": "首次搬板后第 594 帧第二层板仍在桌面；后段重新抬板并搭上，初次失败及恢复边界待复核。"}
+{"id": "round-04_build_tower_s0_l37", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l38", "coverage": "three_view_dense", "status": "pending", "events": [{"a": 504, "b": 731}], "notes": "第一次抬双爪时第二层板留在桌面。第 731 帧重新夹起同一块板并持续运往支撑处，随后搭稳。后段绿块未上塔，起点待核。"}
+{"id": "round-04_build_tower_s0_l39", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l40", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l41", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l42", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l43", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l44", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l45", "coverage": "three_view_dense", "status": "pending", "events": [{"a": 507}], "notes": "第二层板在双爪抬起后仍留在原位，后续回到同一块板并放上，优先核对恢复起点。"}
+{"id": "round-04_build_tower_s0_l46", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l47", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l48", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l49", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l50", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l51", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l52", "coverage": "three_view_dense", "status": "pending", "events": [{"a": 495}], "notes": "上层板抬起来后在双爪间明显倾斜，随后没有平放于白块。后段的搭放尝试待核。"}
+{"id": "round-04_build_tower_s0_l53", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s0_l54", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l0", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l1", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l2", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l3", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l4", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l5", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l6", "coverage": "three_view_dense", "status": "pending", "events": [{"a": 318}], "notes": "底板在左爪和白色支撑块接触后开始明显抬起一端，随后支撑块分开，没形成水平底座。"}
+{"id": "round-04_build_tower_s1_l7", "coverage": "head_overview", "status": "pending", "review_notes": "两爪已到第二层板旁，首轮动作后板在第 594 帧仍留在桌上，末段再次抬起后仍无法叠放。"}
+{"id": "round-04_build_tower_s1_l8", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l9", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l10", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l11", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l12", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l13", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l14", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l15", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l16", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l17", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l18", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l19", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l20", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l21", "coverage": "three_view_dense", "status": "pending", "events": [{"a": 507}], "notes": "两爪抬起时第二层板留在桌面的起始区，后段多次重复仍未稳定搭上。"}
+{"id": "round-04_build_tower_s1_l22", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l23", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l24", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l25", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l26", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l27", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l28", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l29", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l30", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l31", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l32", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l33", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l34", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l35", "coverage": "head_overview", "status": "pending", "review_notes": "第 594 帧长木板偏斜，一侧白块散到塔外。后续只调整绿块，板与支撑未重新对齐。"}
+{"id": "round-04_build_tower_s1_l36", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l37", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l38", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l39", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l40", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l41", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l42", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l43", "coverage": "head_overview", "status": "pending", "review_notes": "第一轮双手运板后，第 594 帧第二层板仍在桌面。后段回抓并叠上，需核对释放和恢复边界。"}
+{"id": "round-04_build_tower_s1_l44", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l45", "coverage": "three_view_dense", "status": "pending", "events": [{"a": 495}], "notes": "双爪向塔身移动时第二层板仍留在前方桌面。末段再次抬起后的恢复边界待核。"}
+{"id": "round-04_build_tower_s1_l46", "coverage": "head_overview", "status": "pending", "review_notes": "初次上层搬板后第 594 帧板仍留在桌面，后续尝试多次，片尾板仍分离。"}
+{"id": "round-04_build_tower_s1_l47", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l48", "coverage": "head_overview", "status": "pending", "review_notes": "第 594 帧第二层板留在原位，重抓后直到片尾才搭上，需定位首轮受阻及恢复。"}
+{"id": "round-04_build_tower_s1_l49", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l50", "coverage": "three_view_dense", "status": "pending", "events": [{"a": 713}], "notes": "第二层板在两爪间向右滑脱并歪落在前方桌面。更早的装板尝试和后段重抓待核。"}
+{"id": "round-04_build_tower_s1_l51", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l52", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l53", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s1_l54", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l0", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l1", "coverage": "head_overview", "status": "pending", "review_notes": "第 594 帧第二层板仍留在桌上，之后双爪重抓并搭上。需回查首次受阻及恢复。"}
+{"id": "round-04_build_tower_s2_l2", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l3", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l4", "coverage": "head_overview", "status": "pending", "review_notes": "首次双爪运板后板仍在桌上，后段操作时已有白块偏离，上层板未稳定搭好。"}
+{"id": "round-04_build_tower_s2_l5", "coverage": "head_overview", "status": "pending", "review_notes": "从第 594 帧到第 951 帧多次搬板和退手，整段仍可见第二层板和下层结构分开。"}
+{"id": "round-04_build_tower_s2_l6", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l7", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l8", "coverage": "head_overview", "status": "pending", "review_notes": "第 356 帧第二层板已经在桌面斜移，后段白色支撑块倒下。需回查相关放板和后段搭放。"}
+{"id": "round-04_build_tower_s2_l9", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l10", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l11", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l12", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l13", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l14", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l15", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l16", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l17", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l18", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l19", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l20", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l21", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l22", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l23", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l24", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l25", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l26", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l27", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l28", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l29", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l30", "coverage": "three_view_dense", "status": "pending", "events": [{"a": 687}], "notes": "两爪上抬时第二层板脱离夹持，随后在前方桌面斜置。更早的首次抓取与后段重试待核。"}
+{"id": "round-04_build_tower_s2_l31", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l32", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l33", "coverage": "three_view_dense", "status": "pending", "events": [{"a": 758}], "notes": "左腕可见夹爪抬起时绿块从夹指间留在桌面，末尾没有放上塔。更早的尝试待核。"}
+{"id": "round-04_build_tower_s2_l34", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l35", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l36", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l37", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l38", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l39", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l40", "coverage": "head_overview", "status": "pending", "review_notes": "第 356 帧底板已斜放；第 832 帧白色支撑块散开。需回查底层和第二层放置。"}
+{"id": "round-04_build_tower_s2_l41", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l42", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l43", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l44", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l45", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l46", "coverage": "three_view_dense", "status": "pending", "review_notes": "从第 265 帧开始底板就已斜放，后段也未形成有效支撑。加密窗口开始时偏移已存在，需向前定位。"}
+{"id": "round-04_build_tower_s2_l47", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l48", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l49", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l50", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l51", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l52", "coverage": "head_overview", "status": "pending", "review_notes": "第 475 帧前后底板已倾斜，之后第二层板也斜靠于其上，片末绿色顶块仍在塔外。"}
+{"id": "round-04_build_tower_s2_l53", "coverage": "head_overview"}
+{"id": "round-04_build_tower_s2_l54", "coverage": "head_overview"}

@@ -1,0 +1,330 @@
+{"id": "round-03_pour_liquid_into_cup_s0_l0", "coverage": "three_view_dense", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。", "status": "pending", "notes": "第 269 帧后左爪失去瓶身约束，瓶身倾倒。更早的抓取点仍有遮挡。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l1", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l2", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l3", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l4", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l5", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l6", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l7", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l8", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l9", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l10", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l11", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l12", "coverage": "three_view_dense", "finding": "抽样帧显示杯外积液，随后杯身倾倒。", "status": "labeled", "notes": "第 84 帧头部和左腕可见液体越过杯沿。约第 110 帧杯身开始失稳，随后倾倒并保持侧卧。", "events": [{"a": 84}, {"a": 110}]}
+{"id": "round-03_pour_liquid_into_cup_s0_l13", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l14", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l15", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l16", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l17", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l18", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l19", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l20", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l21", "coverage": "three_view_dense", "finding": "抽样帧显示前段持瓶异常，后段另可见杯外洒液。", "status": "pending", "notes": "第 36 帧左爪失去瓶身约束，瓶身倾倒。第 297 帧已重新抓稳同一瓶并移向杯口。第 364 帧杯外开始有液滴，落点由头部和右腕核对。重抓起始帧可能更早。", "events": [{"a": 36, "b": 297}, {"a": 364}]}
+{"id": "round-03_pour_liquid_into_cup_s0_l22", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l23", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l24", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l25", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l26", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l27", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l28", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l29", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l30", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l31", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l32", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l33", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l34", "coverage": "three_view_dense", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l35", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l36", "coverage": "three_view_dense", "finding": "抽样帧显示已有液体入杯，失败边界仍需确认。", "status": "pending", "notes": "候选附近液流继续进入杯内，杯内有液体。头部和腕部画面尚未定位失败起点。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l37", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l38", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l39", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l40", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l41", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l42", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l43", "coverage": "three_view_dense", "finding": "抽样帧显示前段持瓶异常，后段另可见杯外洒液。", "status": "pending", "notes": "右爪初次抬瓶后瓶身滑开。后段杯右仍有液滴，较早的洒液起点和重抓进展待核。", "events": [{"a": 50}, {"a": 305}]}
+{"id": "round-03_pour_liquid_into_cup_s0_l44", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l45", "coverage": "three_view_dense", "finding": "抽样帧显示杯外液滴或桌面积液。", "status": "pending", "notes": "第一次倾瓶已有液体进入杯内，后段杯右可见小滴。杯外液滴首次出现的边界待核。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l46", "coverage": "three_view_dense", "finding": "抽样帧显示杯外积液，随后杯身倾倒。", "status": "labeled", "notes": "第 88 帧杯外出现可辨液滴，第 94 帧杯口开始明显歪斜。随后杯身侧卧，未扶正。", "events": [{"a": 88}, {"a": 94}]}
+{"id": "round-03_pour_liquid_into_cup_s0_l47", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l48", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l49", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l50", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l51", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l52", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l53", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s0_l54", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l0", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l1", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l2", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l3", "coverage": "three_view_dense", "finding": "抽样帧显示前段持瓶异常，后段另可见杯外洒液。", "status": "pending", "notes": "首次抬瓶后瓶身失去支撑并倾倒，后段杯外出现液滴。第 369 帧已经可见液滴，起始还需前移查找。", "events": [{"a": 34}, {"a": 369}]}
+{"id": "round-03_pour_liquid_into_cup_s1_l4", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l5", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l6", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l7", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l8", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l9", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l10", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l11", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l12", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l13", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l14", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l15", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l16", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l17", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l18", "coverage": "three_view_dense", "finding": "抽样帧显示前段持瓶异常，后段另可见杯外洒液。", "status": "pending", "notes": "左腕显示瓶身脱离夹爪，后段瓶口远离杯口并出现洒液。第 330 帧已经有液体，起始还需前移查找。", "events": [{"a": 35}, {"a": 330}]}
+{"id": "round-03_pour_liquid_into_cup_s1_l19", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l20", "coverage": "three_view_dense", "finding": "抽样帧显示前段持瓶异常，后段另可见杯外洒液。", "status": "pending", "notes": "首次抬瓶后瓶身脱离左爪。另一段左腕显示液滴落在离红杯较远的桌面，重抓和洒液边界待核。", "events": [{"a": 34}, {"a": 298}]}
+{"id": "round-03_pour_liquid_into_cup_s1_l21", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l22", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l23", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l24", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l25", "coverage": "three_view_dense", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。", "status": "pending", "notes": "杯内有持续进液。候选附近未能分辨杯外微小液滴是否是洒液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l26", "coverage": "three_view_dense", "finding": "抽样帧显示杯外液滴或桌面积液。", "status": "pending", "notes": "杯内持续进液，杯柄附近的小液滴与杯缘部分重叠。事件边界待核。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l27", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l28", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l29", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l30", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l31", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l32", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l33", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l34", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l35", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l36", "coverage": "three_view_dense", "finding": "抽样帧显示前段持瓶异常，后段另可见杯外洒液。", "status": "pending", "notes": "右腕显示首次夹瓶失稳，瓶口偏离夹爪。第 255 帧已重新抓稳并向杯口搬运，第 294 帧杯外可辨液滴，重抓起始帧可能更早。", "events": [{"a": 59, "b": 255}, {"a": 294}]}
+{"id": "round-03_pour_liquid_into_cup_s1_l37", "coverage": "three_view_dense", "finding": "抽样帧显示前段持瓶异常，后段另可见杯外洒液。", "status": "pending", "notes": "保留首次瓶身从右爪间倾倒的征兆。第 254 帧左腕和头部明确看到杯外洒液，后段早期重抓仍待核。", "events": [{"a": 47}, {"a": 254}]}
+{"id": "round-03_pour_liquid_into_cup_s1_l38", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l39", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l40", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l41", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l42", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l43", "coverage": "three_view_dense", "finding": "抽样帧显示杯外积液，随后杯身倾倒。", "status": "pending", "notes": "第 104 帧出现可辨杯外液滴。后边杯身倾斜并侧卧，失稳起点待核。", "events": [{"a": 104}]}
+{"id": "round-03_pour_liquid_into_cup_s1_l44", "coverage": "three_view_dense", "finding": "抽样帧显示已有液体入杯，失败边界仍需确认。", "status": "pending", "notes": "两段倒液后杯中有液体。第 187 帧附近停倒、后段再次靠近，所抽帧尚未辨认杯外洒液或碰倒，无法确认失败征兆。", "events": []}
+{"id": "round-03_pour_liquid_into_cup_s1_l45", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l46", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l47", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l48", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l49", "coverage": "three_view_dense", "finding": "抽样帧显示前段持瓶异常，后段另可见杯外洒液。", "status": "pending", "notes": "第 39 帧右腕显示瓶身滑开，瓶朝外倾倒。第 193 帧已重新抓稳同一瓶并朝杯口搬运，第 201 帧杯外已有液滴。重抓起始帧可能更早。", "events": [{"a": 39, "b": 193}, {"a": 201}]}
+{"id": "round-03_pour_liquid_into_cup_s1_l50", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l51", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l52", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s1_l53", "coverage": "three_view_dense", "finding": "抽样帧显示前段持瓶异常，后段另可见杯外洒液。", "status": "pending", "notes": "第 149 帧右腕失去对瓶身的约束，瓶身落向桌边。第 335 帧右侧已有杯外洒液，洒液边界待核。", "events": [{"a": 149}, {"a": 335}]}
+{"id": "round-03_pour_liquid_into_cup_s1_l54", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l0", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l1", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l2", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l3", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l4", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l5", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l6", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l7", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l8", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l9", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l10", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l11", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l12", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l13", "coverage": "three_view_dense", "finding": "抽样帧显示前段持瓶异常，后段另可见杯外洒液。", "status": "pending", "notes": "右腕显示瓶身开始脱离抓持。第 257 帧头部和左腕可见液滴飞向红杯外侧，后段持续在杯外洒液。", "events": [{"a": 49}, {"a": 257}]}
+{"id": "round-03_pour_liquid_into_cup_s2_l14", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l15", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l16", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l17", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l18", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l19", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l20", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l21", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l22", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l23", "coverage": "head_overview", "finding": "抽样帧显示已有液体入杯，失败边界仍需确认。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l24", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l25", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l26", "coverage": "three_view_dense", "finding": "抽样帧显示已有液体入杯，失败边界仍需确认。", "status": "pending", "notes": "杯内有液体，所抽画面未确定桌面小亮点出现的起始或成因。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l27", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l28", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l29", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l30", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l31", "coverage": "three_view_dense", "finding": "抽样帧显示已有液体入杯，失败边界仍需确认。", "status": "pending", "notes": "前段取瓶脱离并出现多次空夹，后段杯内已有液体，重抓稳定与开始有效入杯的边界待核。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l32", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l33", "coverage": "three_view_dense", "finding": "抽样帧显示已有液体入杯，失败边界仍需确认。", "status": "pending", "notes": "杯内已有液体，候选附近只见杯与瓶，无法在抽取画面断定原候选的失误。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l34", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l35", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l36", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l37", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l38", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l39", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l40", "coverage": "three_view_dense", "finding": "抽样帧显示前段持瓶异常，后段另可见杯外洒液。", "status": "pending", "notes": "右腕显示抬瓶失败并失去约束。第 227 帧瓶口旁已有杯外洒液，液滴起始边界待核。", "events": [{"a": 28}, {"a": 227}]}
+{"id": "round-03_pour_liquid_into_cup_s2_l41", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l42", "coverage": "three_view_dense", "finding": "抽样帧显示杯外积液，随后杯身倾倒。", "status": "labeled", "notes": "第 101 帧瓶口贴近杯沿后杯身明显倾斜。紧接着液体落到杯外并且杯身侧倒，后续没有扶正。", "events": [{"a": 101}]}
+{"id": "round-03_pour_liquid_into_cup_s2_l43", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l44", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l45", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l46", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l47", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l48", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l49", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l50", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l51", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l52", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l53", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-03_pour_liquid_into_cup_s2_l54", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l0", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l1", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l2", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l3", "coverage": "three_view_dense", "finding": "抽样帧显示已有液体入杯，失败边界仍需确认。", "status": "pending", "notes": "候选附近杯内持续可见液体，杯沿右侧和腕部画面未能确认外溢起点。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l4", "coverage": "three_view_dense", "finding": "抽样帧显示杯外液滴或桌面积液。", "status": "labeled", "notes": "第 96 帧液滴越出红杯杯沿。后段收瓶时左爪失去夹持，第 163 帧瓶身倾落在桌面。", "events": [{"a": 96}, {"a": 163}]}
+{"id": "round-04_pour_liquid_into_cup_s0_l5", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l6", "coverage": "three_view_dense", "finding": "抽样帧显示杯外液滴或桌面积液。", "status": "pending", "notes": "第 160 帧抬瓶时还有液流，杯口外有可见液滴。后面又洒出更多液体。恢复边界待核。", "events": [{"a": 160}]}
+{"id": "round-04_pour_liquid_into_cup_s0_l7", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l8", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l9", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l10", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l11", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l12", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l13", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l14", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l15", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l16", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l17", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l18", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l19", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l20", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l21", "coverage": "three_view_dense", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l22", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l23", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l24", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l25", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l26", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l27", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l28", "coverage": "three_view_dense", "finding": "抽样帧显示前段持瓶异常，后段另可见杯外洒液。", "status": "pending", "notes": "首次抬瓶时右腕显示瓶身滑落。后段第 340 帧头部和左腕可见液滴落在红杯外，重抓起始待核。", "events": [{"a": 37}, {"a": 340}]}
+{"id": "round-04_pour_liquid_into_cup_s0_l29", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l30", "coverage": "three_view_dense", "finding": "抽样帧显示前段持瓶异常，后段另可见杯外洒液。", "status": "pending", "notes": "后段确有杯外洒液，早期持瓶与后段外溢的起始分别待核。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l31", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l32", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l33", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l34", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l35", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l36", "coverage": "three_view_dense", "finding": "抽样帧显示杯外液滴或桌面积液。", "status": "pending", "notes": "前段杯外形成大面积积液，约第 375 帧右腕可见瓶身放低，夹持失稳及其边界仍有遮挡。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l37", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l38", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l39", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l40", "coverage": "three_view_dense", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l41", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l42", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l43", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l44", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l45", "coverage": "three_view_dense", "finding": "抽样帧显示前段持瓶异常，后段另可见杯外洒液。", "status": "pending", "notes": "第 214 帧瓶身失去支撑后留在桌面，第 303 帧右爪已夹稳同一瓶并开始抬离桌面。第 392 帧杯外出现液滴。", "events": [{"a": 214, "b": 303}, {"a": 392}]}
+{"id": "round-04_pour_liquid_into_cup_s0_l46", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l47", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l48", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l49", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l50", "coverage": "three_view_dense", "finding": "抽样帧显示前段持瓶异常，后段另可见杯外洒液。", "status": "pending", "notes": "首次抬瓶时右腕失去稳定夹持。约第 190 帧可辨液滴落在远离杯口的位置，持瓶是否持续恢复仍待核。", "events": [{"a": 55}, {"a": 190}]}
+{"id": "round-04_pour_liquid_into_cup_s0_l51", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l52", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l53", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-04_pour_liquid_into_cup_s0_l54", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l0", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l1", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l2", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l3", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l4", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l5", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l6", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l7", "coverage": "three_view_dense", "finding": "抽样帧显示前段持瓶异常，后段另可见杯外洒液。", "status": "pending", "notes": "后段右腕可辨白瓶瓶口旁有积液，原自动候选只覆盖取瓶。洒液的较早起点需继续向前核。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l8", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l9", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l10", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l11", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l12", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l13", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l14", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l15", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l16", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l17", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l18", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l19", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l20", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l21", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l22", "coverage": "three_view_dense", "finding": "抽样帧显示前段持瓶异常，后段另可见杯外洒液。", "status": "pending", "notes": "第 31 帧瓶身失去夹爪支撑并倾倒。片尾有杯外液滴，是否能在更早帧确认待核。", "events": [{"a": 31}, {"a": 407}]}
+{"id": "round-04_pour_liquid_into_cup_s1_l23", "coverage": "three_view_dense", "finding": "抽样帧显示已有液体入杯，失败边界仍需确认。", "status": "pending", "notes": "候选附近液流继续进入红杯，杯内有液体。所抽画面未见足以定位失败的证据。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l24", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l25", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l26", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l27", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l28", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l29", "coverage": "three_view_dense", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。", "status": "labeled", "notes": "收瓶后再次对准杯口，夹爪保持抓持，杯内液体保留。两次倒液间的停顿未见打翻或掉落。", "events": []}
+{"id": "round-04_pour_liquid_into_cup_s1_l30", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l31", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l32", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l33", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l34", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l35", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l36", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l37", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l38", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l39", "coverage": "three_view_dense", "finding": "抽样帧显示前段持瓶异常，后段另可见杯外洒液。", "status": "pending", "notes": "第 39 帧右腕显示瓶身脱离指间，后恢复抓持并向杯口搬运。第 208 帧可见液流偏向杯外，重抓起始可能更早。", "events": [{"a": 39, "b": 193}, {"a": 208}]}
+{"id": "round-04_pour_liquid_into_cup_s1_l40", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l41", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l42", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l43", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l44", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l45", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l46", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l47", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l48", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l49", "coverage": "three_view_dense", "finding": "抽样帧显示前段持瓶异常，后段另可见杯外洒液。", "status": "pending", "notes": "第 40 帧右腕显示第一次持瓶失稳。第 272 帧头部和左腕已可见杯外液滴，重抓恢复起始待核。", "events": [{"a": 40}, {"a": 272}]}
+{"id": "round-04_pour_liquid_into_cup_s1_l50", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l51", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l52", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l53", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s1_l54", "coverage": "three_view_dense", "finding": "抽样帧显示杯外液滴或桌面积液。", "status": "pending", "notes": "流程成功且杯内持续进液，约第 131 帧杯左可能有小液滴，其起始仍待核。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l0", "coverage": "three_view_dense", "finding": "抽样帧显示杯外积液，随后杯身倾倒。", "status": "labeled", "notes": "第 101 帧杯沿外已有少量液滴，杯身随后逐步倾斜，流体持续落到杯外。杯身最后侧卧。", "events": [{"a": 101}]}
+{"id": "round-04_pour_liquid_into_cup_s2_l1", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l2", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l3", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l4", "coverage": "three_view_dense", "finding": "抽样帧显示杯外液滴或桌面积液。", "status": "labeled", "notes": "第 173 帧红杯左侧已可见一滴液体，随后桌面上仍可见散滴。杯内也有液体，原始结果成功。", "events": [{"a": 173}]}
+{"id": "round-04_pour_liquid_into_cup_s2_l5", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l6", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l7", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l8", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l9", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l10", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l11", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l12", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l13", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l14", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l15", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l16", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l17", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l18", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l19", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l20", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l21", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l22", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l23", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l24", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l25", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l26", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l27", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l28", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l29", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l30", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l31", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l32", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l33", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l34", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l35", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l36", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l37", "coverage": "head_overview", "finding": "抽样帧显示杯外积液，随后杯身倾倒。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l38", "coverage": "three_view_dense", "finding": "抽样帧显示前段持瓶异常，后段另可见杯外洒液。", "status": "pending", "notes": "初次抬瓶时左腕显示瓶身滑出。后段第 386 帧后液流落到杯口外，抓稳起始待核。", "events": [{"a": 31}, {"a": 386}]}
+{"id": "round-04_pour_liquid_into_cup_s2_l39", "coverage": "head_overview", "finding": "取瓶或持瓶未保持，抽样帧显示瓶身脱离夹爪或倾倒。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l40", "coverage": "three_view_dense", "finding": "抽样帧显示前段持瓶异常，后段另可见杯外洒液。", "status": "pending", "notes": "抬瓶后瓶身脱离右爪。约第 292 帧头部可见液滴朝杯外飞出，持续洒在杯后方桌面。", "events": [{"a": 32}, {"a": 292}]}
+{"id": "round-04_pour_liquid_into_cup_s2_l41", "coverage": "three_view_dense", "finding": "抽样帧显示前段持瓶异常，后段另可见杯外洒液。", "status": "pending", "notes": "初次取瓶时左腕显示瓶身从指间滑开。约第 318 帧瓶口旁已有杯外积液，早期洒液边界待核。", "events": [{"a": 41}, {"a": 318}]}
+{"id": "round-04_pour_liquid_into_cup_s2_l42", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l43", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l44", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l45", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l46", "coverage": "three_view_dense", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。", "status": "pending", "notes": "候选附近瓶口保持对准杯内，杯内已有液体。未能确认杯沿处的小扰动是否洒液。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l47", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l48", "coverage": "head_overview", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l49", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l50", "coverage": "three_view_dense", "finding": "抽样帧显示液流进入杯口，收瓶后杯内可见液体。", "status": "pending", "notes": "倒液继续进杯，杯沿左侧偶见小亮点。是否有杯外液滴以及边界待核。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l51", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l52", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l53", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}
+{"id": "round-04_pour_liquid_into_cup_s2_l54", "coverage": "head_overview", "finding": "抽样帧显示杯外液滴或桌面积液。"}

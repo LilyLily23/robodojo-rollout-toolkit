@@ -1,0 +1,330 @@
+{"id": "clean1_build_tower_s0_l0", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s0_l1", "coverage": "head_overview", "head_frames": [0, 81, 162, 244, 325, 406, 488, 569, 650, 732]}
+{"id": "clean1_build_tower_s0_l2", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s0_l3", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 502, 594, 675, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s0_l4", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 503, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s0_l5", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 585, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s0_l6", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 609, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s0_l7", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 513, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s0_l8", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 503, 594, 713, 832, 951, 1035, 1070]}
+{"id": "clean1_build_tower_s0_l9", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 319, 398, 478, 558, 638, 718]}
+{"id": "clean1_build_tower_s0_l10", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 769, 832, 898, 951, 1070]}
+{"id": "clean1_build_tower_s0_l11", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 507, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s0_l12", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 501, 594, 611, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s0_l13", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s0_l14", "coverage": "head_overview", "head_frames": [0, 79, 158, 237, 316, 396, 475, 554, 633, 713]}
+{"id": "clean1_build_tower_s0_l15", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 323, 404, 485, 566, 647, 728]}
+{"id": "clean1_build_tower_s0_l16", "coverage": "head_overview", "head_frames": [0, 80, 160, 240, 320, 400, 480, 560, 640, 720]}
+{"id": "clean1_build_tower_s0_l17", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 503, 594, 711, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s0_l18", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 323, 404, 485, 566, 647, 728]}
+{"id": "clean1_build_tower_s0_l19", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 854, 951, 1070]}
+{"id": "clean1_build_tower_s0_l20", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 587, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s0_l21", "coverage": "head_overview", "head_frames": [0, 118, 237, 264, 356, 475, 594, 713, 832, 838, 951, 1070]}
+{"id": "clean1_build_tower_s0_l22", "coverage": "three_view_dense", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070], "status": "pending", "events": [{"a": 310}], "notes": "开始搬白色支柱时，左腕画面中该支柱已离开夹指区域而倒在桌面。后段重试及搭板边界待核。"}
+{"id": "clean1_build_tower_s0_l23", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 319, 399, 479, 559, 639, 719]}
+{"id": "clean1_build_tower_s0_l24", "coverage": "three_view_dense", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070], "status": "pending", "events": [{"a": 502}], "notes": "双爪首次起夹离开桌面时，第二层横板留在原处。直到转向别的零件也没搭上此板。后段重试的独立问题待核。"}
+{"id": "clean1_build_tower_s0_l25", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 510, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s0_l26", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s0_l27", "coverage": "head_overview", "head_frames": [0, 79, 158, 237, 316, 395, 474, 553, 632, 711]}
+{"id": "clean1_build_tower_s0_l28", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 503, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s0_l29", "coverage": "head_overview", "head_frames": [0, 80, 160, 240, 320, 400, 480, 560, 640, 721]}
+{"id": "clean1_build_tower_s0_l30", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 669, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s0_l31", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 322, 403, 484, 564, 645, 726]}
+{"id": "clean1_build_tower_s0_l32", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s0_l33", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 505, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s0_l34", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 319, 398, 478, 558, 638, 718]}
+{"id": "clean1_build_tower_s0_l35", "coverage": "three_view_dense", "head_frames": [0, 101, 202, 303, 404, 505, 606, 707, 808, 909], "status": "labeled", "events": [{"a": 502, "b": 676}], "notes": "双爪首次起夹离开桌面时，第二层横板留在原处。再次双爪抬起同一块板并带向两根支柱，随后搭塔成功。"}
+{"id": "clean1_build_tower_s0_l36", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 872, 951, 1070]}
+{"id": "clean1_build_tower_s0_l37", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 501, 594, 610, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s0_l38", "coverage": "three_view_dense", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070], "status": "pending", "review_notes": "第二层横板短时夹运后，左侧白支撑出现在结构外。释放前后的掉落边界待核。"}
+{"id": "clean1_build_tower_s0_l39", "coverage": "head_overview", "head_frames": [0, 81, 163, 245, 327, 408, 490, 572, 654, 736]}
+{"id": "clean1_build_tower_s0_l40", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 319, 399, 479, 559, 639, 719]}
+{"id": "clean1_build_tower_s0_l41", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 323, 403, 484, 565, 646, 727]}
+{"id": "clean1_build_tower_s0_l42", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 701, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s0_l43", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 501, 594, 713, 832, 923, 951, 1070]}
+{"id": "clean1_build_tower_s0_l44", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 509, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s0_l45", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 724, 832, 951, 1070]}
+{"id": "clean1_build_tower_s0_l46", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 693, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s0_l47", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s0_l48", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 502, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s0_l49", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s0_l50", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 322, 403, 484, 564, 645, 726]}
+{"id": "clean1_build_tower_s0_l51", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 323, 404, 485, 566, 647, 728]}
+{"id": "clean1_build_tower_s0_l52", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 319, 399, 479, 559, 639, 719]}
+{"id": "clean1_build_tower_s0_l53", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 503, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s0_l54", "coverage": "head_overview", "head_frames": [0, 80, 160, 240, 320, 400, 480, 560, 640, 720]}
+{"id": "clean1_build_tower_s1_l0", "coverage": "head_overview", "head_frames": [0, 80, 160, 240, 320, 400, 480, 560, 640, 721]}
+{"id": "clean1_build_tower_s1_l1", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 318, 398, 478, 557, 637, 717]}
+{"id": "clean1_build_tower_s1_l2", "coverage": "head_overview", "head_frames": [0, 118, 237, 319, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s1_l3", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 602, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s1_l4", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 319, 399, 479, 559, 639, 719]}
+{"id": "clean1_build_tower_s1_l5", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1040, 1070]}
+{"id": "clean1_build_tower_s1_l6", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 605, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s1_l7", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 607, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s1_l8", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 502, 594, 700, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s1_l9", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 504, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s1_l10", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 772, 832, 951, 1070], "status": "pending", "review_notes": "约第 475–594 帧双爪首次抬离时第二层横板仍在桌面，原候选在后段重试。"}
+{"id": "clean1_build_tower_s1_l11", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s1_l12", "coverage": "head_overview", "head_frames": [0, 80, 160, 240, 320, 400, 480, 560, 640, 721]}
+{"id": "clean1_build_tower_s1_l13", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 323, 404, 485, 566, 647, 728]}
+{"id": "clean1_build_tower_s1_l14", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070], "status": "pending", "review_notes": "下层板在两根白色支撑间出现倾斜，后续上层板与顶件摆放也偏斜，边界待核。"}
+{"id": "clean1_build_tower_s1_l15", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 505, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s1_l16", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 319, 399, 479, 559, 639, 719]}
+{"id": "clean1_build_tower_s1_l17", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 501, 594, 610, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s1_l18", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 506, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s1_l19", "coverage": "head_overview", "head_frames": [0, 84, 168, 253, 337, 422, 506, 591, 675, 760]}
+{"id": "clean1_build_tower_s1_l20", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 502, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s1_l21", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 503, 594, 702, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s1_l22", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s1_l23", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 620, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s1_l24", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 500, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s1_l25", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 323, 404, 485, 566, 647, 728]}
+{"id": "clean1_build_tower_s1_l26", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 752, 832, 951, 1070]}
+{"id": "clean1_build_tower_s1_l27", "coverage": "head_overview", "head_frames": [0, 80, 160, 240, 320, 400, 480, 560, 640, 721]}
+{"id": "clean1_build_tower_s1_l28", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 319, 398, 478, 558, 638, 718]}
+{"id": "clean1_build_tower_s1_l29", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s1_l30", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 323, 404, 485, 566, 647, 728]}
+{"id": "clean1_build_tower_s1_l31", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 319, 399, 479, 559, 639, 719]}
+{"id": "clean1_build_tower_s1_l32", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 746, 832, 951, 1070]}
+{"id": "clean1_build_tower_s1_l33", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 643, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s1_l34", "coverage": "head_overview", "head_frames": [0, 79, 158, 237, 316, 396, 475, 554, 633, 713]}
+{"id": "clean1_build_tower_s1_l35", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 614, 713, 751, 832, 951, 1070]}
+{"id": "clean1_build_tower_s1_l36", "coverage": "head_overview", "head_frames": [0, 80, 161, 241, 322, 402, 483, 563, 644, 725]}
+{"id": "clean1_build_tower_s1_l37", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 318, 398, 478, 557, 637, 717]}
+{"id": "clean1_build_tower_s1_l38", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s1_l39", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s1_l40", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 718, 832, 947, 951, 1070]}
+{"id": "clean1_build_tower_s1_l41", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 323, 404, 485, 566, 647, 728]}
+{"id": "clean1_build_tower_s1_l42", "coverage": "three_view_dense", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070], "status": "pending", "events": [{"a": 502, "b": 680}], "notes": "双爪首次起夹离开桌面时，第二层横板留在原处。后续双爪确实重新抬起同一块板。顶端方块最后仍在桌上，待判定其独立受阻点。"}
+{"id": "clean1_build_tower_s1_l43", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 501, 594, 599, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s1_l44", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 323, 403, 484, 565, 646, 727]}
+{"id": "clean1_build_tower_s1_l45", "coverage": "head_overview", "head_frames": [0, 82, 164, 247, 329, 412, 494, 577, 659, 742]}
+{"id": "clean1_build_tower_s1_l46", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 323, 404, 485, 566, 647, 728]}
+{"id": "clean1_build_tower_s1_l47", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 618, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s1_l48", "coverage": "three_view_dense", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070], "status": "pending", "events": [{"a": 502}], "notes": "双爪首次起夹离开桌面时，第二层横板留在原处。第二次尝试后横板仍留在桌上，末段重试未定位持续恢复。"}
+{"id": "clean1_build_tower_s1_l49", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 323, 404, 485, 566, 647, 728]}
+{"id": "clean1_build_tower_s1_l50", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s1_l51", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 543, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s1_l52", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 319, 399, 479, 559, 639, 719]}
+{"id": "clean1_build_tower_s1_l53", "coverage": "head_overview", "head_frames": [0, 81, 162, 243, 324, 405, 486, 567, 648, 729]}
+{"id": "clean1_build_tower_s1_l54", "coverage": "three_view_dense", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070], "status": "pending", "events": [{"a": 500}], "notes": "双爪搬板时，原下层横板偏转，随后其支柱滑至桌面。后段纠正及其他构件失稳待核。"}
+{"id": "clean1_build_tower_s2_l0", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 503, 594, 713, 832, 951, 993, 1070]}
+{"id": "clean1_build_tower_s2_l1", "coverage": "head_overview", "head_frames": [0, 81, 162, 243, 324, 405, 486, 567, 648, 730]}
+{"id": "clean1_build_tower_s2_l2", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 502, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s2_l3", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s2_l4", "coverage": "head_overview", "head_frames": [0, 81, 163, 245, 327, 409, 491, 573, 655, 737]}
+{"id": "clean1_build_tower_s2_l5", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 785, 832, 872, 951, 1070]}
+{"id": "clean1_build_tower_s2_l6", "coverage": "head_overview", "head_frames": [0, 81, 162, 243, 324, 405, 486, 567, 648, 729]}
+{"id": "clean1_build_tower_s2_l7", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 501, 594, 712, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s2_l8", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 323, 403, 484, 565, 646, 727]}
+{"id": "clean1_build_tower_s2_l9", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 319, 398, 478, 558, 638, 718]}
+{"id": "clean1_build_tower_s2_l10", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s2_l11", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 508, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s2_l12", "coverage": "three_view_dense", "head_frames": [0, 118, 237, 356, 475, 594, 713, 728, 832, 951, 1070], "status": "pending", "events": [{"a": 502}], "notes": "双爪首次起夹离开桌面时，第二层横板留在原处。728 为原后段候选，仍需核对是否与同块横板首次受阻独立。"}
+{"id": "clean1_build_tower_s2_l13", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 511, 594, 713, 787, 832, 951, 1070], "status": "pending", "review_notes": "第 511 帧的板失稳之后，后段绿色件有多次摆放动作，候选恢复边界待核。"}
+{"id": "clean1_build_tower_s2_l14", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 839, 891, 951, 1070]}
+{"id": "clean1_build_tower_s2_l15", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s2_l16", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 664, 713, 832, 863, 951, 1070]}
+{"id": "clean1_build_tower_s2_l17", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1035, 1070]}
+{"id": "clean1_build_tower_s2_l18", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 319, 398, 478, 558, 638, 718]}
+{"id": "clean1_build_tower_s2_l19", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s2_l20", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 501, 594, 713, 785, 832, 951, 1070]}
+{"id": "clean1_build_tower_s2_l21", "coverage": "head_overview", "head_frames": [0, 81, 162, 243, 324, 405, 486, 567, 648, 729]}
+{"id": "clean1_build_tower_s2_l22", "coverage": "three_view_dense", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070], "status": "pending", "events": [{"a": 504}], "notes": "双腕可见两侧白色支柱被推离下层横板，随后的第二层板失去正常承托。后段操作待核。"}
+{"id": "clean1_build_tower_s2_l23", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 511, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s2_l24", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s2_l25", "coverage": "head_overview", "head_frames": [0, 81, 162, 243, 324, 405, 486, 567, 648, 729]}
+{"id": "clean1_build_tower_s2_l26", "coverage": "head_overview", "head_frames": [0, 80, 160, 240, 320, 400, 480, 560, 640, 720]}
+{"id": "clean1_build_tower_s2_l27", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 513, 594, 713, 832, 951, 1029, 1070]}
+{"id": "clean1_build_tower_s2_l28", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 497, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s2_l29", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 696, 713, 832, 951, 1070], "status": "pending", "review_notes": "约第 475–594 帧撤爪后横板仍在原处，原候选位于后续重试。"}
+{"id": "clean1_build_tower_s2_l30", "coverage": "head_overview", "head_frames": [0, 82, 164, 246, 328, 410, 492, 574, 656, 739]}
+{"id": "clean1_build_tower_s2_l31", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 319, 398, 478, 558, 638, 718]}
+{"id": "clean1_build_tower_s2_l32", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s2_l33", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070], "status": "pending", "review_notes": "约第 475–594 帧双爪撤离后第二层板似仍处于低位，之后被重新处理。首次抓取边界待核。"}
+{"id": "clean1_build_tower_s2_l34", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 323, 404, 485, 566, 647, 728]}
+{"id": "clean1_build_tower_s2_l35", "coverage": "head_overview", "head_frames": [0, 80, 160, 240, 320, 400, 480, 560, 640, 720]}
+{"id": "clean1_build_tower_s2_l36", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s2_l37", "coverage": "head_overview", "head_frames": [0, 80, 160, 240, 320, 400, 480, 560, 640, 721]}
+{"id": "clean1_build_tower_s2_l38", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 508, 594, 707, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s2_l39", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 689, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s2_l40", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 616, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s2_l41", "coverage": "three_view_dense", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1018, 1070], "status": "pending", "events": [{"a": 502}], "notes": "双爪首次起夹离开桌面时，第二层横板留在原处。1018 为原后段候选，仍需核对。"}
+{"id": "clean1_build_tower_s2_l42", "coverage": "head_overview", "head_frames": [0, 80, 160, 240, 320, 401, 481, 561, 641, 722]}
+{"id": "clean1_build_tower_s2_l43", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 502, 594, 610, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s2_l44", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 319, 399, 479, 559, 639, 719]}
+{"id": "clean1_build_tower_s2_l45", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 995, 1070], "status": "pending", "review_notes": "约第 594–713 帧上层板未能保持水平搭放，原候选落在后续调整。"}
+{"id": "clean1_build_tower_s2_l46", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 603, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s2_l47", "coverage": "head_overview", "head_frames": [0, 80, 160, 240, 320, 400, 480, 560, 640, 720]}
+{"id": "clean1_build_tower_s2_l48", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 323, 404, 485, 566, 647, 728]}
+{"id": "clean1_build_tower_s2_l49", "coverage": "three_view_dense", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070], "status": "pending", "events": [{"a": 504, "b": 718}], "notes": "双爪首次起夹离开桌面时，第二层横板留在原处。后来双爪重新夹持同一板并带向搭塔位置，后段终局另待核。"}
+{"id": "clean1_build_tower_s2_l50", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 322, 403, 484, 564, 645, 726]}
+{"id": "clean1_build_tower_s2_l51", "coverage": "three_view_dense", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070], "status": "pending", "events": [{"a": 504}], "notes": "搬第二层横板时，板身倾斜并脱离右爪夹持，最终斜落桌面。后段重试待核。"}
+{"id": "clean1_build_tower_s2_l52", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean1_build_tower_s2_l53", "coverage": "head_overview", "head_frames": [0, 79, 158, 237, 316, 395, 474, 553, 632, 711]}
+{"id": "clean1_build_tower_s2_l54", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l0", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l1", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 699, 713, 726, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l2", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l3", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 501, 594, 712, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l4", "coverage": "three_view_dense", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070], "status": "pending", "events": [{"a": 504}], "notes": "双爪首次起夹离开桌面时，第二层横板留在原处。后段重复起夹也出现相似现象。是否恢复待核。"}
+{"id": "clean2_build_tower_s0_l5", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1021, 1070], "status": "pending", "review_notes": "约第 475–594 帧双爪撤离后第二层板仍在低处，原候选只在后段重试。"}
+{"id": "clean2_build_tower_s0_l6", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 319, 399, 479, 559, 639, 719]}
+{"id": "clean2_build_tower_s0_l7", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 521, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l8", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 509, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l9", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 319, 398, 478, 558, 638, 718]}
+{"id": "clean2_build_tower_s0_l10", "coverage": "head_overview", "head_frames": [0, 80, 161, 241, 322, 402, 483, 563, 644, 725]}
+{"id": "clean2_build_tower_s0_l11", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 502, 594, 697, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l12", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 319, 398, 478, 558, 638, 718]}
+{"id": "clean2_build_tower_s0_l13", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l14", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l15", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l16", "coverage": "head_overview", "head_frames": [0, 80, 161, 241, 322, 402, 483, 563, 644, 725]}
+{"id": "clean2_build_tower_s0_l17", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 512, 594, 595, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l18", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 323, 403, 484, 565, 646, 727]}
+{"id": "clean2_build_tower_s0_l19", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 514, 594, 713, 832, 858, 951, 1070]}
+{"id": "clean2_build_tower_s0_l20", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070], "status": "pending", "review_notes": "下层横板从开头搬运起一直可见倾斜，需核对是否从摆放时已失准。"}
+{"id": "clean2_build_tower_s0_l21", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 603, 673, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l22", "coverage": "head_overview", "head_frames": [0, 80, 160, 240, 320, 400, 480, 560, 640, 720]}
+{"id": "clean2_build_tower_s0_l23", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 500, 594, 599, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l24", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 820, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l25", "coverage": "three_view_dense", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070], "status": "pending", "events": [{"a": 506}], "notes": "双爪首次起夹离开桌面时，第二层横板留在原处。后段重试与是否完成摆放待核。"}
+{"id": "clean2_build_tower_s0_l26", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 590, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l27", "coverage": "three_view_dense", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070], "status": "pending", "review_notes": "左腕近看时白色支柱在夹爪与下层板之间失去对齐，后续双爪重试横板；尚未厘清独立事件边界。"}
+{"id": "clean2_build_tower_s0_l28", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 508, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l29", "coverage": "head_overview", "head_frames": [0, 80, 161, 241, 322, 402, 483, 563, 644, 725]}
+{"id": "clean2_build_tower_s0_l30", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1021, 1070], "status": "pending", "review_notes": "较早的第一次摆到塔上的第二层板未稳固，横板随后落在塔外，候选位于后续。"}
+{"id": "clean2_build_tower_s0_l31", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 323, 403, 484, 565, 646, 727]}
+{"id": "clean2_build_tower_s0_l32", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 497, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l33", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l34", "coverage": "head_overview", "head_frames": [0, 80, 160, 240, 320, 400, 480, 560, 640, 720]}
+{"id": "clean2_build_tower_s0_l35", "coverage": "three_view_dense", "head_frames": [0, 101, 202, 303, 404, 506, 607, 708, 809, 911], "status": "labeled", "events": [{"a": 502, "b": 680}], "notes": "双爪首次起夹离开桌面时，第二层横板留在原处。后续双爪重新夹起同一块板，随后稳定搭放并完成任务。"}
+{"id": "clean2_build_tower_s0_l36", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 622, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l37", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 502, 594, 601, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l38", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070], "status": "pending", "review_notes": "第二层板在约第 475–713 帧多次搬运仍留在原处，后段塔结构出现偏移，起始帧待核。"}
+{"id": "clean2_build_tower_s0_l39", "coverage": "head_overview", "head_frames": [0, 81, 163, 245, 327, 409, 491, 573, 655, 737]}
+{"id": "clean2_build_tower_s0_l40", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l41", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 322, 403, 484, 564, 645, 726]}
+{"id": "clean2_build_tower_s0_l42", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 680, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l43", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 714, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l44", "coverage": "three_view_dense", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070], "status": "pending", "events": [{"a": 502}], "notes": "双爪首次起夹离开桌面时，第二层横板留在原处。后段多次尝试未定位持续恢复。"}
+{"id": "clean2_build_tower_s0_l45", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 504, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l46", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 319, 399, 479, 559, 639, 719]}
+{"id": "clean2_build_tower_s0_l47", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l48", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 323, 404, 485, 566, 647, 728]}
+{"id": "clean2_build_tower_s0_l49", "coverage": "head_overview", "head_frames": [0, 81, 162, 243, 324, 405, 486, 567, 648, 729]}
+{"id": "clean2_build_tower_s0_l50", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l51", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070], "status": "pending", "review_notes": "约第 475–594 帧第二层板仍在低位，原点在后续重试，需要补看双腕。"}
+{"id": "clean2_build_tower_s0_l52", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 495, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l53", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 509, 594, 618, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s0_l54", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s1_l0", "coverage": "head_overview", "head_frames": [0, 80, 160, 240, 320, 400, 480, 560, 640, 721]}
+{"id": "clean2_build_tower_s1_l1", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 319, 398, 478, 558, 638, 718]}
+{"id": "clean2_build_tower_s1_l2", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 506, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s1_l3", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 509, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s1_l4", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 495, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s1_l5", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s1_l6", "coverage": "three_view_dense", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070], "status": "pending", "events": [{"a": 492}], "notes": "两爪抬起第二层板时，左侧白支柱已被撞离支撑位置，掉到桌面。下层板此前已经偏斜，起始边界待核。"}
+{"id": "clean2_build_tower_s1_l7", "coverage": "three_view_dense", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070], "status": "pending", "events": [{"a": 502}], "notes": "双爪首次起夹离开桌面时，第二层横板留在原处。后段重复搬板动作，仍需判定是否恢复。"}
+{"id": "clean2_build_tower_s1_l8", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 501, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s1_l9", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 503, 594, 605, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s1_l10", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 726, 832, 951, 1070], "status": "pending", "review_notes": "约第 475–594 帧首次搬板未见离开原位，其后仍有重试。"}
+{"id": "clean2_build_tower_s1_l11", "coverage": "three_view_dense", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070], "status": "pending", "events": [{"a": 502}], "notes": "双爪首次起夹离开桌面时，第二层横板留在原处。后段重夹并出现倾斜，恢复和后续边界待核。"}
+{"id": "clean2_build_tower_s1_l12", "coverage": "head_overview", "head_frames": [0, 80, 160, 240, 320, 401, 481, 561, 641, 722]}
+{"id": "clean2_build_tower_s1_l13", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 502, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s1_l14", "coverage": "head_overview", "head_frames": [0, 79, 159, 238, 318, 397, 477, 556, 636, 716]}
+{"id": "clean2_build_tower_s1_l15", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 504, 594, 609, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s1_l16", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 501, 594, 704, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s1_l17", "coverage": "head_overview", "head_frames": [0, 81, 162, 243, 324, 405, 486, 567, 648, 729]}
+{"id": "clean2_build_tower_s1_l18", "coverage": "three_view_dense", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070], "status": "pending", "events": [{"a": 504, "b": 680}], "notes": "双爪首次起夹离开桌面时，第二层横板留在原处。后续双爪重新夹稳同一横板并抬向塔，后段支撑是否稳固待核。"}
+{"id": "clean2_build_tower_s1_l19", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 511, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s1_l20", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 501, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s1_l21", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s1_l22", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s1_l23", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 622, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s1_l24", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 690, 713, 716, 832, 951, 1070]}
+{"id": "clean2_build_tower_s1_l25", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 323, 404, 485, 566, 647, 728]}
+{"id": "clean2_build_tower_s1_l26", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 670, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s1_l27", "coverage": "head_overview", "head_frames": [0, 79, 159, 238, 318, 397, 477, 556, 636, 716]}
+{"id": "clean2_build_tower_s1_l28", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 319, 398, 478, 558, 638, 718]}
+{"id": "clean2_build_tower_s1_l29", "coverage": "head_overview", "head_frames": [0, 80, 160, 241, 321, 401, 482, 562, 642, 723]}
+{"id": "clean2_build_tower_s1_l30", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 614, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s1_l31", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 592, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s1_l32", "coverage": "head_overview", "head_frames": [0, 79, 158, 237, 316, 395, 474, 553, 632, 711]}
+{"id": "clean2_build_tower_s1_l33", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 509, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s1_l34", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 600, 690, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s1_l35", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 319, 398, 478, 558, 638, 718]}
+{"id": "clean2_build_tower_s1_l36", "coverage": "three_view_dense", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070], "status": "pending", "review_notes": "约第 475–520 帧，双腕近看可见白色支柱散在桌面，横板未完成堆叠。当前视角无法定位最早偏离。"}
+{"id": "clean2_build_tower_s1_l37", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 319, 398, 478, 558, 638, 718]}
+{"id": "clean2_build_tower_s1_l38", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s1_l39", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 508, 594, 713, 832, 951, 992, 1070]}
+{"id": "clean2_build_tower_s1_l40", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 838, 951, 1070], "status": "pending", "review_notes": "约第 475–594 帧双手撤开后第二层横板仍未就位，原点在后续重试。"}
+{"id": "clean2_build_tower_s1_l41", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 504, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s1_l42", "coverage": "head_overview", "head_frames": [0, 81, 162, 244, 325, 406, 488, 569, 650, 732]}
+{"id": "clean2_build_tower_s1_l43", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 501, 594, 611, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s1_l44", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 322, 403, 484, 564, 645, 726]}
+{"id": "clean2_build_tower_s1_l45", "coverage": "head_overview", "head_frames": [0, 84, 168, 252, 336, 421, 505, 589, 673, 758]}
+{"id": "clean2_build_tower_s1_l46", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 601, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s1_l47", "coverage": "head_overview", "head_frames": [0, 81, 163, 245, 327, 409, 491, 573, 655, 737]}
+{"id": "clean2_build_tower_s1_l48", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 821, 832, 951, 958, 1070], "status": "pending", "review_notes": "约第 475–594 帧双爪第一次尝试后第二层板仍在桌面，需要回看更早点。"}
+{"id": "clean2_build_tower_s1_l49", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 833, 951, 1070]}
+{"id": "clean2_build_tower_s1_l50", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 587, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s1_l51", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s1_l52", "coverage": "head_overview", "head_frames": [0, 80, 160, 240, 320, 400, 480, 560, 640, 721]}
+{"id": "clean2_build_tower_s1_l53", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 323, 403, 484, 565, 646, 727]}
+{"id": "clean2_build_tower_s1_l54", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 838, 951, 1070]}
+{"id": "clean2_build_tower_s2_l0", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 501, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l1", "coverage": "head_overview", "head_frames": [0, 81, 162, 243, 324, 405, 486, 567, 648, 729]}
+{"id": "clean2_build_tower_s2_l2", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 503, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l3", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 323, 403, 484, 565, 646, 727]}
+{"id": "clean2_build_tower_s2_l4", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l5", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 511, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l6", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 605, 713, 832, 880, 951, 959, 1070]}
+{"id": "clean2_build_tower_s2_l7", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 502, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l8", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 323, 404, 485, 566, 647, 728]}
+{"id": "clean2_build_tower_s2_l9", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l10", "coverage": "three_view_dense", "head_frames": [0, 101, 202, 304, 405, 506, 608, 709, 810, 912], "status": "labeled", "events": [{"a": 502, "b": 680}], "notes": "双爪首次起夹离开桌面时，第二层横板留在原处。再次双爪合夹，横板随腕部一起离开桌面，随后搭放稳定并完成任务。"}
+{"id": "clean2_build_tower_s2_l11", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 505, 594, 611, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l12", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 505, 594, 705, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l13", "coverage": "head_overview", "head_frames": [0, 84, 168, 253, 337, 422, 506, 591, 675, 760]}
+{"id": "clean2_build_tower_s2_l14", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 633, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l15", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 323, 403, 484, 565, 646, 727]}
+{"id": "clean2_build_tower_s2_l16", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 319, 399, 479, 559, 639, 719]}
+{"id": "clean2_build_tower_s2_l17", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 503, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l18", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 319, 398, 478, 558, 638, 718]}
+{"id": "clean2_build_tower_s2_l19", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 510, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l20", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 503, 594, 603, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l21", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 501, 594, 701, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l22", "coverage": "three_view_dense", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070], "status": "pending", "review_notes": "头部抽帧持续只有顶棚，左右腕持续拍窗台，三机位均未显示搭塔操作，无法从原视频确认 A/B。"}
+{"id": "clean2_build_tower_s2_l23", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 511, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l24", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 697, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l25", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 323, 403, 484, 565, 646, 727]}
+{"id": "clean2_build_tower_s2_l26", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 578, 594, 696, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l27", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 593, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l28", "coverage": "head_overview", "head_frames": [0, 80, 160, 240, 320, 400, 480, 560, 640, 721]}
+{"id": "clean2_build_tower_s2_l29", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 501, 594, 696, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l30", "coverage": "head_overview", "head_frames": [0, 82, 164, 246, 328, 411, 493, 575, 657, 740]}
+{"id": "clean2_build_tower_s2_l31", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 319, 399, 479, 559, 639, 719]}
+{"id": "clean2_build_tower_s2_l32", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l33", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 521, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l34", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 503, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l35", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 588, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l36", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l37", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l38", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 732, 806, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l39", "coverage": "head_overview", "head_frames": [0, 80, 160, 240, 320, 400, 480, 560, 640, 721]}
+{"id": "clean2_build_tower_s2_l40", "coverage": "head_overview", "head_frames": [0, 79, 158, 238, 317, 397, 476, 556, 635, 715]}
+{"id": "clean2_build_tower_s2_l41", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 503, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l42", "coverage": "head_overview", "head_frames": [0, 80, 161, 242, 322, 403, 484, 564, 645, 726]}
+{"id": "clean2_build_tower_s2_l43", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 774, 832, 951, 973, 1070]}
+{"id": "clean2_build_tower_s2_l44", "coverage": "head_overview", "head_frames": [0, 79, 159, 239, 319, 398, 478, 558, 638, 718]}
+{"id": "clean2_build_tower_s2_l45", "coverage": "three_view_dense", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070], "status": "pending", "review_notes": "第二层横板起夹时显著斜转，双腕近看未能确认是否曾脱离夹持。顶端绿色件后续留在桌面，需再核对。"}
+{"id": "clean2_build_tower_s2_l46", "coverage": "three_view_dense", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070], "status": "pending", "events": [{"a": 502}], "notes": "抬第二层横板时，板身从一侧夹指滑开，后续滑落至塔外桌面。右手后段重试，恢复尚未确认。"}
+{"id": "clean2_build_tower_s2_l47", "coverage": "head_overview", "head_frames": [0, 80, 160, 240, 320, 400, 480, 560, 640, 721]}
+{"id": "clean2_build_tower_s2_l48", "coverage": "head_overview", "head_frames": [0, 80, 160, 241, 321, 402, 482, 563, 643, 724]}
+{"id": "clean2_build_tower_s2_l49", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l50", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l51", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 874, 951, 1070]}
+{"id": "clean2_build_tower_s2_l52", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l53", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 951, 1070]}
+{"id": "clean2_build_tower_s2_l54", "coverage": "head_overview", "head_frames": [0, 118, 237, 356, 475, 594, 713, 832, 862, 951, 1070], "status": "pending", "review_notes": "约第 475–594 帧双爪回到待机位置时第二层横板仍未上塔，原点偏后，需加查。"}

@@ -1,0 +1,4367 @@
+{
+  "round": "farm_clean_r1",
+  "frame_index_base": 0,
+  "fps": 25,
+  "selection": {
+    "episodes_per_task": 50,
+    "successes_per_task": 25,
+    "failures_per_task": 25,
+    "seed": 20261201,
+    "pilot_reused": 12
+  },
+  "review_method": "头部全程抽帧与候选附近多机位加密抽帧，必要时结合物体状态和 RoboDojo 分数辅助定位。事件语义按视频判断，点位为首轮抽帧确认位置。",
+  "episodes": [
+    {
+      "id": "clean1_build_tower_s0_l6",
+      "task": "build_tower",
+      "selector": 0,
+      "layout": 6,
+      "success": false,
+      "frames": 1071,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 609
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "放棕色顶块时板端和棕块发生偏移，塔的上层失去稳定支撑，棕块最终离开塔顶。"
+    },
+    {
+      "id": "clean1_build_tower_s0_l10",
+      "task": "build_tower",
+      "selector": 0,
+      "layout": 10,
+      "success": false,
+      "frames": 1071,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 769
+        },
+        {
+          "a": 898
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "上层顶块组先歪斜并滑出。后段抓取白块附近又出现底板翻转，是独立的结构失稳。"
+    },
+    {
+      "id": "clean1_build_tower_s0_l20",
+      "task": "build_tower",
+      "selector": 0,
+      "layout": 20,
+      "success": false,
+      "frames": 1071,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 587
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "棕块被送到横板边缘并偏下，腕部继续下降后棕块留在板侧，未稳定落到正上方。"
+    },
+    {
+      "id": "clean1_build_tower_s0_l21",
+      "task": "build_tower",
+      "selector": 0,
+      "layout": 21,
+      "success": false,
+      "frames": 1071,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 264
+        },
+        {
+          "a": 838
+        }
+      ],
+      "method": "pilot_reused",
+      "notes": "已搭横板先脱离支撑。后续独立事件为右手搬白块时失去抓持。"
+    },
+    {
+      "id": "clean1_build_tower_s0_l28",
+      "task": "build_tower",
+      "selector": 0,
+      "layout": 28,
+      "success": false,
+      "frames": 1071,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 503
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "上层板搬入时撞动已立的白色支块，架设位置失稳。"
+    },
+    {
+      "id": "clean1_build_tower_s0_l33",
+      "task": "build_tower",
+      "selector": 0,
+      "layout": 33,
+      "success": false,
+      "frames": 1071,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 505
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "放入上层板时塔架支块偏位，腕视角可见板端与支块不再对齐。"
+    },
+    {
+      "id": "clean1_build_tower_s0_l44",
+      "task": "build_tower",
+      "selector": 0,
+      "layout": 44,
+      "success": false,
+      "frames": 1071,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 509
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "白色支块被横板碰偏，后续板端失去稳定搭设位置。"
+    },
+    {
+      "id": "clean1_build_tower_s0_l45",
+      "task": "build_tower",
+      "selector": 0,
+      "layout": 45,
+      "success": false,
+      "frames": 1071,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 724
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "搬入第二块板时已架位置显著偏移，白色支撑未托住板端。"
+    },
+    {
+      "id": "clean1_build_tower_s0_l48",
+      "task": "build_tower",
+      "selector": 0,
+      "layout": 48,
+      "success": false,
+      "frames": 1071,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 502
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "上层板搬入时碰动白色支撑，随后板端未稳定架住。"
+    },
+    {
+      "id": "clean1_build_tower_s1_l2",
+      "task": "build_tower",
+      "selector": 1,
+      "layout": 2,
+      "success": false,
+      "frames": 1071,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 319
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "左手搬运白块时，白块与夹指分离、落在板外侧。"
+    },
+    {
+      "id": "clean1_build_tower_s1_l7",
+      "task": "build_tower",
+      "selector": 1,
+      "layout": 7,
+      "success": false,
+      "frames": 1071,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 607
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "左腕放置棕块时棕块偏出横板的支撑范围，释放后留在板侧。"
+    },
+    {
+      "id": "clean1_build_tower_s1_l9",
+      "task": "build_tower",
+      "selector": 1,
+      "layout": 9,
+      "success": false,
+      "frames": 1071,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 504
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "上层横板搬入时碰开支撑，白块偏离前面直立位置。"
+    },
+    {
+      "id": "clean1_build_tower_s1_l15",
+      "task": "build_tower",
+      "selector": 1,
+      "layout": 15,
+      "success": false,
+      "frames": 1071,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 505
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "上层板擦过已立白块，支撑位置改变，后续板仍歪斜。"
+    },
+    {
+      "id": "clean1_build_tower_s1_l18",
+      "task": "build_tower",
+      "selector": 1,
+      "layout": 18,
+      "success": false,
+      "frames": 1071,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 506
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "上层板碰动已立支块，后续顶层落位也未稳定。"
+    },
+    {
+      "id": "clean1_build_tower_s1_l32",
+      "task": "build_tower",
+      "selector": 1,
+      "layout": 32,
+      "success": false,
+      "frames": 1071,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 746
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "已在塔顶的绿色块失去支撑并落到塔外。"
+    },
+    {
+      "id": "clean1_build_tower_s1_l33",
+      "task": "build_tower",
+      "selector": 1,
+      "layout": 33,
+      "success": false,
+      "frames": 1071,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 643
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "上层横板偏转滑落，之后落到右侧桌面，塔上失去该层。"
+    },
+    {
+      "id": "clean1_build_tower_s1_l39",
+      "task": "build_tower",
+      "selector": 1,
+      "layout": 39,
+      "success": false,
+      "frames": 1071,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "录像显示层板和顶块均搭起，片尾能看到绿色顶块保留。终局为失败，抽帧中未找到足以确认的失稳起点。"
+    },
+    {
+      "id": "clean1_build_tower_s2_l10",
+      "task": "build_tower",
+      "selector": 2,
+      "layout": 10,
+      "success": false,
+      "frames": 1071,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "录像显示层板和顶块均搭起，片尾能看到绿色顶块保留。终局为失败，抽帧中未找到足以确认的失稳起点。"
+    },
+    {
+      "id": "clean1_build_tower_s2_l11",
+      "task": "build_tower",
+      "selector": 2,
+      "layout": 11,
+      "success": false,
+      "frames": 1071,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 508
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "搬入上层板时板端碰动白色支块，已搭好的支撑被破坏。"
+    },
+    {
+      "id": "clean1_build_tower_s2_l27",
+      "task": "build_tower",
+      "selector": 2,
+      "layout": 27,
+      "success": false,
+      "frames": 1071,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 513
+        },
+        {
+          "a": 1029
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "第二块板在架设时明显往外翻滑并落回桌面。后段搬运绿色顶块时，顶块又从夹指间脱离并落在板外。"
+    },
+    {
+      "id": "clean1_build_tower_s2_l28",
+      "task": "build_tower",
+      "selector": 2,
+      "layout": 28,
+      "success": false,
+      "frames": 1071,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 497
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "板端碰到支撑，白色支块移出预定位置，塔层随后歪斜。"
+    },
+    {
+      "id": "clean1_build_tower_s2_l29",
+      "task": "build_tower",
+      "selector": 2,
+      "layout": 29,
+      "success": false,
+      "frames": 1071,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 696
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "绿色顶块在右手下降接近塔架时滑到结构外侧。"
+    },
+    {
+      "id": "clean1_build_tower_s2_l32",
+      "task": "build_tower",
+      "selector": 2,
+      "layout": 32,
+      "success": false,
+      "frames": 1071,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "录像显示层板和顶块均搭起，片尾能看到绿色顶块保留。终局为失败，抽帧中未找到足以确认的失稳起点。"
+    },
+    {
+      "id": "clean1_build_tower_s2_l46",
+      "task": "build_tower",
+      "selector": 2,
+      "layout": 46,
+      "success": false,
+      "frames": 1071,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 603
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "左手移动白色支块时，腕视角中白块露出夹指并滑离板端。"
+    },
+    {
+      "id": "clean1_build_tower_s2_l52",
+      "task": "build_tower",
+      "selector": 2,
+      "layout": 52,
+      "success": false,
+      "frames": 1071,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "录像显示层板和顶块均搭起，片尾能看到绿色顶块保留。终局为失败，抽帧中未找到足以确认的失稳起点。"
+    },
+    {
+      "id": "clean1_build_tower_s0_l9",
+      "task": "build_tower",
+      "selector": 0,
+      "layout": 9,
+      "success": true,
+      "frames": 719,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧所见支块先摆位，再架板和放置顶块。未见已建立的结构明显失稳。"
+    },
+    {
+      "id": "clean1_build_tower_s0_l14",
+      "task": "build_tower",
+      "selector": 0,
+      "layout": 14,
+      "success": true,
+      "frames": 714,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧所见支块先摆位，再架板和放置顶块。未见已建立的结构明显失稳。"
+    },
+    {
+      "id": "clean1_build_tower_s0_l15",
+      "task": "build_tower",
+      "selector": 0,
+      "layout": 15,
+      "success": true,
+      "frames": 729,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧所见支块先摆位，再架板和放置顶块。未见已建立的结构明显失稳。"
+    },
+    {
+      "id": "clean1_build_tower_s0_l16",
+      "task": "build_tower",
+      "selector": 0,
+      "layout": 16,
+      "success": true,
+      "frames": 721,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧所见支块先摆位，再架板和放置顶块。未见已建立的结构明显失稳。"
+    },
+    {
+      "id": "clean1_build_tower_s0_l18",
+      "task": "build_tower",
+      "selector": 0,
+      "layout": 18,
+      "success": true,
+      "frames": 729,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧所见支块先摆位，再架板和放置顶块。未见已建立的结构明显失稳。"
+    },
+    {
+      "id": "clean1_build_tower_s0_l27",
+      "task": "build_tower",
+      "selector": 0,
+      "layout": 27,
+      "success": true,
+      "frames": 712,
+      "status": "labeled",
+      "events": [],
+      "method": "pilot_reused",
+      "notes": "抽帧所见支块先摆位，再架板和放置顶块。未见已建立的结构明显失稳。"
+    },
+    {
+      "id": "clean1_build_tower_s0_l29",
+      "task": "build_tower",
+      "selector": 0,
+      "layout": 29,
+      "success": true,
+      "frames": 722,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧所见支块先摆位，再架板和放置顶块。未见已建立的结构明显失稳。"
+    },
+    {
+      "id": "clean1_build_tower_s0_l40",
+      "task": "build_tower",
+      "selector": 0,
+      "layout": 40,
+      "success": true,
+      "frames": 720,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧所见支块先摆位，再架板和放置顶块。未见已建立的结构明显失稳。"
+    },
+    {
+      "id": "clean1_build_tower_s0_l54",
+      "task": "build_tower",
+      "selector": 0,
+      "layout": 54,
+      "success": true,
+      "frames": 721,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧所见支块先摆位，再架板和放置顶块。未见已建立的结构明显失稳。"
+    },
+    {
+      "id": "clean1_build_tower_s1_l4",
+      "task": "build_tower",
+      "selector": 1,
+      "layout": 4,
+      "success": true,
+      "frames": 720,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧所见支块先摆位，再架板和放置顶块。未见已建立的结构明显失稳。"
+    },
+    {
+      "id": "clean1_build_tower_s1_l28",
+      "task": "build_tower",
+      "selector": 1,
+      "layout": 28,
+      "success": true,
+      "frames": 719,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧所见支块先摆位，再架板和放置顶块。未见已建立的结构明显失稳。"
+    },
+    {
+      "id": "clean1_build_tower_s1_l31",
+      "task": "build_tower",
+      "selector": 1,
+      "layout": 31,
+      "success": true,
+      "frames": 720,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧所见支块先摆位，再架板和放置顶块。未见已建立的结构明显失稳。"
+    },
+    {
+      "id": "clean1_build_tower_s1_l36",
+      "task": "build_tower",
+      "selector": 1,
+      "layout": 36,
+      "success": true,
+      "frames": 726,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧所见支块先摆位，再架板和放置顶块。未见已建立的结构明显失稳。"
+    },
+    {
+      "id": "clean1_build_tower_s1_l45",
+      "task": "build_tower",
+      "selector": 1,
+      "layout": 45,
+      "success": true,
+      "frames": 743,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧所见支块先摆位，再架板和放置顶块。未见已建立的结构明显失稳。"
+    },
+    {
+      "id": "clean1_build_tower_s1_l49",
+      "task": "build_tower",
+      "selector": 1,
+      "layout": 49,
+      "success": true,
+      "frames": 729,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧所见支块先摆位，再架板和放置顶块。未见已建立的结构明显失稳。"
+    },
+    {
+      "id": "clean1_build_tower_s1_l52",
+      "task": "build_tower",
+      "selector": 1,
+      "layout": 52,
+      "success": true,
+      "frames": 720,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧所见支块先摆位，再架板和放置顶块。未见已建立的结构明显失稳。"
+    },
+    {
+      "id": "clean1_build_tower_s1_l53",
+      "task": "build_tower",
+      "selector": 1,
+      "layout": 53,
+      "success": true,
+      "frames": 730,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧所见支块先摆位，再架板和放置顶块。未见已建立的结构明显失稳。"
+    },
+    {
+      "id": "clean1_build_tower_s2_l4",
+      "task": "build_tower",
+      "selector": 2,
+      "layout": 4,
+      "success": true,
+      "frames": 738,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧所见支块先摆位，再架板和放置顶块。未见已建立的结构明显失稳。"
+    },
+    {
+      "id": "clean1_build_tower_s2_l8",
+      "task": "build_tower",
+      "selector": 2,
+      "layout": 8,
+      "success": true,
+      "frames": 728,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧所见支块先摆位，再架板和放置顶块。未见已建立的结构明显失稳。"
+    },
+    {
+      "id": "clean1_build_tower_s2_l18",
+      "task": "build_tower",
+      "selector": 2,
+      "layout": 18,
+      "success": true,
+      "frames": 719,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧所见支块先摆位，再架板和放置顶块。未见已建立的结构明显失稳。"
+    },
+    {
+      "id": "clean1_build_tower_s2_l26",
+      "task": "build_tower",
+      "selector": 2,
+      "layout": 26,
+      "success": true,
+      "frames": 721,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧所见支块先摆位，再架板和放置顶块。未见已建立的结构明显失稳。"
+    },
+    {
+      "id": "clean1_build_tower_s2_l30",
+      "task": "build_tower",
+      "selector": 2,
+      "layout": 30,
+      "success": true,
+      "frames": 740,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧所见支块先摆位，再架板和放置顶块。未见已建立的结构明显失稳。"
+    },
+    {
+      "id": "clean1_build_tower_s2_l34",
+      "task": "build_tower",
+      "selector": 2,
+      "layout": 34,
+      "success": true,
+      "frames": 729,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧所见支块先摆位，再架板和放置顶块。未见已建立的结构明显失稳。"
+    },
+    {
+      "id": "clean1_build_tower_s2_l44",
+      "task": "build_tower",
+      "selector": 2,
+      "layout": 44,
+      "success": true,
+      "frames": 720,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧所见支块先摆位，再架板和放置顶块。未见已建立的结构明显失稳。"
+    },
+    {
+      "id": "clean1_build_tower_s2_l47",
+      "task": "build_tower",
+      "selector": 2,
+      "layout": 47,
+      "success": true,
+      "frames": 721,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧所见支块先摆位，再架板和放置顶块。未见已建立的结构明显失稳。"
+    },
+    {
+      "id": "clean1_fold_clothes_s0_l2",
+      "task": "fold_clothes",
+      "selector": 0,
+      "layout": 2,
+      "success": false,
+      "frames": 510,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 278
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "下摆一侧在双手移开时仍从折层外侧伸出。后段只见短时抓布重试，未确认该下摆形成持续折叠。"
+    },
+    {
+      "id": "clean1_fold_clothes_s0_l8",
+      "task": "fold_clothes",
+      "selector": 0,
+      "layout": 8,
+      "success": false,
+      "frames": 510,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 75
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "左手离开袖口抬向衣身，袖口未随手向内折回，仍在左侧。"
+    },
+    {
+      "id": "clean1_fold_clothes_s0_l12",
+      "task": "fold_clothes",
+      "selector": 0,
+      "layout": 12,
+      "success": false,
+      "frames": 510,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 257
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "双手翻转后下摆仍向外垂开，始终未观察到稳定翻回。"
+    },
+    {
+      "id": "clean1_fold_clothes_s0_l16",
+      "task": "fold_clothes",
+      "selector": 0,
+      "layout": 16,
+      "success": false,
+      "frames": 510,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 257
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "下摆在缩合后向外斜落，随后衣物留有较大片外露下摆。"
+    },
+    {
+      "id": "clean1_fold_clothes_s0_l20",
+      "task": "fold_clothes",
+      "selector": 0,
+      "layout": 20,
+      "success": false,
+      "frames": 510,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 163,
+          "b": 415
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "初次收右袖时袖缘退出夹指并留在右侧。后续同一袖口被夹住并开始向内折。"
+    },
+    {
+      "id": "clean1_fold_clothes_s0_l31",
+      "task": "fold_clothes",
+      "selector": 0,
+      "layout": 31,
+      "success": false,
+      "frames": 510,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 259
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "双手收回时下摆仍落在衣身外侧，未持续形成折面。"
+    },
+    {
+      "id": "clean1_fold_clothes_s0_l49",
+      "task": "fold_clothes",
+      "selector": 0,
+      "layout": 49,
+      "success": false,
+      "frames": 510,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 259
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "两手已转向准备松开，下摆仍向外摊出，后续重试未形成持续的下摆翻折。"
+    },
+    {
+      "id": "clean1_fold_clothes_s0_l51",
+      "task": "fold_clothes",
+      "selector": 0,
+      "layout": 51,
+      "success": false,
+      "frames": 510,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 257
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "两手放开时下摆没有跟随一侧夹指向上翻入，随后下摆仍外露。"
+    },
+    {
+      "id": "clean1_fold_clothes_s0_l52",
+      "task": "fold_clothes",
+      "selector": 0,
+      "layout": 52,
+      "success": false,
+      "frames": 276,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 158
+        }
+      ],
+      "method": "pilot_reused",
+      "notes": "右腕可见袖缘退出夹指，右袖没有随手向衣身折回。"
+    },
+    {
+      "id": "clean1_fold_clothes_s1_l2",
+      "task": "fold_clothes",
+      "selector": 1,
+      "layout": 2,
+      "success": false,
+      "frames": 510,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 263
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "衣身翻折时下摆脱开向外垂落，手撤离后下摆仍向外铺开。"
+    },
+    {
+      "id": "clean1_fold_clothes_s1_l20",
+      "task": "fold_clothes",
+      "selector": 1,
+      "layout": 20,
+      "success": false,
+      "frames": 510,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 75
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "左手已向衣身移动，袖端未随手翻入，后续回到左袖仍滑空。"
+    },
+    {
+      "id": "clean1_fold_clothes_s1_l25",
+      "task": "fold_clothes",
+      "selector": 1,
+      "layout": 25,
+      "success": false,
+      "frames": 510,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 72
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "左袖夹持移向衣身时，袖端留在原来的外侧。后续衣身搬动无法确认这个左袖后来完整折回。"
+    },
+    {
+      "id": "clean1_fold_clothes_s1_l26",
+      "task": "fold_clothes",
+      "selector": 1,
+      "layout": 26,
+      "success": false,
+      "frames": 510,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 261
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "下摆在两手准备释放时向外恢复展开，之后保持倾斜外垂。"
+    },
+    {
+      "id": "clean1_fold_clothes_s1_l37",
+      "task": "fold_clothes",
+      "selector": 1,
+      "layout": 37,
+      "success": false,
+      "frames": 510,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 257
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "双手翻折后衣摆仍向外展开，后续回抓没有持续完成下摆折叠。"
+    },
+    {
+      "id": "clean1_fold_clothes_s1_l39",
+      "task": "fold_clothes",
+      "selector": 1,
+      "layout": 39,
+      "success": false,
+      "frames": 510,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 259
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "两手退出时前缘仍垂在衣身外，后续反复夹取未稳定折到衣身上。"
+    },
+    {
+      "id": "clean1_fold_clothes_s1_l40",
+      "task": "fold_clothes",
+      "selector": 1,
+      "layout": 40,
+      "success": false,
+      "frames": 510,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 257,
+          "b": 424
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "首次双手翻折时下摆仍平铺在原处。后续左手重新带起前缘，向衣身搬动。"
+    },
+    {
+      "id": "clean1_fold_clothes_s1_l47",
+      "task": "fold_clothes",
+      "selector": 1,
+      "layout": 47,
+      "success": false,
+      "frames": 295,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 255
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "衣身翻折时右袖重新从折面伸出，在后续松手后仍外露。"
+    },
+    {
+      "id": "clean1_fold_clothes_s2_l15",
+      "task": "fold_clothes",
+      "selector": 2,
+      "layout": 15,
+      "success": false,
+      "frames": 290,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 163
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "右腕离开右袖时袖端仍向外伸出，右袖折回受阻。"
+    },
+    {
+      "id": "clean1_fold_clothes_s2_l20",
+      "task": "fold_clothes",
+      "selector": 2,
+      "layout": 20,
+      "success": false,
+      "frames": 510,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 257
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "双手向后退让时下摆仍铺在目标折叠区外，后段再尝试时衣身未保持缩合。"
+    },
+    {
+      "id": "clean1_fold_clothes_s2_l21",
+      "task": "fold_clothes",
+      "selector": 2,
+      "layout": 21,
+      "success": false,
+      "frames": 510,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 173
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "右手已移到衣身，右袖留在外侧，后续动作未确认同一袖口恢复。"
+    },
+    {
+      "id": "clean1_fold_clothes_s2_l28",
+      "task": "fold_clothes",
+      "selector": 2,
+      "layout": 28,
+      "success": false,
+      "frames": 510,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 261
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "松手过程中翻折的下摆斜落到衣身外，后续未看到同一折面稳定重建。"
+    },
+    {
+      "id": "clean1_fold_clothes_s2_l38",
+      "task": "fold_clothes",
+      "selector": 2,
+      "layout": 38,
+      "success": false,
+      "frames": 510,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 257
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "双手松开时翻起的衣摆垂在正面，未在当轮形成持续下摆翻折。"
+    },
+    {
+      "id": "clean1_fold_clothes_s2_l42",
+      "task": "fold_clothes",
+      "selector": 2,
+      "layout": 42,
+      "success": false,
+      "frames": 293,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "双手有把下摆提起并收向衣身的可见进展。终局为失败，未确认失抓或折面失稳的明确起点。"
+    },
+    {
+      "id": "clean1_fold_clothes_s2_l44",
+      "task": "fold_clothes",
+      "selector": 2,
+      "layout": 44,
+      "success": false,
+      "frames": 510,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 259
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "夹指退出后下摆垂在折面外侧，之后多次提拉仍未稳定折回。"
+    },
+    {
+      "id": "clean1_fold_clothes_s2_l45",
+      "task": "fold_clothes",
+      "selector": 2,
+      "layout": 45,
+      "success": false,
+      "frames": 510,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 73
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "左腕向衣身上方抬走时，左袖留在折面外侧，后续重试仍未稳定翻入。"
+    },
+    {
+      "id": "clean1_fold_clothes_s0_l0",
+      "task": "fold_clothes",
+      "selector": 0,
+      "layout": 0,
+      "success": true,
+      "frames": 298,
+      "status": "labeled",
+      "events": [],
+      "method": "pilot_reused",
+      "notes": "袖口依次向内折，随后两手完成衣身翻折。未见可确认的失抓或折叠进展丢失。"
+    },
+    {
+      "id": "clean1_fold_clothes_s0_l10",
+      "task": "fold_clothes",
+      "selector": 0,
+      "layout": 10,
+      "success": true,
+      "frames": 495,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 257,
+          "b": 437
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "双手退出时下摆从夹持下松脱并外垂。左手重抓原下摆，开始把它带到衣身上。"
+    },
+    {
+      "id": "clean1_fold_clothes_s0_l13",
+      "task": "fold_clothes",
+      "selector": 0,
+      "layout": 13,
+      "success": true,
+      "frames": 459,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 259,
+          "b": 403
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "下摆没有随双手翻回。左腕重新夹住原下摆并将它向衣身送回，之后折面缩短。"
+    },
+    {
+      "id": "clean1_fold_clothes_s0_l14",
+      "task": "fold_clothes",
+      "selector": 0,
+      "layout": 14,
+      "success": true,
+      "frames": 301,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "袖口依次向内折，随后两手完成衣身翻折。未见可确认的失抓或折叠进展丢失。"
+    },
+    {
+      "id": "clean1_fold_clothes_s0_l19",
+      "task": "fold_clothes",
+      "selector": 0,
+      "layout": 19,
+      "success": true,
+      "frames": 298,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "袖口依次向内折，随后两手完成衣身翻折。未见可确认的失抓或折叠进展丢失。"
+    },
+    {
+      "id": "clean1_fold_clothes_s0_l24",
+      "task": "fold_clothes",
+      "selector": 0,
+      "layout": 24,
+      "success": true,
+      "frames": 297,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "袖口依次向内折，随后两手完成衣身翻折。未见可确认的失抓或折叠进展丢失。"
+    },
+    {
+      "id": "clean1_fold_clothes_s0_l37",
+      "task": "fold_clothes",
+      "selector": 0,
+      "layout": 37,
+      "success": true,
+      "frames": 301,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "袖口依次向内折，随后两手完成衣身翻折。未见可确认的失抓或折叠进展丢失。"
+    },
+    {
+      "id": "clean1_fold_clothes_s0_l40",
+      "task": "fold_clothes",
+      "selector": 0,
+      "layout": 40,
+      "success": true,
+      "frames": 303,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "袖口依次向内折，随后两手完成衣身翻折。未见可确认的失抓或折叠进展丢失。"
+    },
+    {
+      "id": "clean1_fold_clothes_s0_l48",
+      "task": "fold_clothes",
+      "selector": 0,
+      "layout": 48,
+      "success": true,
+      "frames": 301,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "袖口依次向内折，随后两手完成衣身翻折。未见可确认的失抓或折叠进展丢失。"
+    },
+    {
+      "id": "clean1_fold_clothes_s1_l0",
+      "task": "fold_clothes",
+      "selector": 1,
+      "layout": 0,
+      "success": true,
+      "frames": 305,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "袖口依次向内折，随后两手完成衣身翻折。未见可确认的失抓或折叠进展丢失。"
+    },
+    {
+      "id": "clean1_fold_clothes_s1_l13",
+      "task": "fold_clothes",
+      "selector": 1,
+      "layout": 13,
+      "success": true,
+      "frames": 299,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "袖口依次向内折，随后两手完成衣身翻折。未见可确认的失抓或折叠进展丢失。"
+    },
+    {
+      "id": "clean1_fold_clothes_s1_l15",
+      "task": "fold_clothes",
+      "selector": 1,
+      "layout": 15,
+      "success": true,
+      "frames": 305,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "袖口依次向内折，随后两手完成衣身翻折。未见可确认的失抓或折叠进展丢失。"
+    },
+    {
+      "id": "clean1_fold_clothes_s1_l17",
+      "task": "fold_clothes",
+      "selector": 1,
+      "layout": 17,
+      "success": true,
+      "frames": 297,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "袖口依次向内折，随后两手完成衣身翻折。未见可确认的失抓或折叠进展丢失。"
+    },
+    {
+      "id": "clean1_fold_clothes_s1_l42",
+      "task": "fold_clothes",
+      "selector": 1,
+      "layout": 42,
+      "success": true,
+      "frames": 463,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 257,
+          "b": 403
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "首次翻折后下摆仍向外伸出。后续左腕重新夹住下摆并开始向衣身合拢。"
+    },
+    {
+      "id": "clean1_fold_clothes_s1_l45",
+      "task": "fold_clothes",
+      "selector": 1,
+      "layout": 45,
+      "success": true,
+      "frames": 302,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "袖口依次向内折，随后两手完成衣身翻折。未见可确认的失抓或折叠进展丢失。"
+    },
+    {
+      "id": "clean1_fold_clothes_s1_l52",
+      "task": "fold_clothes",
+      "selector": 1,
+      "layout": 52,
+      "success": true,
+      "frames": 296,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "袖口依次向内折，随后两手完成衣身翻折。未见可确认的失抓或折叠进展丢失。"
+    },
+    {
+      "id": "clean1_fold_clothes_s1_l54",
+      "task": "fold_clothes",
+      "selector": 1,
+      "layout": 54,
+      "success": true,
+      "frames": 299,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "袖口依次向内折，随后两手完成衣身翻折。未见可确认的失抓或折叠进展丢失。"
+    },
+    {
+      "id": "clean1_fold_clothes_s2_l17",
+      "task": "fold_clothes",
+      "selector": 2,
+      "layout": 17,
+      "success": true,
+      "frames": 284,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "袖口依次向内折，随后两手完成衣身翻折。未见可确认的失抓或折叠进展丢失。"
+    },
+    {
+      "id": "clean1_fold_clothes_s2_l30",
+      "task": "fold_clothes",
+      "selector": 2,
+      "layout": 30,
+      "success": true,
+      "frames": 300,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "袖口依次向内折，随后两手完成衣身翻折。未见可确认的失抓或折叠进展丢失。"
+    },
+    {
+      "id": "clean1_fold_clothes_s2_l34",
+      "task": "fold_clothes",
+      "selector": 2,
+      "layout": 34,
+      "success": true,
+      "frames": 298,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "袖口依次向内折，随后两手完成衣身翻折。未见可确认的失抓或折叠进展丢失。"
+    },
+    {
+      "id": "clean1_fold_clothes_s2_l37",
+      "task": "fold_clothes",
+      "selector": 2,
+      "layout": 37,
+      "success": true,
+      "frames": 311,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "袖口依次向内折，随后两手完成衣身翻折。未见可确认的失抓或折叠进展丢失。"
+    },
+    {
+      "id": "clean1_fold_clothes_s2_l39",
+      "task": "fold_clothes",
+      "selector": 2,
+      "layout": 39,
+      "success": true,
+      "frames": 296,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "袖口依次向内折，随后两手完成衣身翻折。未见可确认的失抓或折叠进展丢失。"
+    },
+    {
+      "id": "clean1_fold_clothes_s2_l40",
+      "task": "fold_clothes",
+      "selector": 2,
+      "layout": 40,
+      "success": true,
+      "frames": 297,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "袖口依次向内折，随后两手完成衣身翻折。未见可确认的失抓或折叠进展丢失。"
+    },
+    {
+      "id": "clean1_fold_clothes_s2_l43",
+      "task": "fold_clothes",
+      "selector": 2,
+      "layout": 43,
+      "success": true,
+      "frames": 297,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "袖口依次向内折，随后两手完成衣身翻折。未见可确认的失抓或折叠进展丢失。"
+    },
+    {
+      "id": "clean1_fold_clothes_s2_l47",
+      "task": "fold_clothes",
+      "selector": 2,
+      "layout": 47,
+      "success": true,
+      "frames": 298,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "袖口依次向内折，随后两手完成衣身翻折。未见可确认的失抓或折叠进展丢失。"
+    },
+    {
+      "id": "clean1_make_kong_s0_l0",
+      "task": "make_kong",
+      "selector": 0,
+      "layout": 0,
+      "success": false,
+      "frames": 612,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 371
+        }
+      ],
+      "method": "pilot_reused",
+      "notes": "右腕可见补牌在夹指之间翻转，落下后侧躺。"
+    },
+    {
+      "id": "clean1_make_kong_s0_l16",
+      "task": "make_kong",
+      "selector": 0,
+      "layout": 16,
+      "success": false,
+      "frames": 612,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 367
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "腕部近景中补牌开始转动，落到右端外侧并与牌列错位。"
+    },
+    {
+      "id": "clean1_make_kong_s0_l17",
+      "task": "make_kong",
+      "selector": 0,
+      "layout": 17,
+      "success": false,
+      "frames": 612,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 368
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "补牌在夹指打开后侧倒，留在牌列末端外侧。"
+    },
+    {
+      "id": "clean1_make_kong_s0_l23",
+      "task": "make_kong",
+      "selector": 0,
+      "layout": 23,
+      "success": false,
+      "frames": 612,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 371
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "右手松开补牌时补牌以窄侧接触桌面，退手后仍与原牌列朝向不同。"
+    },
+    {
+      "id": "clean1_make_kong_s0_l30",
+      "task": "make_kong",
+      "selector": 0,
+      "layout": 30,
+      "success": false,
+      "frames": 612,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 376
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "补牌抵住末端牌，后面右手在同一位置长时间保持，未形成稳定落位。"
+    },
+    {
+      "id": "clean1_make_kong_s0_l42",
+      "task": "make_kong",
+      "selector": 0,
+      "layout": 42,
+      "success": false,
+      "frames": 612,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 469
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "右腕近景可见本轮补牌已经从夹指之间下落，留在末端散牌旁。"
+    },
+    {
+      "id": "clean1_make_kong_s0_l46",
+      "task": "make_kong",
+      "selector": 0,
+      "layout": 46,
+      "success": false,
+      "frames": 612,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 386
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "补牌离开夹指后偏转，随后仍斜放在牌列末端。"
+    },
+    {
+      "id": "clean1_make_kong_s0_l47",
+      "task": "make_kong",
+      "selector": 0,
+      "layout": 47,
+      "success": false,
+      "frames": 612,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 368
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "补牌脱离夹指后翻到面朝上，落在末端散牌附近。"
+    },
+    {
+      "id": "clean1_make_kong_s0_l63",
+      "task": "make_kong",
+      "selector": 0,
+      "layout": 63,
+      "success": false,
+      "frames": 612,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 372
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "右腕画面中补牌开始与夹指分离并倾倒，后续紧邻牌列但保持侧躺。"
+    },
+    {
+      "id": "clean1_make_kong_s1_l8",
+      "task": "make_kong",
+      "selector": 1,
+      "layout": 8,
+      "success": false,
+      "frames": 612,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 380
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "补牌脱离后朝向与其余立牌不同，至片尾未重新调整。"
+    },
+    {
+      "id": "clean1_make_kong_s1_l13",
+      "task": "make_kong",
+      "selector": 1,
+      "layout": 13,
+      "success": false,
+      "frames": 612,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 379
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "补牌落地后侧向放置，右手撤开时末端姿态仍不齐。"
+    },
+    {
+      "id": "clean1_make_kong_s1_l26",
+      "task": "make_kong",
+      "selector": 1,
+      "layout": 26,
+      "success": false,
+      "frames": 612,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 235
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "左手拿起备用牌时牌体带动相邻叠放牌失稳，牌散落在旁且未重新送往右端。"
+    },
+    {
+      "id": "clean1_make_kong_s1_l29",
+      "task": "make_kong",
+      "selector": 1,
+      "layout": 29,
+      "success": false,
+      "frames": 612,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 385
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "补牌释放后立面相对原牌列旋转，手撤离后没有恢复同向。"
+    },
+    {
+      "id": "clean1_make_kong_s1_l32",
+      "task": "make_kong",
+      "selector": 1,
+      "layout": 32,
+      "success": false,
+      "frames": 612,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 383
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "补牌从右手向一侧转动，落下后在牌列末端侧躺。"
+    },
+    {
+      "id": "clean1_make_kong_s1_l34",
+      "task": "make_kong",
+      "selector": 1,
+      "layout": 34,
+      "success": false,
+      "frames": 612,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 245
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "左手抬备用牌时叠在旁边的牌错开，备用牌未被持续抓稳搬离。"
+    },
+    {
+      "id": "clean1_make_kong_s1_l42",
+      "task": "make_kong",
+      "selector": 1,
+      "layout": 42,
+      "success": false,
+      "frames": 612,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 380
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "右手释放后补牌仍侧立向外，朝向与相邻原立牌不同。"
+    },
+    {
+      "id": "clean1_make_kong_s1_l60",
+      "task": "make_kong",
+      "selector": 1,
+      "layout": 60,
+      "success": false,
+      "frames": 612,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 377
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "补牌释放时向外翻，后续在右端侧倒。"
+    },
+    {
+      "id": "clean1_make_kong_s2_l26",
+      "task": "make_kong",
+      "selector": 2,
+      "layout": 26,
+      "success": false,
+      "frames": 612,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 235
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "左手接触备用牌时堆叠散开，随后退手，牌仍留在原处附近。"
+    },
+    {
+      "id": "clean1_make_kong_s2_l41",
+      "task": "make_kong",
+      "selector": 2,
+      "layout": 41,
+      "success": false,
+      "frames": 612,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 577
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "右手松开补牌时牌体向一侧偏转，末端补牌保持错位。"
+    },
+    {
+      "id": "clean1_make_kong_s2_l50",
+      "task": "make_kong",
+      "selector": 2,
+      "layout": 50,
+      "success": false,
+      "frames": 612,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 373
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "补牌撤夹时向右翻落，与原牌列分离并散落。"
+    },
+    {
+      "id": "clean1_make_kong_s2_l51",
+      "task": "make_kong",
+      "selector": 2,
+      "layout": 51,
+      "success": false,
+      "frames": 612,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 376
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "腕部近景中补牌脱离夹指后侧向落位，牌列右端未重新对齐。"
+    },
+    {
+      "id": "clean1_make_kong_s2_l53",
+      "task": "make_kong",
+      "selector": 2,
+      "layout": 53,
+      "success": false,
+      "frames": 612,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 389
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "补牌离开夹指后与周围散牌相碰，末端出现分离错排。"
+    },
+    {
+      "id": "clean1_make_kong_s2_l56",
+      "task": "make_kong",
+      "selector": 2,
+      "layout": 56,
+      "success": false,
+      "frames": 612,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 373
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "补牌在右端着桌前已转侧，释放后倒在相邻立牌旁。"
+    },
+    {
+      "id": "clean1_make_kong_s2_l58",
+      "task": "make_kong",
+      "selector": 2,
+      "layout": 58,
+      "success": false,
+      "frames": 612,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 386
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "补牌松开后朝向与相邻立牌不一致，停留在错位位置。"
+    },
+    {
+      "id": "clean1_make_kong_s2_l62",
+      "task": "make_kong",
+      "selector": 2,
+      "layout": 62,
+      "success": false,
+      "frames": 612,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 235
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "左手夹取时备用牌组开始错开，之后未形成稳定搬运。"
+    },
+    {
+      "id": "clean1_make_kong_s0_l6",
+      "task": "make_kong",
+      "selector": 0,
+      "layout": 6,
+      "success": true,
+      "frames": 368,
+      "status": "labeled",
+      "events": [],
+      "method": "pilot_reused",
+      "notes": "抽帧核对同花色组翻开以及补牌动作，未见已完成的子目标丢失。"
+    },
+    {
+      "id": "clean1_make_kong_s0_l9",
+      "task": "make_kong",
+      "selector": 0,
+      "layout": 9,
+      "success": true,
+      "frames": 412,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对同花色组翻开以及补牌动作，未见已完成的子目标丢失。"
+    },
+    {
+      "id": "clean1_make_kong_s0_l19",
+      "task": "make_kong",
+      "selector": 0,
+      "layout": 19,
+      "success": true,
+      "frames": 369,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对同花色组翻开以及补牌动作，未见已完成的子目标丢失。"
+    },
+    {
+      "id": "clean1_make_kong_s0_l21",
+      "task": "make_kong",
+      "selector": 0,
+      "layout": 21,
+      "success": true,
+      "frames": 374,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对同花色组翻开以及补牌动作，未见已完成的子目标丢失。"
+    },
+    {
+      "id": "clean1_make_kong_s0_l22",
+      "task": "make_kong",
+      "selector": 0,
+      "layout": 22,
+      "success": true,
+      "frames": 373,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对同花色组翻开以及补牌动作，未见已完成的子目标丢失。"
+    },
+    {
+      "id": "clean1_make_kong_s0_l45",
+      "task": "make_kong",
+      "selector": 0,
+      "layout": 45,
+      "success": true,
+      "frames": 373,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对同花色组翻开以及补牌动作，未见已完成的子目标丢失。"
+    },
+    {
+      "id": "clean1_make_kong_s0_l55",
+      "task": "make_kong",
+      "selector": 0,
+      "layout": 55,
+      "success": true,
+      "frames": 368,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对同花色组翻开以及补牌动作，未见已完成的子目标丢失。"
+    },
+    {
+      "id": "clean1_make_kong_s0_l57",
+      "task": "make_kong",
+      "selector": 0,
+      "layout": 57,
+      "success": true,
+      "frames": 368,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对同花色组翻开以及补牌动作，未见已完成的子目标丢失。"
+    },
+    {
+      "id": "clean1_make_kong_s0_l58",
+      "task": "make_kong",
+      "selector": 0,
+      "layout": 58,
+      "success": true,
+      "frames": 380,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对同花色组翻开以及补牌动作，未见已完成的子目标丢失。"
+    },
+    {
+      "id": "clean1_make_kong_s1_l0",
+      "task": "make_kong",
+      "selector": 1,
+      "layout": 0,
+      "success": true,
+      "frames": 383,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对同花色组翻开以及补牌动作，未见已完成的子目标丢失。"
+    },
+    {
+      "id": "clean1_make_kong_s1_l12",
+      "task": "make_kong",
+      "selector": 1,
+      "layout": 12,
+      "success": true,
+      "frames": 368,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对同花色组翻开以及补牌动作，未见已完成的子目标丢失。"
+    },
+    {
+      "id": "clean1_make_kong_s1_l14",
+      "task": "make_kong",
+      "selector": 1,
+      "layout": 14,
+      "success": true,
+      "frames": 373,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对同花色组翻开以及补牌动作，未见已完成的子目标丢失。"
+    },
+    {
+      "id": "clean1_make_kong_s1_l28",
+      "task": "make_kong",
+      "selector": 1,
+      "layout": 28,
+      "success": true,
+      "frames": 369,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对同花色组翻开以及补牌动作，未见已完成的子目标丢失。"
+    },
+    {
+      "id": "clean1_make_kong_s1_l35",
+      "task": "make_kong",
+      "selector": 1,
+      "layout": 35,
+      "success": true,
+      "frames": 382,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对同花色组翻开以及补牌动作，未见已完成的子目标丢失。"
+    },
+    {
+      "id": "clean1_make_kong_s1_l38",
+      "task": "make_kong",
+      "selector": 1,
+      "layout": 38,
+      "success": true,
+      "frames": 369,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对同花色组翻开以及补牌动作，未见已完成的子目标丢失。"
+    },
+    {
+      "id": "clean1_make_kong_s1_l39",
+      "task": "make_kong",
+      "selector": 1,
+      "layout": 39,
+      "success": true,
+      "frames": 368,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对同花色组翻开以及补牌动作，未见已完成的子目标丢失。"
+    },
+    {
+      "id": "clean1_make_kong_s1_l44",
+      "task": "make_kong",
+      "selector": 1,
+      "layout": 44,
+      "success": true,
+      "frames": 373,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对同花色组翻开以及补牌动作，未见已完成的子目标丢失。"
+    },
+    {
+      "id": "clean1_make_kong_s2_l6",
+      "task": "make_kong",
+      "selector": 2,
+      "layout": 6,
+      "success": true,
+      "frames": 367,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对同花色组翻开以及补牌动作，未见已完成的子目标丢失。"
+    },
+    {
+      "id": "clean1_make_kong_s2_l23",
+      "task": "make_kong",
+      "selector": 2,
+      "layout": 23,
+      "success": true,
+      "frames": 373,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对同花色组翻开以及补牌动作，未见已完成的子目标丢失。"
+    },
+    {
+      "id": "clean1_make_kong_s2_l27",
+      "task": "make_kong",
+      "selector": 2,
+      "layout": 27,
+      "success": true,
+      "frames": 373,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对同花色组翻开以及补牌动作，未见已完成的子目标丢失。"
+    },
+    {
+      "id": "clean1_make_kong_s2_l33",
+      "task": "make_kong",
+      "selector": 2,
+      "layout": 33,
+      "success": true,
+      "frames": 373,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对同花色组翻开以及补牌动作，未见已完成的子目标丢失。"
+    },
+    {
+      "id": "clean1_make_kong_s2_l35",
+      "task": "make_kong",
+      "selector": 2,
+      "layout": 35,
+      "success": true,
+      "frames": 383,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对同花色组翻开以及补牌动作，未见已完成的子目标丢失。"
+    },
+    {
+      "id": "clean1_make_kong_s2_l39",
+      "task": "make_kong",
+      "selector": 2,
+      "layout": 39,
+      "success": true,
+      "frames": 369,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对同花色组翻开以及补牌动作，未见已完成的子目标丢失。"
+    },
+    {
+      "id": "clean1_make_kong_s2_l47",
+      "task": "make_kong",
+      "selector": 2,
+      "layout": 47,
+      "success": true,
+      "frames": 371,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对同花色组翻开以及补牌动作，未见已完成的子目标丢失。"
+    },
+    {
+      "id": "clean1_make_kong_s2_l64",
+      "task": "make_kong",
+      "selector": 2,
+      "layout": 64,
+      "success": true,
+      "frames": 373,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对同花色组翻开以及补牌动作，未见已完成的子目标丢失。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s0_l0",
+      "task": "pour_liquid_into_cup",
+      "selector": 0,
+      "layout": 0,
+      "success": false,
+      "frames": 408,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 105
+        }
+      ],
+      "method": "pilot_reused",
+      "notes": "液流贴近杯沿，随后杯脚外出现并扩大积液。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s0_l19",
+      "task": "pour_liquid_into_cup",
+      "selector": 0,
+      "layout": 19,
+      "success": false,
+      "frames": 408,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "录像中可见持续向杯内倒液后撤瓶。终局为失败，未确认会阻断进展的杯外液流或明确失稳起点。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s0_l31",
+      "task": "pour_liquid_into_cup",
+      "selector": 0,
+      "layout": 31,
+      "success": false,
+      "frames": 408,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 81
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "流束偏出杯沿，同侧桌面已出现液体，随后积液继续扩大。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s0_l38",
+      "task": "pour_liquid_into_cup",
+      "selector": 0,
+      "layout": 38,
+      "success": false,
+      "frames": 408,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 94
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "液体沿杯口外侧下落，后续可见较大积液。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s0_l40",
+      "task": "pour_liquid_into_cup",
+      "selector": 0,
+      "layout": 40,
+      "success": false,
+      "frames": 408,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 86
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "瓶口偏向杯缘，杯脚下方随后连续出现液滴和积液。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s0_l46",
+      "task": "pour_liquid_into_cup",
+      "selector": 0,
+      "layout": 46,
+      "success": false,
+      "frames": 408,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 103
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "瓶口接触杯沿，杯体开始倾倒，随后倒在桌面，液体洒出。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s0_l48",
+      "task": "pour_liquid_into_cup",
+      "selector": 0,
+      "layout": 48,
+      "success": false,
+      "frames": 408,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 133
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "蓝色液体开始从杯脚外侧可见，收瓶以后外部积液仍存在。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s0_l51",
+      "task": "pour_liquid_into_cup",
+      "selector": 0,
+      "layout": 51,
+      "success": false,
+      "frames": 408,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 99
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "液流偏到红杯外侧，杯脚外积液持续扩大。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s0_l53",
+      "task": "pour_liquid_into_cup",
+      "selector": 0,
+      "layout": 53,
+      "success": false,
+      "frames": 408,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 94
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "流束贴右侧杯沿，后续同一侧形成积液。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s1_l0",
+      "task": "pour_liquid_into_cup",
+      "selector": 1,
+      "layout": 0,
+      "success": false,
+      "frames": 408,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 67
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "液流沿右侧杯沿偏出，桌上很快出现并扩大积液。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s1_l6",
+      "task": "pour_liquid_into_cup",
+      "selector": 1,
+      "layout": 6,
+      "success": false,
+      "frames": 408,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 87
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "从瓶口流向红杯外侧，杯脚左边随后形成积液。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s1_l8",
+      "task": "pour_liquid_into_cup",
+      "selector": 1,
+      "layout": 8,
+      "success": false,
+      "frames": 408,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 97
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "杯外已出现下落液滴，随后在杯脚外连续聚集。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s1_l17",
+      "task": "pour_liquid_into_cup",
+      "selector": 1,
+      "layout": 17,
+      "success": false,
+      "frames": 408,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 94
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "左手第一次把瓶带到杯旁后向外撤开，杯口仍无入杯液流；后续多次举瓶也未形成有效入杯。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s1_l20",
+      "task": "pour_liquid_into_cup",
+      "selector": 1,
+      "layout": 20,
+      "success": false,
+      "frames": 408,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 77
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "杯缘右侧出现外落液滴，随后扩大为桌面积液。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s1_l23",
+      "task": "pour_liquid_into_cup",
+      "selector": 1,
+      "layout": 23,
+      "success": false,
+      "frames": 408,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 109
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "液流贴右杯缘，右侧反复出现外落液体。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s1_l27",
+      "task": "pour_liquid_into_cup",
+      "selector": 1,
+      "layout": 27,
+      "success": false,
+      "frames": 408,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 90
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "流束偏向杯沿，近瓶侧的桌面液体随后持续增加。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s1_l35",
+      "task": "pour_liquid_into_cup",
+      "selector": 1,
+      "layout": 35,
+      "success": false,
+      "frames": 408,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 97
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "红杯下方出现可见液滴，后续杯外残留明显积液。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s2_l10",
+      "task": "pour_liquid_into_cup",
+      "selector": 2,
+      "layout": 10,
+      "success": false,
+      "frames": 408,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 97
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "杯沿外一侧出现蓝色液体，随后杯外湿痕继续扩展。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s2_l14",
+      "task": "pour_liquid_into_cup",
+      "selector": 2,
+      "layout": 14,
+      "success": false,
+      "frames": 408,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 73
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "瓶嘴逼近杯沿时杯体失稳开始歪斜，随后倒杯洒漏。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s2_l18",
+      "task": "pour_liquid_into_cup",
+      "selector": 2,
+      "layout": 18,
+      "success": false,
+      "frames": 408,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 117
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "杯沿外出现液滴，接下来红杯右侧形成持续积液。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s2_l20",
+      "task": "pour_liquid_into_cup",
+      "selector": 2,
+      "layout": 20,
+      "success": false,
+      "frames": 408,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 102
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "杯脚外出现蓝色液滴，随后明显扩大。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s2_l21",
+      "task": "pour_liquid_into_cup",
+      "selector": 2,
+      "layout": 21,
+      "success": false,
+      "frames": 408,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 109
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "液流沿杯口右侧外溢，随后在杯旁形成连续积液。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s2_l25",
+      "task": "pour_liquid_into_cup",
+      "selector": 2,
+      "layout": 25,
+      "success": false,
+      "frames": 408,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 111
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "液流贴红杯近侧杯沿，后续杯外持续出现液滴并积液。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s2_l33",
+      "task": "pour_liquid_into_cup",
+      "selector": 2,
+      "layout": 33,
+      "success": false,
+      "frames": 408,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 130
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "外侧流束和小液滴可见，后来发展成杯旁连续积液。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s2_l42",
+      "task": "pour_liquid_into_cup",
+      "selector": 2,
+      "layout": 42,
+      "success": false,
+      "frames": 408,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 101
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "液流开始越过杯沿右侧，随后形成连续积液。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s0_l3",
+      "task": "pour_liquid_into_cup",
+      "selector": 0,
+      "layout": 3,
+      "success": true,
+      "frames": 152,
+      "status": "labeled",
+      "events": [],
+      "method": "pilot_reused",
+      "notes": "头部倒液段与片尾抽帧显示有效向杯内倒液，少量零散滴落或瞬时对准未见阻断进展。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s0_l4",
+      "task": "pour_liquid_into_cup",
+      "selector": 0,
+      "layout": 4,
+      "success": true,
+      "frames": 167,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "头部倒液段与片尾抽帧显示有效向杯内倒液，少量零散滴落或瞬时对准未见阻断进展。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s0_l8",
+      "task": "pour_liquid_into_cup",
+      "selector": 0,
+      "layout": 8,
+      "success": true,
+      "frames": 194,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "头部倒液段与片尾抽帧显示有效向杯内倒液，少量零散滴落或瞬时对准未见阻断进展。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s0_l11",
+      "task": "pour_liquid_into_cup",
+      "selector": 0,
+      "layout": 11,
+      "success": true,
+      "frames": 202,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "头部倒液段与片尾抽帧显示有效向杯内倒液，少量零散滴落或瞬时对准未见阻断进展。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s0_l17",
+      "task": "pour_liquid_into_cup",
+      "selector": 0,
+      "layout": 17,
+      "success": true,
+      "frames": 177,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "头部倒液段与片尾抽帧显示有效向杯内倒液，少量零散滴落或瞬时对准未见阻断进展。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s0_l25",
+      "task": "pour_liquid_into_cup",
+      "selector": 0,
+      "layout": 25,
+      "success": true,
+      "frames": 203,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "头部倒液段与片尾抽帧显示有效向杯内倒液，少量零散滴落或瞬时对准未见阻断进展。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s0_l32",
+      "task": "pour_liquid_into_cup",
+      "selector": 0,
+      "layout": 32,
+      "success": true,
+      "frames": 198,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "头部倒液段与片尾抽帧显示有效向杯内倒液，少量零散滴落或瞬时对准未见阻断进展。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s0_l33",
+      "task": "pour_liquid_into_cup",
+      "selector": 0,
+      "layout": 33,
+      "success": true,
+      "frames": 171,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "头部倒液段与片尾抽帧显示有效向杯内倒液，少量零散滴落或瞬时对准未见阻断进展。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s0_l52",
+      "task": "pour_liquid_into_cup",
+      "selector": 0,
+      "layout": 52,
+      "success": true,
+      "frames": 216,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "头部倒液段与片尾抽帧显示有效向杯内倒液，少量零散滴落或瞬时对准未见阻断进展。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s1_l5",
+      "task": "pour_liquid_into_cup",
+      "selector": 1,
+      "layout": 5,
+      "success": true,
+      "frames": 169,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 99
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "红杯外持续出现一串液滴，至片尾仍留有可辨外溢。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s1_l21",
+      "task": "pour_liquid_into_cup",
+      "selector": 1,
+      "layout": 21,
+      "success": true,
+      "frames": 206,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "头部倒液段与片尾抽帧显示有效向杯内倒液，少量零散滴落或瞬时对准未见阻断进展。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s1_l26",
+      "task": "pour_liquid_into_cup",
+      "selector": 1,
+      "layout": 26,
+      "success": true,
+      "frames": 148,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "头部倒液段与片尾抽帧显示有效向杯内倒液，少量零散滴落或瞬时对准未见阻断进展。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s1_l29",
+      "task": "pour_liquid_into_cup",
+      "selector": 1,
+      "layout": 29,
+      "success": true,
+      "frames": 203,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "头部倒液段与片尾抽帧显示有效向杯内倒液，少量零散滴落或瞬时对准未见阻断进展。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s1_l30",
+      "task": "pour_liquid_into_cup",
+      "selector": 1,
+      "layout": 30,
+      "success": true,
+      "frames": 201,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "头部倒液段与片尾抽帧显示有效向杯内倒液，少量零散滴落或瞬时对准未见阻断进展。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s1_l34",
+      "task": "pour_liquid_into_cup",
+      "selector": 1,
+      "layout": 34,
+      "success": true,
+      "frames": 177,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "头部倒液段与片尾抽帧显示有效向杯内倒液，少量零散滴落或瞬时对准未见阻断进展。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s1_l43",
+      "task": "pour_liquid_into_cup",
+      "selector": 1,
+      "layout": 43,
+      "success": true,
+      "frames": 204,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "头部倒液段与片尾抽帧显示有效向杯内倒液，少量零散滴落或瞬时对准未见阻断进展。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s1_l54",
+      "task": "pour_liquid_into_cup",
+      "selector": 1,
+      "layout": 54,
+      "success": true,
+      "frames": 164,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "头部倒液段与片尾抽帧显示有效向杯内倒液，少量零散滴落或瞬时对准未见阻断进展。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s2_l12",
+      "task": "pour_liquid_into_cup",
+      "selector": 2,
+      "layout": 12,
+      "success": true,
+      "frames": 156,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "头部倒液段与片尾抽帧显示有效向杯内倒液，少量零散滴落或瞬时对准未见阻断进展。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s2_l13",
+      "task": "pour_liquid_into_cup",
+      "selector": 2,
+      "layout": 13,
+      "success": true,
+      "frames": 201,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "头部倒液段与片尾抽帧显示有效向杯内倒液，少量零散滴落或瞬时对准未见阻断进展。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s2_l19",
+      "task": "pour_liquid_into_cup",
+      "selector": 2,
+      "layout": 19,
+      "success": true,
+      "frames": 171,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 109
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "杯外出现连续滴落，后来同一位置仍可见外溢液体。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s2_l22",
+      "task": "pour_liquid_into_cup",
+      "selector": 2,
+      "layout": 22,
+      "success": true,
+      "frames": 203,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "头部倒液段与片尾抽帧显示有效向杯内倒液，少量零散滴落或瞬时对准未见阻断进展。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s2_l27",
+      "task": "pour_liquid_into_cup",
+      "selector": 2,
+      "layout": 27,
+      "success": true,
+      "frames": 200,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "头部倒液段与片尾抽帧显示有效向杯内倒液，少量零散滴落或瞬时对准未见阻断进展。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s2_l37",
+      "task": "pour_liquid_into_cup",
+      "selector": 2,
+      "layout": 37,
+      "success": true,
+      "frames": 178,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "头部倒液段与片尾抽帧显示有效向杯内倒液，少量零散滴落或瞬时对准未见阻断进展。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s2_l44",
+      "task": "pour_liquid_into_cup",
+      "selector": 2,
+      "layout": 44,
+      "success": true,
+      "frames": 168,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "头部倒液段与片尾抽帧显示有效向杯内倒液，少量零散滴落或瞬时对准未见阻断进展。"
+    },
+    {
+      "id": "clean1_pour_liquid_into_cup_s2_l46",
+      "task": "pour_liquid_into_cup",
+      "selector": 2,
+      "layout": 46,
+      "success": true,
+      "frames": 208,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "头部倒液段与片尾抽帧显示有效向杯内倒液，少量零散滴落或瞬时对准未见阻断进展。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s0_l14",
+      "task": "put_bottles_into_dustbin",
+      "selector": 0,
+      "layout": 14,
+      "success": false,
+      "frames": 714,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 36
+        }
+      ],
+      "method": "pilot_reused",
+      "notes": "左腕贴近瓶壁，随后白瓶明显倾倒并留在桌面。后续主要处理其他瓶。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s0_l15",
+      "task": "put_bottles_into_dustbin",
+      "selector": 0,
+      "layout": 15,
+      "success": false,
+      "frames": 714,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 291,
+          "b": 668
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "交接时绿瓶从两手之间往下滑，留在桌面。同一绿瓶后段再次握稳并离开桌面。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s0_l23",
+      "task": "put_bottles_into_dustbin",
+      "selector": 0,
+      "layout": 23,
+      "success": false,
+      "frames": 714,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 31,
+          "b": 507
+        },
+        {
+          "a": 301,
+          "b": 406
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "初段粉瓶在夹取时被碰倒，后段重新夹起。另一次是红瓶交接滑脱，右手后续重新夹持搬运。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s0_l24",
+      "task": "put_bottles_into_dustbin",
+      "selector": 0,
+      "layout": 24,
+      "success": false,
+      "frames": 714,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 143,
+          "b": 264
+        },
+        {
+          "a": 598,
+          "b": 673
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "第一次双手交接时白瓶掉到桌面，随后重新提起。后段另一只白瓶交接时掉落，随后右手重新抓稳并抬起。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s0_l26",
+      "task": "put_bottles_into_dustbin",
+      "selector": 0,
+      "layout": 26,
+      "success": false,
+      "frames": 714,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 480,
+          "b": 616
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "蓝盖白瓶交接时从两手之间下落。后续重新夹住同一瓶并送向桶。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s0_l31",
+      "task": "put_bottles_into_dustbin",
+      "selector": 0,
+      "layout": 31,
+      "success": false,
+      "frames": 714,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 102
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "可乐瓶随手靠近时侧倾，随后留在桌面。后段可见长时间在其他位置重试。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s0_l42",
+      "task": "put_bottles_into_dustbin",
+      "selector": 0,
+      "layout": 42,
+      "success": false,
+      "frames": 714,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 97,
+          "b": 655
+        },
+        {
+          "a": 233
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "左手碰倒长白瓶，后段重新夹住该瓶并提起。另一个白绿色瓶在交接处滑脱并留在近侧。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s0_l52",
+      "task": "put_bottles_into_dustbin",
+      "selector": 0,
+      "layout": 52,
+      "success": false,
+      "frames": 714,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 352,
+          "b": 553
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "浅黄瓶从交接点掉落桌面。同一瓶稍后由另一手重新夹起并向桶搬运。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s0_l53",
+      "task": "put_bottles_into_dustbin",
+      "selector": 0,
+      "layout": 53,
+      "success": false,
+      "frames": 714,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 41
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "早段左手靠近绿色瓶时将它碰歪，瓶停在桌面上，随后反复抓取未见有效送向桶。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s1_l2",
+      "task": "put_bottles_into_dustbin",
+      "selector": 1,
+      "layout": 2,
+      "success": false,
+      "frames": 714,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 224
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "右腕可见长白瓶在夹爪扫过时倒向一侧，原瓶随后反复调整。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s1_l8",
+      "task": "put_bottles_into_dustbin",
+      "selector": 1,
+      "layout": 8,
+      "success": false,
+      "frames": 714,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 104
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "粉瓶离开夹爪并落在桌面，随后多次碰动仍未被稳定移走。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s1_l15",
+      "task": "put_bottles_into_dustbin",
+      "selector": 1,
+      "layout": 15,
+      "success": false,
+      "frames": 714,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 228
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "左腕看到可乐瓶滑出爪尖，瓶倒在桌边，直到后段仍在该区域。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s1_l20",
+      "task": "put_bottles_into_dustbin",
+      "selector": 1,
+      "layout": 20,
+      "success": false,
+      "frames": 714,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 29,
+          "b": 399
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "绿瓶靠桶侧第一次抓取时被碰倒，后段同一个绿瓶重新抬起并被移到桶侧。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s1_l24",
+      "task": "put_bottles_into_dustbin",
+      "selector": 1,
+      "layout": 24,
+      "success": false,
+      "frames": 714,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 347
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "双手交接期间绿瓶滑脱滚落到桌面，后续没有观察到稳定送向桶。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s1_l36",
+      "task": "put_bottles_into_dustbin",
+      "selector": 1,
+      "layout": 36,
+      "success": false,
+      "frames": 714,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 115,
+          "b": 552
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "白瓶在贴近夹取后被碰倒，后段重新夹住同一白瓶提离桌面。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s1_l44",
+      "task": "put_bottles_into_dustbin",
+      "selector": 1,
+      "layout": 44,
+      "success": false,
+      "frames": 714,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 23,
+          "b": 356
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "左腕看到可乐瓶从竖直姿态向侧面倾倒。后段原可乐瓶被稳定抓住并带向桶侧。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s1_l50",
+      "task": "put_bottles_into_dustbin",
+      "selector": 1,
+      "layout": 50,
+      "success": false,
+      "frames": 714,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 263
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "左腕靠近白瓶后，它向桶侧倾倒，之后仍在桌面反复尝试。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s2_l0",
+      "task": "put_bottles_into_dustbin",
+      "selector": 2,
+      "layout": 0,
+      "success": false,
+      "frames": 714,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 328,
+          "b": 479
+        },
+        {
+          "a": 556
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "蓝盖瓶首次被碰歪，后段同一瓶重新被提起。再次搬运时滑脱落在桌面。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s2_l11",
+      "task": "put_bottles_into_dustbin",
+      "selector": 2,
+      "layout": 11,
+      "success": false,
+      "frames": 714,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 491
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "白瓶在两手接触间脱开，右腕视角随后可见原瓶落在远侧桌面。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s2_l17",
+      "task": "put_bottles_into_dustbin",
+      "selector": 2,
+      "layout": 17,
+      "success": false,
+      "frames": 714,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 22,
+          "b": 400
+        },
+        {
+          "a": 458,
+          "b": 556
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "黄瓶在首次夹取时被碰倒，后段重新抬起。交接掉落后再夹起并向桶侧搬动。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s2_l26",
+      "task": "put_bottles_into_dustbin",
+      "selector": 2,
+      "layout": 26,
+      "success": false,
+      "frames": 714,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 376,
+          "b": 658
+        },
+        {
+          "a": 670
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "白瓶未被夹住并在桌面倒下。后段被重新抬到交接点，随后又从双手之间落回桌面。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s2_l30",
+      "task": "put_bottles_into_dustbin",
+      "selector": 2,
+      "layout": 30,
+      "success": false,
+      "frames": 714,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 90,
+          "b": 406
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "原直立的浅色瓶在左腕贴近夹爪时倾倒。后段同一瓶被重新抓持并移动。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s2_l50",
+      "task": "put_bottles_into_dustbin",
+      "selector": 2,
+      "layout": 50,
+      "success": false,
+      "frames": 714,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 393,
+          "b": 702
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "大白瓶从双手交接位置脱落并落回桌面。后段右手重新夹持同一瓶，向交接手持续搬运。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s2_l52",
+      "task": "put_bottles_into_dustbin",
+      "selector": 2,
+      "layout": 52,
+      "success": false,
+      "frames": 714,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 303,
+          "b": 485
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "蓝盖瓶在两手操作后留在桌上，后段重新抬起并向桶移动。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s2_l53",
+      "task": "put_bottles_into_dustbin",
+      "selector": 2,
+      "layout": 53,
+      "success": false,
+      "frames": 714,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 87,
+          "b": 292
+        },
+        {
+          "a": 352,
+          "b": 598
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "首次靠近时粉瓶被碰歪，随后重新夹起。后续交接滑脱，再次重抓后开始向桶侧搬动。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s0_l3",
+      "task": "put_bottles_into_dustbin",
+      "selector": 0,
+      "layout": 3,
+      "success": true,
+      "frames": 426,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要抓取、搬运和投放动作。未确认到中途脱手或瓶被碰倒后造成受阻。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s0_l4",
+      "task": "put_bottles_into_dustbin",
+      "selector": 0,
+      "layout": 4,
+      "success": true,
+      "frames": 588,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要抓取、搬运和投放动作。未确认到中途脱手或瓶被碰倒后造成受阻。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s0_l7",
+      "task": "put_bottles_into_dustbin",
+      "selector": 0,
+      "layout": 7,
+      "success": true,
+      "frames": 312,
+      "status": "labeled",
+      "events": [],
+      "method": "pilot_reused",
+      "notes": "抽帧核对主要抓取、搬运和投放动作。未确认到中途脱手或瓶被碰倒后造成受阻。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s0_l17",
+      "task": "put_bottles_into_dustbin",
+      "selector": 0,
+      "layout": 17,
+      "success": true,
+      "frames": 361,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要抓取、搬运和投放动作。未确认到中途脱手或瓶被碰倒后造成受阻。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s0_l19",
+      "task": "put_bottles_into_dustbin",
+      "selector": 0,
+      "layout": 19,
+      "success": true,
+      "frames": 588,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 236,
+          "b": 352
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "可乐瓶交接时倾倒、滑出夹指并留在桌面。后段右手重新提起同一瓶并开始投放。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s0_l21",
+      "task": "put_bottles_into_dustbin",
+      "selector": 0,
+      "layout": 21,
+      "success": true,
+      "frames": 344,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要抓取、搬运和投放动作。未确认到中途脱手或瓶被碰倒后造成受阻。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s0_l28",
+      "task": "put_bottles_into_dustbin",
+      "selector": 0,
+      "layout": 28,
+      "success": true,
+      "frames": 645,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 104,
+          "b": 379
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "蓝盖瓶在左手接触时被碰倒，后段右腕重新抓持同一瓶并离桌。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s0_l41",
+      "task": "put_bottles_into_dustbin",
+      "selector": 0,
+      "layout": 41,
+      "success": true,
+      "frames": 447,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要抓取、搬运和投放动作。未确认到中途脱手或瓶被碰倒后造成受阻。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s0_l46",
+      "task": "put_bottles_into_dustbin",
+      "selector": 0,
+      "layout": 46,
+      "success": true,
+      "frames": 534,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 228,
+          "b": 329
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "绿瓶交接时从夹指之间滑落，滚到操作区。右手重新拿起同一绿瓶并朝桶移动。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s1_l10",
+      "task": "put_bottles_into_dustbin",
+      "selector": 1,
+      "layout": 10,
+      "success": true,
+      "frames": 672,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 132,
+          "b": 621
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "粉瓶脱离左手后倒在桶外沿，后段同一粉瓶被左手重新夹牢并开始向桶内转移。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s1_l14",
+      "task": "put_bottles_into_dustbin",
+      "selector": 1,
+      "layout": 14,
+      "success": true,
+      "frames": 706,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 90,
+          "b": 669
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "白瓶被左腕碰倒，后段同一白瓶重新被抓稳并送向桶。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s1_l17",
+      "task": "put_bottles_into_dustbin",
+      "selector": 1,
+      "layout": 17,
+      "success": true,
+      "frames": 507,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 213,
+          "b": 307
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "粉瓶交接中滑落在桌面，稍后右腕重新把同一瓶提离桌面并移向桶。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s1_l29",
+      "task": "put_bottles_into_dustbin",
+      "selector": 1,
+      "layout": 29,
+      "success": true,
+      "frames": 415,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要抓取、搬运和投放动作。未确认到中途脱手或瓶被碰倒后造成受阻。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s1_l34",
+      "task": "put_bottles_into_dustbin",
+      "selector": 1,
+      "layout": 34,
+      "success": true,
+      "frames": 389,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要抓取、搬运和投放动作。未确认到中途脱手或瓶被碰倒后造成受阻。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s1_l38",
+      "task": "put_bottles_into_dustbin",
+      "selector": 1,
+      "layout": 38,
+      "success": true,
+      "frames": 362,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 92,
+          "b": 228
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "绿瓶夹取时倒在桌边，稍后右手重新控制同一绿瓶并开始移动。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s1_l46",
+      "task": "put_bottles_into_dustbin",
+      "selector": 1,
+      "layout": 46,
+      "success": true,
+      "frames": 271,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要抓取、搬运和投放动作。未确认到中途脱手或瓶被碰倒后造成受阻。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s1_l49",
+      "task": "put_bottles_into_dustbin",
+      "selector": 1,
+      "layout": 49,
+      "success": true,
+      "frames": 437,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 97,
+          "b": 272
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "白瓶被夹爪碰歪后留在桌面，后续左手重新抓稳并搬向桶。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s2_l2",
+      "task": "put_bottles_into_dustbin",
+      "selector": 2,
+      "layout": 2,
+      "success": true,
+      "frames": 330,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要抓取、搬运和投放动作。未确认到中途脱手或瓶被碰倒后造成受阻。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s2_l7",
+      "task": "put_bottles_into_dustbin",
+      "selector": 2,
+      "layout": 7,
+      "success": true,
+      "frames": 459,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要抓取、搬运和投放动作。未确认到中途脱手或瓶被碰倒后造成受阻。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s2_l24",
+      "task": "put_bottles_into_dustbin",
+      "selector": 2,
+      "layout": 24,
+      "success": true,
+      "frames": 482,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要抓取、搬运和投放动作。未确认到中途脱手或瓶被碰倒后造成受阻。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s2_l29",
+      "task": "put_bottles_into_dustbin",
+      "selector": 2,
+      "layout": 29,
+      "success": true,
+      "frames": 450,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要抓取、搬运和投放动作。未确认到中途脱手或瓶被碰倒后造成受阻。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s2_l46",
+      "task": "put_bottles_into_dustbin",
+      "selector": 2,
+      "layout": 46,
+      "success": true,
+      "frames": 549,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 361,
+          "b": 453
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "粉瓶交接时倾倒掉落，后段右手重新稳定拿起粉瓶并向桶侧移动。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s2_l48",
+      "task": "put_bottles_into_dustbin",
+      "selector": 2,
+      "layout": 48,
+      "success": true,
+      "frames": 538,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 17,
+          "b": 270
+        },
+        {
+          "a": 89,
+          "b": 350
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "粉瓶最初被碰歪，后段重新抓起。独立的另一瓶也被碰倒，稍后重新离桌并投入桶中。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s2_l51",
+      "task": "put_bottles_into_dustbin",
+      "selector": 2,
+      "layout": 51,
+      "success": true,
+      "frames": 402,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 103,
+          "b": 255
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "粉瓶在抓取后歪倒，之后仍留在桌面。后段同一粉瓶被稳定拿起并移向桶。"
+    },
+    {
+      "id": "clean1_put_bottles_into_dustbin_s2_l54",
+      "task": "put_bottles_into_dustbin",
+      "selector": 2,
+      "layout": 54,
+      "success": true,
+      "frames": 423,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 248,
+          "b": 382
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "近处白瓶在粉瓶操作时被夹爪碰倒，后段重新被右腕夹持离开桌面。"
+    },
+    {
+      "id": "clean1_stack_bowls_s0_l1",
+      "task": "stack_bowls",
+      "selector": 0,
+      "layout": 1,
+      "success": false,
+      "frames": 816,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 255
+        }
+      ],
+      "method": "pilot_reused",
+      "notes": "左手把碗向另两只靠近时发生侧撞，碗偏翻，后续未见第三只碗稳定嵌入。"
+    },
+    {
+      "id": "clean1_stack_bowls_s0_l18",
+      "task": "stack_bowls",
+      "selector": 0,
+      "layout": 18,
+      "success": false,
+      "frames": 816,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 418
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "右腕视频和头部都能看到碗接触后侧翻，之后右手离开，外侧的碗仍未嵌入。"
+    },
+    {
+      "id": "clean1_stack_bowls_s0_l19",
+      "task": "stack_bowls",
+      "selector": 0,
+      "layout": 19,
+      "success": false,
+      "frames": 816,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 251
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "右腕把蓝碗送向相邻碗时碗沿贴在侧面，释放后没有稳定嵌套，后段仍须换手重复对准。"
+    },
+    {
+      "id": "clean1_stack_bowls_s0_l20",
+      "task": "stack_bowls",
+      "selector": 0,
+      "layout": 20,
+      "success": false,
+      "frames": 816,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 488
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "左腕见两只白碗碗沿碰撞，被搬运的碗翻到侧面。"
+    },
+    {
+      "id": "clean1_stack_bowls_s0_l25",
+      "task": "stack_bowls",
+      "selector": 0,
+      "layout": 25,
+      "success": false,
+      "frames": 816,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 290
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "左腕持碗从侧面压向碗沿，后续仍分离为两个明显相隔的碗组，未见同一待叠碗持续进入碗摞。"
+    },
+    {
+      "id": "clean1_stack_bowls_s0_l27",
+      "task": "stack_bowls",
+      "selector": 0,
+      "layout": 27,
+      "success": false,
+      "frames": 816,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 255,
+          "b": 412
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "左手放碗时，两只碗侧碰后分离。后续原碗重新被提起并搬向底碗。"
+    },
+    {
+      "id": "clean1_stack_bowls_s0_l33",
+      "task": "stack_bowls",
+      "selector": 0,
+      "layout": 33,
+      "success": false,
+      "frames": 816,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 263
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "白碗相碰后底碗翻到侧面，后续第三只仍未稳定嵌入。"
+    },
+    {
+      "id": "clean1_stack_bowls_s0_l37",
+      "task": "stack_bowls",
+      "selector": 0,
+      "layout": 37,
+      "success": false,
+      "frames": 816,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 396
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "白碗间在贴合时发生侧碰，已接触的碗翻斜，两只未完全贴合。"
+    },
+    {
+      "id": "clean1_stack_bowls_s0_l44",
+      "task": "stack_bowls",
+      "selector": 0,
+      "layout": 44,
+      "success": false,
+      "frames": 816,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 457
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "黑碗相碰，已有一只碗在另一只旁边立起，后续留在侧倾状态。"
+    },
+    {
+      "id": "clean1_stack_bowls_s1_l5",
+      "task": "stack_bowls",
+      "selector": 1,
+      "layout": 5,
+      "success": false,
+      "frames": 816,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 271
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "左腕能看到上碗边缘压在底碗边上，释放后保持并排而非嵌套。"
+    },
+    {
+      "id": "clean1_stack_bowls_s1_l15",
+      "task": "stack_bowls",
+      "selector": 1,
+      "layout": 15,
+      "success": false,
+      "frames": 816,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 562
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "后段搬来的黑碗撞到已靠拢的碗，几只碗翻斜未形成稳定嵌套。"
+    },
+    {
+      "id": "clean1_stack_bowls_s1_l17",
+      "task": "stack_bowls",
+      "selector": 1,
+      "layout": 17,
+      "success": false,
+      "frames": 816,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 277,
+          "b": 321
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "靠向白碗时撞到碗口，碗斜着分开。之后同一待搬碗被重新抬起并向底碗搬运。"
+    },
+    {
+      "id": "clean1_stack_bowls_s1_l20",
+      "task": "stack_bowls",
+      "selector": 1,
+      "layout": 20,
+      "success": false,
+      "frames": 816,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 468
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "搬运白碗与目标边缘相碰，碗落在目标碗的一侧，后段仍未完成全部嵌套。"
+    },
+    {
+      "id": "clean1_stack_bowls_s1_l21",
+      "task": "stack_bowls",
+      "selector": 1,
+      "layout": 21,
+      "success": false,
+      "frames": 816,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 405
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "左手把第三只黑碗释放到碗摞旁边，第三只翻成侧立。"
+    },
+    {
+      "id": "clean1_stack_bowls_s1_l42",
+      "task": "stack_bowls",
+      "selector": 1,
+      "layout": 42,
+      "success": false,
+      "frames": 816,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 175
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "右手持碗靠近另一个白碗时碰开，随后碗留在相邻位置之外。"
+    },
+    {
+      "id": "clean1_stack_bowls_s1_l47",
+      "task": "stack_bowls",
+      "selector": 1,
+      "layout": 47,
+      "success": false,
+      "frames": 816,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "绿色碗全部被搬到同一位置，片尾视觉上只见一摞。终局为失败，抽帧未找到可确认的失稳起点。"
+    },
+    {
+      "id": "clean1_stack_bowls_s1_l49",
+      "task": "stack_bowls",
+      "selector": 1,
+      "layout": 49,
+      "success": false,
+      "frames": 816,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 289,
+          "b": 426
+        },
+        {
+          "a": 651
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "第一次放置时两碗相碰并翻开，后续重新拿起其中一只并向碗摞移动。后段另一只碗又翻倒。"
+    },
+    {
+      "id": "clean1_stack_bowls_s2_l4",
+      "task": "stack_bowls",
+      "selector": 2,
+      "layout": 4,
+      "success": false,
+      "frames": 816,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 479,
+          "b": 632
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "右手贴近另外两碗时碗沿相撞，一只碗侧立。后段原碗重新被抓起并移近。"
+    },
+    {
+      "id": "clean1_stack_bowls_s2_l8",
+      "task": "stack_bowls",
+      "selector": 2,
+      "layout": 8,
+      "success": false,
+      "frames": 816,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 221
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "左手搬黑碗时碗缘侧碰，导向碗翻斜，之后仍有碗侧立在碗摞旁。"
+    },
+    {
+      "id": "clean1_stack_bowls_s2_l9",
+      "task": "stack_bowls",
+      "selector": 2,
+      "layout": 9,
+      "success": false,
+      "frames": 816,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 118,
+          "b": 412
+        },
+        {
+          "a": 425
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "右手移白碗时发生碰撞偏翻，后段原碗被重新提起。再次接近时另外的碗翻转，嵌套仍受阻。"
+    },
+    {
+      "id": "clean1_stack_bowls_s2_l16",
+      "task": "stack_bowls",
+      "selector": 2,
+      "layout": 16,
+      "success": false,
+      "frames": 816,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 347
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "左手送碗靠近碗摞时擦到碗缘，两个碗持续侧立，未见完成嵌套。"
+    },
+    {
+      "id": "clean1_stack_bowls_s2_l22",
+      "task": "stack_bowls",
+      "selector": 2,
+      "layout": 22,
+      "success": false,
+      "frames": 816,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 417
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "左手送第三只黑碗靠近已有的碗时相碰，黑碗最终斜靠在外侧。"
+    },
+    {
+      "id": "clean1_stack_bowls_s2_l24",
+      "task": "stack_bowls",
+      "selector": 2,
+      "layout": 24,
+      "success": false,
+      "frames": 816,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 388,
+          "b": 426
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "白碗边缘抵靠后分开。左腕随后重新夹持原碗并开始向现有碗摞移动。"
+    },
+    {
+      "id": "clean1_stack_bowls_s2_l27",
+      "task": "stack_bowls",
+      "selector": 2,
+      "layout": 27,
+      "success": false,
+      "frames": 816,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 352,
+          "b": 702
+        },
+        {
+          "a": 722
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "两只白碗在首次落位时顶到碗缘而分离，后段同一对象重新被抬起。再次放置时一只邻碗侧翻。"
+    },
+    {
+      "id": "clean1_stack_bowls_s2_l53",
+      "task": "stack_bowls",
+      "selector": 2,
+      "layout": 53,
+      "success": false,
+      "frames": 816,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 281
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "左腕中被搬运的白碗从夹持位置偏移，掉到另外两只碗旁，直到片尾仍散开。"
+    },
+    {
+      "id": "clean1_stack_bowls_s0_l5",
+      "task": "stack_bowls",
+      "selector": 0,
+      "layout": 5,
+      "success": true,
+      "frames": 344,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要搬运与嵌套动作。局部对准和轻碰未见造成可确认的上下文进展丢失。"
+    },
+    {
+      "id": "clean1_stack_bowls_s0_l9",
+      "task": "stack_bowls",
+      "selector": 0,
+      "layout": 9,
+      "success": true,
+      "frames": 543,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要搬运与嵌套动作。局部对准和轻碰未见造成可确认的上下文进展丢失。"
+    },
+    {
+      "id": "clean1_stack_bowls_s0_l11",
+      "task": "stack_bowls",
+      "selector": 0,
+      "layout": 11,
+      "success": true,
+      "frames": 788,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 290,
+          "b": 725
+        }
+      ],
+      "method": "pilot_reused",
+      "notes": "右手放碗时出现偏位。后段右手重新抓稳原碗并朝碗摞搬运。"
+    },
+    {
+      "id": "clean1_stack_bowls_s0_l14",
+      "task": "stack_bowls",
+      "selector": 0,
+      "layout": 14,
+      "success": true,
+      "frames": 621,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要搬运与嵌套动作。局部对准和轻碰未见造成可确认的上下文进展丢失。"
+    },
+    {
+      "id": "clean1_stack_bowls_s0_l36",
+      "task": "stack_bowls",
+      "selector": 0,
+      "layout": 36,
+      "success": true,
+      "frames": 413,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要搬运与嵌套动作。局部对准和轻碰未见造成可确认的上下文进展丢失。"
+    },
+    {
+      "id": "clean1_stack_bowls_s0_l39",
+      "task": "stack_bowls",
+      "selector": 0,
+      "layout": 39,
+      "success": true,
+      "frames": 743,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 308,
+          "b": 673
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "左腕送碗时碗缘顶开，曾经贴合的碗分开。后段重新抓起原碗并移动向碗摞。"
+    },
+    {
+      "id": "clean1_stack_bowls_s0_l40",
+      "task": "stack_bowls",
+      "selector": 0,
+      "layout": 40,
+      "success": true,
+      "frames": 580,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要搬运与嵌套动作。局部对准和轻碰未见造成可确认的上下文进展丢失。"
+    },
+    {
+      "id": "clean1_stack_bowls_s0_l42",
+      "task": "stack_bowls",
+      "selector": 0,
+      "layout": 42,
+      "success": true,
+      "frames": 485,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要搬运与嵌套动作。局部对准和轻碰未见造成可确认的上下文进展丢失。"
+    },
+    {
+      "id": "clean1_stack_bowls_s0_l48",
+      "task": "stack_bowls",
+      "selector": 0,
+      "layout": 48,
+      "success": true,
+      "frames": 582,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要搬运与嵌套动作。局部对准和轻碰未见造成可确认的上下文进展丢失。"
+    },
+    {
+      "id": "clean1_stack_bowls_s1_l2",
+      "task": "stack_bowls",
+      "selector": 1,
+      "layout": 2,
+      "success": true,
+      "frames": 487,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要搬运与嵌套动作。局部对准和轻碰未见造成可确认的上下文进展丢失。"
+    },
+    {
+      "id": "clean1_stack_bowls_s1_l6",
+      "task": "stack_bowls",
+      "selector": 1,
+      "layout": 6,
+      "success": true,
+      "frames": 694,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 514,
+          "b": 621
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "左腕在碗缘侧面相碰，白碗在底碗旁落下。后段重新抓稳该碗送向底碗。"
+    },
+    {
+      "id": "clean1_stack_bowls_s1_l11",
+      "task": "stack_bowls",
+      "selector": 1,
+      "layout": 11,
+      "success": true,
+      "frames": 481,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要搬运与嵌套动作。局部对准和轻碰未见造成可确认的上下文进展丢失。"
+    },
+    {
+      "id": "clean1_stack_bowls_s1_l16",
+      "task": "stack_bowls",
+      "selector": 1,
+      "layout": 16,
+      "success": true,
+      "frames": 616,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要搬运与嵌套动作。局部对准和轻碰未见造成可确认的上下文进展丢失。"
+    },
+    {
+      "id": "clean1_stack_bowls_s1_l25",
+      "task": "stack_bowls",
+      "selector": 1,
+      "layout": 25,
+      "success": true,
+      "frames": 692,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 441,
+          "b": 625
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "黑碗放置时擦过目标碗口，离开夹爪后落在碗摞旁，稍后再次受控并向碗摞搬运。"
+    },
+    {
+      "id": "clean1_stack_bowls_s1_l30",
+      "task": "stack_bowls",
+      "selector": 1,
+      "layout": 30,
+      "success": true,
+      "frames": 539,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要搬运与嵌套动作。局部对准和轻碰未见造成可确认的上下文进展丢失。"
+    },
+    {
+      "id": "clean1_stack_bowls_s1_l36",
+      "task": "stack_bowls",
+      "selector": 1,
+      "layout": 36,
+      "success": true,
+      "frames": 266,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要搬运与嵌套动作。局部对准和轻碰未见造成可确认的上下文进展丢失。"
+    },
+    {
+      "id": "clean1_stack_bowls_s1_l38",
+      "task": "stack_bowls",
+      "selector": 1,
+      "layout": 38,
+      "success": true,
+      "frames": 706,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要搬运与嵌套动作。局部对准和轻碰未见造成可确认的上下文进展丢失。"
+    },
+    {
+      "id": "clean1_stack_bowls_s2_l10",
+      "task": "stack_bowls",
+      "selector": 2,
+      "layout": 10,
+      "success": true,
+      "frames": 578,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要搬运与嵌套动作。局部对准和轻碰未见造成可确认的上下文进展丢失。"
+    },
+    {
+      "id": "clean1_stack_bowls_s2_l12",
+      "task": "stack_bowls",
+      "selector": 2,
+      "layout": 12,
+      "success": true,
+      "frames": 350,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要搬运与嵌套动作。局部对准和轻碰未见造成可确认的上下文进展丢失。"
+    },
+    {
+      "id": "clean1_stack_bowls_s2_l14",
+      "task": "stack_bowls",
+      "selector": 2,
+      "layout": 14,
+      "success": true,
+      "frames": 524,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要搬运与嵌套动作。局部对准和轻碰未见造成可确认的上下文进展丢失。"
+    },
+    {
+      "id": "clean1_stack_bowls_s2_l20",
+      "task": "stack_bowls",
+      "selector": 2,
+      "layout": 20,
+      "success": true,
+      "frames": 272,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要搬运与嵌套动作。局部对准和轻碰未见造成可确认的上下文进展丢失。"
+    },
+    {
+      "id": "clean1_stack_bowls_s2_l29",
+      "task": "stack_bowls",
+      "selector": 2,
+      "layout": 29,
+      "success": true,
+      "frames": 370,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要搬运与嵌套动作。局部对准和轻碰未见造成可确认的上下文进展丢失。"
+    },
+    {
+      "id": "clean1_stack_bowls_s2_l33",
+      "task": "stack_bowls",
+      "selector": 2,
+      "layout": 33,
+      "success": true,
+      "frames": 561,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要搬运与嵌套动作。局部对准和轻碰未见造成可确认的上下文进展丢失。"
+    },
+    {
+      "id": "clean1_stack_bowls_s2_l43",
+      "task": "stack_bowls",
+      "selector": 2,
+      "layout": 43,
+      "success": true,
+      "frames": 631,
+      "status": "labeled",
+      "events": [],
+      "method": "video_frame_review",
+      "notes": "抽帧核对主要搬运与嵌套动作。局部对准和轻碰未见造成可确认的上下文进展丢失。"
+    },
+    {
+      "id": "clean1_stack_bowls_s2_l52",
+      "task": "stack_bowls",
+      "selector": 2,
+      "layout": 52,
+      "success": true,
+      "frames": 639,
+      "status": "labeled",
+      "events": [
+        {
+          "a": 399,
+          "b": 571
+        }
+      ],
+      "method": "video_frame_review",
+      "notes": "右手送第三只白碗时偏在碗摞旁，后段右手重新抬起并向碗摞推进。"
+    }
+  ]
+}

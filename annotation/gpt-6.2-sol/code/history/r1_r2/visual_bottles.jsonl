@@ -1,0 +1,330 @@
+{"id": "clean1_put_bottles_into_dustbin_s0_l0", "coverage": "head_overview", "head_frames": [0, 54, 108, 162, 216, 270, 324, 378, 432, 487]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l1", "coverage": "head_overview", "head_frames": [0, 34, 69, 104, 139, 173, 208, 243, 278, 313]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l2", "coverage": "head_overview", "head_frames": [0, 49, 98, 148, 197, 247, 296, 346, 395, 445]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l3", "coverage": "head_overview", "head_frames": [0, 47, 94, 141, 188, 236, 283, 330, 377, 425]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l4", "coverage": "head_overview", "head_frames": [0, 65, 130, 195, 260, 326, 391, 456, 521, 587]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l5", "coverage": "head_overview", "head_frames": [0, 52, 104, 156, 208, 261, 313, 365, 417, 470]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l6", "coverage": "head_overview", "head_frames": [0, 52, 104, 156, 208, 260, 312, 364, 416, 469]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l7", "coverage": "head_overview", "head_frames": [0, 34, 69, 103, 138, 172, 207, 241, 276, 311]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l8", "coverage": "head_overview", "head_frames": [0, 42, 84, 127, 169, 211, 254, 296, 338, 381]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l9", "coverage": "head_overview", "head_frames": [0, 47, 94, 142, 189, 237, 284, 332, 379, 427]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l10", "coverage": "head_overview", "head_frames": [0, 40, 81, 122, 162, 203, 244, 284, 325, 366]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l11", "coverage": "head_overview", "head_frames": [0, 69, 139, 208, 278, 347, 417, 419, 486, 556, 581, 626]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l12", "coverage": "head_overview", "head_frames": [0, 63, 107, 127, 191, 255, 318, 382, 446, 510, 574]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l13", "coverage": "three_view_dense", "head_frames": [0, 47, 94, 142, 189, 236, 284, 331, 378, 426], "dense_centers": [163, 219, 253, 286], "review_notes": "粉瓶在绿瓶交接前已经横置。三机位支持绿瓶交接与粉瓶后续拾取，粉瓶初次横置的起点本次未定位。"}
+{"id": "clean1_put_bottles_into_dustbin_s0_l14", "coverage": "three_view_dense", "head_frames": [0, 36, 79, 158, 237, 316, 396, 475, 554, 633, 713], "dense_centers": [597, 668], "review_notes": "补看第 569 至 696 帧。右爪多次尝试拾取桌面瓶，末段没有持续搬运证据，已有点位保留。"}
+{"id": "clean1_put_bottles_into_dustbin_s0_l15", "coverage": "head_overview", "head_frames": [0, 79, 158, 237, 291, 316, 396, 475, 554, 633, 668, 713]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l16", "coverage": "head_overview", "head_frames": [0, 65, 95, 115, 130, 141, 195, 260, 325, 390, 455, 520, 586]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l17", "coverage": "head_overview", "head_frames": [0, 40, 80, 120, 160, 200, 240, 280, 320, 360]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l18", "coverage": "head_overview", "head_frames": [0, 79, 89, 158, 237, 311, 316, 396, 402, 475, 554, 633, 713]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l19", "coverage": "head_overview", "head_frames": [0, 65, 130, 195, 236, 260, 326, 352, 391, 456, 521, 587]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l20", "coverage": "head_overview", "head_frames": [0, 79, 158, 198, 237, 316, 396, 426, 475, 506, 554, 633, 713]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l21", "coverage": "head_overview", "head_frames": [0, 38, 76, 114, 152, 190, 228, 266, 304, 343]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l22", "coverage": "head_overview", "head_frames": [0, 51, 95, 102, 154, 205, 256, 277, 308, 359, 410, 462]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l23", "coverage": "head_overview", "head_frames": [0, 31, 79, 158, 237, 301, 316, 396, 475, 507, 554, 633, 713]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l24", "coverage": "head_overview", "head_frames": [0, 79, 143, 158, 237, 264, 316, 396, 475, 554, 598, 633, 713]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l25", "coverage": "head_overview", "head_frames": [0, 47, 95, 143, 191, 238, 286, 334, 382, 430]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l26", "coverage": "head_overview", "head_frames": [0, 79, 158, 237, 316, 396, 475, 480, 554, 616, 633, 713]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l27", "coverage": "head_overview", "head_frames": [0, 30, 63, 126, 190, 253, 288, 317, 380, 444, 507, 571]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l28", "coverage": "head_overview", "head_frames": [0, 71, 104, 143, 214, 286, 357, 379, 429, 500, 572, 644]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l29", "coverage": "head_overview", "head_frames": [0, 50, 101, 152, 203, 254, 305, 356, 407, 458]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l30", "coverage": "head_overview", "head_frames": [0, 38, 76, 114, 152, 191, 229, 239, 267, 299, 305, 344]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l31", "coverage": "head_overview", "head_frames": [0, 79, 102, 158, 237, 316, 396, 475, 554, 633, 713]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l32", "coverage": "head_overview", "head_frames": [0, 55, 111, 167, 223, 279, 335, 391, 447, 503]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l33", "coverage": "head_overview", "head_frames": [0, 45, 91, 137, 183, 228, 229, 275, 306, 321, 367, 413]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l34", "coverage": "head_overview", "head_frames": [0, 29, 74, 148, 223, 288, 297, 371, 446, 520, 538, 594, 669]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l35", "coverage": "head_overview", "head_frames": [0, 47, 95, 143, 191, 238, 286, 334, 382, 430]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l36", "coverage": "head_overview", "head_frames": [0, 26, 43, 87, 130, 174, 217, 261, 304, 343, 348, 392]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l37", "coverage": "head_overview", "head_frames": [0, 38, 77, 116, 154, 193, 232, 270, 309, 348]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l38", "coverage": "head_overview", "head_frames": [0, 49, 98, 147, 196, 246, 295, 344, 393, 443]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l39", "coverage": "head_overview", "head_frames": [0, 70, 140, 210, 280, 341, 350, 409, 420, 490, 560, 631]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l40", "coverage": "head_overview", "head_frames": [0, 68, 92, 137, 205, 274, 293, 342, 411, 479, 495, 548, 617]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l41", "coverage": "head_overview", "head_frames": [0, 49, 99, 148, 198, 247, 297, 346, 396, 446]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l42", "coverage": "head_overview", "head_frames": [0, 79, 97, 158, 233, 237, 316, 396, 475, 554, 633, 655, 713]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l43", "coverage": "head_overview", "head_frames": [0, 41, 82, 123, 164, 205, 246, 287, 328, 370]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l44", "coverage": "head_overview", "head_frames": [0, 63, 91, 127, 191, 255, 319, 383, 447, 463, 511, 575]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l45", "coverage": "head_overview", "head_frames": [0, 44, 88, 132, 176, 221, 265, 309, 353, 398]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l46", "coverage": "head_overview", "head_frames": [0, 59, 118, 177, 228, 236, 296, 329, 355, 414, 473, 533]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l47", "coverage": "head_overview", "head_frames": [0, 43, 87, 131, 175, 214, 218, 262, 306, 350, 352, 394]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l48", "coverage": "head_overview", "head_frames": [0, 59, 118, 178, 237, 297, 356, 416, 475, 535]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l49", "coverage": "head_overview", "head_frames": [0, 54, 108, 162, 216, 270, 324, 378, 432, 486]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l50", "coverage": "head_overview", "head_frames": [0, 30, 52, 90, 105, 157, 210, 225, 262, 315, 367, 420, 473]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l51", "coverage": "head_overview", "head_frames": [0, 68, 137, 206, 251, 274, 343, 412, 480, 549, 572, 618]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l52", "coverage": "head_overview", "head_frames": [0, 79, 158, 237, 316, 352, 396, 475, 553, 554, 633, 713]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l53", "coverage": "head_overview", "head_frames": [0, 41, 79, 158, 237, 316, 396, 475, 554, 633, 713]}
+{"id": "clean1_put_bottles_into_dustbin_s0_l54", "coverage": "head_overview", "head_frames": [0, 42, 84, 126, 168, 210, 252, 294, 336, 379]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l0", "coverage": "head_overview", "head_frames": [0, 37, 74, 112, 149, 186, 224, 261, 298, 336]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l1", "coverage": "head_overview", "head_frames": [0, 49, 99, 149, 198, 248, 298, 347, 397, 447]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l2", "coverage": "head_overview", "head_frames": [0, 79, 158, 224, 237, 316, 396, 475, 554, 633, 713]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l3", "coverage": "head_overview", "head_frames": [0, 48, 97, 145, 194, 242, 291, 339, 388, 437]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l4", "coverage": "head_overview", "head_frames": [0, 34, 69, 104, 139, 173, 208, 243, 278, 313]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l5", "coverage": "head_overview", "head_frames": [0, 18, 45, 91, 137, 183, 229, 274, 275, 321, 367, 413]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l6", "coverage": "head_overview", "head_frames": [0, 44, 89, 134, 179, 223, 268, 313, 358, 403]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l7", "coverage": "head_overview", "head_frames": [0, 55, 110, 165, 220, 275, 330, 385, 440, 495]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l8", "coverage": "three_view_dense", "head_frames": [0, 79, 104, 158, 237, 316, 396, 475, 554, 633, 713], "dense_centers": [532, 652], "review_notes": "补看第 504 至 680 帧。左右爪先后尝试拾取粉瓶，短暂夹持后仍回到桌面，已有点位保留。"}
+{"id": "clean1_put_bottles_into_dustbin_s1_l9", "coverage": "head_overview", "head_frames": [0, 64, 129, 194, 259, 324, 389, 454, 519, 584]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l10", "coverage": "head_overview", "head_frames": [0, 74, 132, 149, 223, 298, 372, 447, 521, 596, 621, 671]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l11", "coverage": "head_overview", "head_frames": [0, 54, 94, 108, 162, 216, 271, 325, 376, 379, 433, 488]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l12", "coverage": "head_overview", "head_frames": [0, 29, 43, 86, 124, 129, 172, 215, 258, 301, 344, 388]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l13", "coverage": "head_overview", "head_frames": [0, 33, 67, 101, 135, 168, 202, 236, 270, 304]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l14", "coverage": "head_overview", "head_frames": [0, 78, 90, 156, 235, 313, 391, 470, 548, 626, 669, 705]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l15", "coverage": "head_overview", "head_frames": [0, 79, 158, 228, 237, 316, 396, 475, 554, 633, 713]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l16", "coverage": "head_overview", "head_frames": [0, 63, 126, 190, 253, 316, 380, 443, 506, 570]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l17", "coverage": "head_overview", "head_frames": [0, 56, 112, 168, 213, 224, 281, 307, 337, 393, 449, 506]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l18", "coverage": "head_overview", "head_frames": [0, 61, 122, 184, 245, 307, 368, 430, 491, 553]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l19", "coverage": "head_overview", "head_frames": [0, 60, 91, 121, 181, 242, 302, 363, 423, 424, 484, 545]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l20", "coverage": "three_view_dense", "head_frames": [0, 29, 79, 158, 237, 316, 396, 399, 475, 554, 633, 713], "dense_centers": [162, 206, 305, 315], "review_notes": "粉瓶到第 122 帧已经横置，第 315 帧后左爪重新搬运同一粉瓶并将其投入桶内。横置起点未确认，已有绿瓶点位保留。"}
+{"id": "clean1_put_bottles_into_dustbin_s1_l21", "coverage": "head_overview", "head_frames": [0, 45, 91, 137, 183, 220, 229, 275, 321, 367, 413]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l22", "coverage": "head_overview", "head_frames": [0, 44, 89, 133, 178, 222, 267, 311, 356, 401]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l23", "coverage": "head_overview", "head_frames": [0, 62, 125, 188, 251, 313, 376, 439, 502, 565]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l24", "coverage": "head_overview", "head_frames": [0, 79, 158, 237, 316, 347, 396, 475, 554, 633, 713]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l25", "coverage": "head_overview", "head_frames": [0, 50, 101, 152, 202, 253, 304, 354, 405, 456]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l26", "coverage": "head_overview", "head_frames": [0, 50, 100, 150, 200, 250, 300, 350, 400, 450]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l27", "coverage": "head_overview", "head_frames": [0, 32, 64, 96, 128, 160, 192, 224, 256, 289]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l28", "coverage": "head_overview", "head_frames": [0, 25, 57, 114, 169, 171, 228, 285, 342, 399, 456, 514]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l29", "coverage": "head_overview", "head_frames": [0, 46, 92, 138, 184, 230, 276, 322, 368, 414]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l30", "coverage": "head_overview", "head_frames": [0, 42, 85, 128, 170, 213, 256, 298, 341, 384]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l31", "coverage": "head_overview", "head_frames": [0, 39, 57, 114, 171, 228, 236, 285, 342, 399, 456, 513]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l32", "coverage": "head_overview", "head_frames": [0, 43, 86, 130, 173, 216, 260, 303, 346, 390]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l33", "coverage": "head_overview", "head_frames": [0, 38, 76, 115, 153, 192, 230, 269, 307, 346]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l34", "coverage": "head_overview", "head_frames": [0, 43, 86, 129, 172, 215, 258, 301, 344, 388]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l35", "coverage": "head_overview", "head_frames": [0, 39, 79, 119, 159, 198, 238, 278, 318, 358]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l36", "coverage": "head_overview", "head_frames": [0, 79, 115, 158, 237, 316, 396, 475, 552, 554, 633, 713]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l37", "coverage": "head_overview", "head_frames": [0, 49, 98, 148, 197, 247, 296, 346, 395, 445]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l38", "coverage": "head_overview", "head_frames": [0, 40, 80, 92, 120, 160, 200, 228, 240, 280, 320, 361]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l39", "coverage": "head_overview", "head_frames": [0, 37, 75, 113, 151, 189, 227, 265, 303, 341]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l40", "coverage": "head_overview", "head_frames": [0, 58, 89, 116, 174, 232, 291, 349, 407, 465, 476, 524]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l41", "coverage": "head_overview", "head_frames": [0, 38, 77, 116, 155, 193, 232, 271, 310, 349]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l42", "coverage": "head_overview", "head_frames": [0, 39, 78, 117, 156, 196, 235, 274, 313, 353]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l43", "coverage": "head_overview", "head_frames": [0, 54, 108, 163, 217, 271, 326, 380, 434, 489]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l44", "coverage": "head_overview", "head_frames": [0, 23, 79, 158, 237, 316, 356, 396, 475, 554, 633, 713]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l45", "coverage": "head_overview", "head_frames": [0, 60, 121, 181, 213, 242, 302, 363, 423, 424, 484, 545]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l46", "coverage": "head_overview", "head_frames": [0, 30, 60, 90, 120, 150, 180, 210, 240, 270]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l47", "coverage": "head_overview", "head_frames": [0, 60, 96, 120, 181, 224, 241, 302, 362, 373, 423, 483, 544]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l48", "coverage": "head_overview", "head_frames": [0, 53, 106, 160, 213, 266, 320, 373, 426, 480]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l49", "coverage": "head_overview", "head_frames": [0, 48, 96, 97, 145, 193, 242, 272, 290, 339, 387, 436]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l50", "coverage": "head_overview", "head_frames": [0, 79, 158, 237, 263, 316, 396, 475, 554, 633, 713]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l51", "coverage": "head_overview", "head_frames": [0, 34, 69, 89, 104, 139, 173, 203, 208, 243, 278, 313]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l52", "coverage": "head_overview", "head_frames": [0, 59, 81, 118, 129, 178, 237, 297, 304, 356, 416, 475, 535]}
+{"id": "clean1_put_bottles_into_dustbin_s1_l53", "coverage": "three_view_dense", "head_frames": [0, 64, 128, 148, 193, 257, 322, 386, 451, 456, 515, 580], "dense_centers": [148, 153, 194, 309, 313, 350, 356, 359, 452, 472, 473], "status": "labeled", "events": [{"a": 151, "b": 310}, {"a": 356, "b": 469}], "notes": "右爪取黄瓶时旁边的粉瓶被碰倒，右爪后来抓稳并抬起同一粉瓶。交接时粉瓶再度滑回桌面，右爪重新抓稳抬起并搬向桶口。"}
+{"id": "clean1_put_bottles_into_dustbin_s1_l54", "coverage": "head_overview", "head_frames": [0, 56, 112, 155, 169, 225, 281, 338, 394, 450, 460, 507]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l0", "coverage": "head_overview", "head_frames": [0, 79, 158, 237, 316, 328, 396, 475, 479, 554, 556, 633, 713]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l1", "coverage": "head_overview", "head_frames": [0, 66, 133, 147, 200, 251, 266, 333, 400, 466, 533, 600]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l2", "coverage": "head_overview", "head_frames": [0, 36, 73, 109, 146, 182, 219, 255, 292, 329]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l3", "coverage": "head_overview", "head_frames": [0, 66, 124, 133, 142, 200, 253, 267, 333, 400, 467, 534, 601]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l4", "coverage": "head_overview", "head_frames": [0, 62, 124, 187, 249, 312, 374, 437, 499, 562]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l5", "coverage": "head_overview", "head_frames": [0, 62, 124, 186, 248, 310, 372, 376, 434, 451, 496, 559]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l6", "coverage": "head_overview", "head_frames": [0, 44, 89, 134, 178, 223, 268, 312, 357, 402]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l7", "coverage": "head_overview", "head_frames": [0, 50, 101, 152, 203, 254, 305, 356, 407, 458]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l8", "coverage": "head_overview", "head_frames": [0, 69, 138, 207, 276, 346, 415, 484, 553, 623]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l9", "coverage": "head_overview", "head_frames": [0, 41, 82, 123, 164, 206, 247, 288, 329, 371]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l10", "coverage": "head_overview", "head_frames": [0, 48, 97, 145, 194, 242, 291, 339, 388, 437]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l11", "coverage": "head_overview", "head_frames": [0, 79, 158, 237, 316, 396, 475, 491, 554, 633, 713]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l12", "coverage": "head_overview", "head_frames": [0, 70, 78, 156, 234, 312, 390, 468, 546, 602, 624, 703]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l13", "coverage": "head_overview", "head_frames": [0, 43, 86, 130, 173, 216, 260, 303, 346, 390]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l14", "coverage": "head_overview", "head_frames": [0, 71, 142, 213, 247, 284, 356, 427, 498, 569, 608, 641]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l15", "coverage": "head_overview", "head_frames": [0, 56, 112, 168, 224, 280, 336, 340, 392, 448, 453, 504]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l16", "coverage": "head_overview", "head_frames": [0, 38, 76, 115, 153, 191, 230, 268, 306, 345]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l17", "coverage": "head_overview", "head_frames": [0, 22, 79, 158, 237, 316, 396, 400, 458, 475, 554, 633, 713]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l18", "coverage": "head_overview", "head_frames": [0, 65, 130, 196, 199, 261, 327, 335, 392, 458, 523, 539, 589]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l19", "coverage": "head_overview", "head_frames": [0, 57, 114, 172, 229, 287, 344, 402, 459, 517]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l20", "coverage": "head_overview", "head_frames": [0, 75, 150, 225, 300, 375, 405, 450, 525, 600, 630, 675]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l21", "coverage": "head_overview", "head_frames": [0, 33, 66, 99, 132, 165, 198, 231, 264, 297]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l22", "coverage": "head_overview", "head_frames": [0, 20, 72, 145, 162, 218, 291, 336, 363, 436, 509, 582, 655]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l23", "coverage": "head_overview", "head_frames": [0, 36, 72, 109, 145, 181, 218, 254, 290, 327]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l24", "coverage": "head_overview", "head_frames": [0, 53, 106, 160, 213, 267, 320, 374, 427, 481]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l25", "coverage": "head_overview", "head_frames": [0, 69, 139, 209, 219, 279, 293, 348, 418, 488, 558, 628]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l26", "coverage": "head_overview", "head_frames": [0, 79, 158, 237, 316, 376, 396, 475, 554, 633, 658, 670, 713]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l27", "coverage": "head_overview", "head_frames": [0, 48, 96, 144, 192, 241, 289, 337, 385, 434]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l28", "coverage": "head_overview", "head_frames": [0, 37, 74, 112, 149, 186, 224, 261, 298, 336]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l29", "coverage": "head_overview", "head_frames": [0, 49, 99, 149, 199, 249, 299, 349, 399, 449]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l30", "coverage": "head_overview", "head_frames": [0, 79, 90, 158, 237, 316, 396, 406, 475, 554, 633, 713]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l31", "coverage": "head_overview", "head_frames": [0, 79, 141, 158, 237, 316, 396, 475, 554, 617, 633, 713]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l32", "coverage": "head_overview", "head_frames": [0, 34, 69, 104, 139, 145, 174, 209, 244, 271, 279, 314]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l33", "coverage": "head_overview", "head_frames": [0, 47, 94, 141, 188, 236, 283, 330, 377, 425]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l34", "coverage": "head_overview", "head_frames": [0, 79, 158, 237, 245, 297, 316, 384, 396, 475, 554, 633, 713]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l35", "coverage": "head_overview", "head_frames": [0, 79, 158, 237, 267, 316, 396, 475, 554, 633, 713]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l36", "coverage": "head_overview", "head_frames": [0, 43, 86, 129, 172, 215, 258, 301, 344, 387]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l37", "coverage": "head_overview", "head_frames": [0, 37, 74, 112, 149, 187, 224, 262, 299, 337]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l38", "coverage": "head_overview", "head_frames": [0, 74, 83, 148, 173, 222, 296, 371, 405, 445, 519, 593, 668]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l39", "coverage": "head_overview", "head_frames": [0, 57, 115, 173, 231, 288, 346, 404, 462, 520]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l40", "coverage": "head_overview", "head_frames": [0, 53, 106, 160, 213, 266, 320, 373, 426, 480]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l41", "coverage": "head_overview", "head_frames": [0, 68, 99, 137, 206, 275, 343, 412, 481, 512, 550, 619]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l42", "coverage": "head_overview", "head_frames": [0, 48, 96, 144, 192, 240, 288, 336, 384, 433]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l43", "coverage": "head_overview", "head_frames": [0, 39, 78, 118, 157, 196, 236, 275, 314, 354]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l44", "coverage": "head_overview", "head_frames": [0, 43, 87, 91, 128, 130, 174, 217, 261, 304, 348, 392]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l45", "coverage": "head_overview", "head_frames": [0, 60, 120, 181, 199, 241, 302, 315, 362, 409, 423, 483, 544]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l46", "coverage": "head_overview", "head_frames": [0, 60, 121, 182, 243, 304, 361, 365, 426, 453, 487, 548]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l47", "coverage": "head_overview", "head_frames": [0, 34, 68, 103, 137, 172, 206, 241, 275, 310]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l48", "coverage": "head_overview", "head_frames": [0, 17, 59, 89, 119, 179, 238, 270, 298, 358, 417, 477, 537]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l49", "coverage": "head_overview", "head_frames": [0, 61, 123, 185, 246, 308, 319, 370, 431, 446, 493, 555]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l50", "coverage": "head_overview", "head_frames": [0, 79, 158, 237, 316, 393, 396, 475, 554, 633, 702, 713]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l51", "coverage": "head_overview", "head_frames": [0, 44, 89, 103, 133, 178, 222, 255, 267, 311, 356, 401]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l52", "coverage": "head_overview", "head_frames": [0, 79, 158, 237, 303, 316, 396, 475, 485, 554, 633, 713]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l53", "coverage": "head_overview", "head_frames": [0, 79, 87, 158, 237, 292, 316, 352, 396, 475, 554, 633, 713]}
+{"id": "clean1_put_bottles_into_dustbin_s2_l54", "coverage": "head_overview", "head_frames": [0, 46, 93, 140, 187, 234, 248, 281, 328, 375, 382, 422]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l0", "coverage": "head_overview", "head_frames": [0, 53, 106, 160, 213, 266, 320, 373, 426, 480]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l1", "coverage": "head_overview", "head_frames": [0, 34, 69, 104, 139, 174, 209, 244, 279, 314]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l2", "coverage": "head_overview", "head_frames": [0, 59, 119, 179, 196, 238, 298, 336, 358, 417, 477, 537]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l3", "coverage": "head_overview", "head_frames": [0, 48, 96, 144, 192, 240, 288, 336, 384, 433]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l4", "coverage": "head_overview", "head_frames": [0, 79, 158, 237, 316, 396, 475, 494, 554, 633, 713]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l5", "coverage": "head_overview", "head_frames": [0, 50, 101, 152, 203, 253, 304, 355, 406, 457]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l6", "coverage": "head_overview", "head_frames": [0, 79, 145, 158, 234, 237, 308, 316, 395, 474, 553, 632, 712]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l7", "coverage": "head_overview", "head_frames": [0, 34, 68, 103, 137, 172, 206, 241, 275, 310]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l8", "coverage": "head_overview", "head_frames": [0, 42, 84, 126, 168, 210, 252, 294, 336, 378]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l9", "coverage": "head_overview", "head_frames": [0, 79, 87, 144, 158, 221, 237, 316, 396, 475, 554, 633, 713]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l10", "coverage": "head_overview", "head_frames": [0, 39, 78, 118, 157, 196, 236, 275, 314, 354]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l11", "coverage": "head_overview", "head_frames": [0, 46, 92, 138, 184, 230, 276, 322, 368, 414]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l12", "coverage": "head_overview", "head_frames": [0, 53, 101, 107, 161, 215, 260, 268, 322, 376, 430, 484]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l13", "coverage": "head_overview", "head_frames": [0, 47, 94, 141, 188, 235, 282, 329, 376, 424]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l14", "coverage": "head_overview", "head_frames": [0, 35, 79, 158, 237, 316, 396, 475, 554, 633, 713]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l15", "coverage": "three_view_dense", "head_frames": [0, 68, 137, 206, 271, 275, 344, 413, 482, 551, 620], "dense_centers": [272, 280, 475, 520, 572, 596], "status": "labeled", "events": [{"a": 272, "b": 575}], "notes": "绿色瓶从右爪滑回桌面，左爪后续重新稳住同一瓶并引导其越过桶沿，随后落入桶内。"}
+{"id": "clean2_put_bottles_into_dustbin_s0_l16", "coverage": "head_overview", "head_frames": [0, 46, 92, 138, 184, 198, 229, 230, 276, 322, 368, 414]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l17", "coverage": "head_overview", "head_frames": [0, 40, 80, 120, 160, 200, 240, 280, 320, 361]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l18", "coverage": "head_overview", "head_frames": [0, 79, 82, 86, 158, 221, 237, 316, 395, 474, 553, 632, 712]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l19", "coverage": "head_overview", "head_frames": [0, 54, 109, 163, 218, 272, 327, 381, 436, 491]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l20", "coverage": "head_overview", "head_frames": [0, 79, 158, 237, 316, 372, 396, 456, 475, 554, 571, 633, 713]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l21", "coverage": "three_view_dense", "head_frames": [0, 51, 102, 154, 205, 239, 256, 308, 342, 359, 410, 462], "dense_centers": [238, 241, 247, 354, 405, 410], "review_notes": "交接结束时浅橙色瓶脱爪，左爪重新拾取该瓶。桌面另一白瓶也在邻近时刻转为横置，先保留原交接点，白瓶因果待核。", "status": "pending"}
+{"id": "clean2_put_bottles_into_dustbin_s0_l22", "coverage": "head_overview", "head_frames": [0, 79, 95, 158, 237, 274, 316, 396, 412, 475, 554, 633, 713]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l23", "coverage": "head_overview", "head_frames": [0, 27, 48, 96, 144, 192, 240, 241, 288, 336, 384, 432]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l24", "coverage": "head_overview", "head_frames": [0, 67, 134, 154, 191, 202, 269, 336, 404, 471, 484, 538, 606]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l25", "coverage": "head_overview", "head_frames": [0, 47, 95, 142, 190, 237, 285, 332, 380, 428]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l26", "coverage": "three_view_dense", "head_frames": [0, 79, 158, 237, 316, 396, 475, 554, 633, 663, 713], "dense_centers": [242, 270, 280, 457, 460, 480, 663, 668], "status": "pending", "events": [{"a": 266, "b": 466}, {"a": 665}], "notes": "左爪首次尝试取浅橙瓶时，瓶留在桌面且被推出原位，随后重新抓取并投进桶。右爪后来抬起白瓶，白瓶又滑回桌面，片尾未见稳定转移。"}
+{"id": "clean2_put_bottles_into_dustbin_s0_l27", "coverage": "head_overview", "head_frames": [0, 29, 63, 127, 191, 255, 293, 319, 383, 447, 511, 575]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l28", "coverage": "head_overview", "head_frames": [0, 75, 100, 150, 225, 300, 376, 388, 451, 526, 601, 677]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l29", "coverage": "head_overview", "head_frames": [0, 50, 100, 150, 200, 250, 300, 350, 400, 451]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l30", "coverage": "head_overview", "head_frames": [0, 53, 107, 161, 215, 269, 291, 323, 371, 377, 431, 485]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l31", "coverage": "head_overview", "head_frames": [0, 31, 63, 95, 127, 158, 190, 222, 254, 286]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l32", "coverage": "head_overview", "head_frames": [0, 67, 134, 202, 269, 307, 336, 404, 471, 538, 558, 606]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l33", "coverage": "head_overview", "head_frames": [0, 39, 79, 118, 158, 197, 220, 237, 276, 306, 316, 356]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l34", "coverage": "head_overview", "head_frames": [0, 54, 90, 108, 113, 130, 163, 217, 272, 326, 381, 435, 490]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l35", "coverage": "head_overview", "head_frames": [0, 45, 91, 136, 182, 227, 273, 318, 364, 410]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l36", "coverage": "head_overview", "head_frames": [0, 36, 79, 158, 237, 316, 396, 475, 554, 633, 713]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l37", "coverage": "head_overview", "head_frames": [0, 58, 79, 116, 174, 204, 232, 246, 291, 349, 407, 465, 524]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l38", "coverage": "head_overview", "head_frames": [0, 48, 96, 145, 193, 241, 290, 338, 386, 435]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l39", "coverage": "head_overview", "head_frames": [0, 59, 119, 179, 238, 298, 358, 417, 477, 537]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l40", "coverage": "head_overview", "head_frames": [0, 49, 87, 99, 149, 199, 227, 248, 298, 348, 398, 448]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l41", "coverage": "head_overview", "head_frames": [0, 49, 98, 147, 196, 245, 294, 343, 392, 442]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l42", "coverage": "head_overview", "head_frames": [0, 28, 54, 108, 163, 167, 217, 271, 326, 380, 434, 489]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l43", "coverage": "head_overview", "head_frames": [0, 49, 98, 148, 197, 246, 296, 345, 394, 444]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l44", "coverage": "head_overview", "head_frames": [0, 62, 125, 161, 187, 250, 312, 375, 437, 453, 500, 563]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l45", "coverage": "head_overview", "head_frames": [0, 44, 88, 132, 176, 221, 265, 309, 353, 398]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l46", "coverage": "head_overview", "head_frames": [0, 50, 101, 151, 202, 252, 303, 353, 404, 455]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l47", "coverage": "head_overview", "head_frames": [0, 46, 92, 133, 138, 184, 191, 231, 277, 323, 369, 416]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l48", "coverage": "head_overview", "head_frames": [0, 61, 123, 185, 247, 308, 370, 432, 494, 556]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l49", "coverage": "head_overview", "head_frames": [0, 60, 120, 180, 240, 301, 361, 421, 481, 542]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l50", "coverage": "head_overview", "head_frames": [0, 52, 92, 104, 156, 208, 260, 303, 312, 364, 416, 468]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l51", "coverage": "head_overview", "head_frames": [0, 36, 73, 109, 146, 182, 219, 255, 292, 329]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l52", "coverage": "head_overview", "head_frames": [0, 63, 127, 191, 255, 285, 318, 382, 446, 470, 510, 574]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l53", "coverage": "head_overview", "head_frames": [0, 68, 136, 204, 267, 272, 341, 409, 433, 477, 545, 614]}
+{"id": "clean2_put_bottles_into_dustbin_s0_l54", "coverage": "three_view_dense", "head_frames": [0, 79, 148, 158, 237, 316, 396, 475, 554, 633, 713], "dense_centers": [155, 255], "review_notes": "浅色绿盖瓶在第 148 帧附近脱爪，片尾仍能看到绿瓶留在桌面，后续拿起的是另一只白瓶。已有点位保留。"}
+{"id": "clean2_put_bottles_into_dustbin_s1_l0", "coverage": "head_overview", "head_frames": [0, 38, 76, 114, 152, 190, 228, 266, 304, 342]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l1", "coverage": "head_overview", "head_frames": [0, 55, 110, 165, 220, 275, 330, 385, 440, 495]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l2", "coverage": "head_overview", "head_frames": [0, 71, 143, 184, 215, 287, 359, 383, 431, 452, 503, 575, 647]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l3", "coverage": "head_overview", "head_frames": [0, 49, 98, 147, 196, 246, 295, 344, 393, 443]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l4", "coverage": "head_overview", "head_frames": [0, 35, 70, 106, 141, 177, 212, 248, 283, 319]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l5", "coverage": "head_overview", "head_frames": [0, 79, 145, 158, 237, 316, 396, 475, 554, 633, 713]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l6", "coverage": "head_overview", "head_frames": [0, 53, 107, 160, 214, 219, 267, 297, 321, 374, 428, 482]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l7", "coverage": "head_overview", "head_frames": [0, 79, 153, 158, 237, 254, 316, 396, 475, 489, 554, 633, 713]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l8", "coverage": "head_overview", "head_frames": [0, 79, 104, 158, 237, 260, 316, 353, 396, 475, 554, 633, 713]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l9", "coverage": "head_overview", "head_frames": [0, 79, 158, 237, 249, 316, 377, 396, 475, 531, 554, 633, 713]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l10", "coverage": "head_overview", "head_frames": [0, 53, 107, 160, 214, 267, 321, 374, 428, 482]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l11", "coverage": "head_overview", "head_frames": [0, 44, 88, 132, 176, 220, 264, 308, 352, 397]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l12", "coverage": "head_overview", "head_frames": [0, 50, 100, 151, 201, 252, 302, 311, 353, 403, 409, 454]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l13", "coverage": "head_overview", "head_frames": [0, 32, 48, 97, 145, 194, 242, 291, 322, 339, 388, 437]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l14", "coverage": "head_overview", "head_frames": [0, 68, 83, 137, 206, 275, 343, 412, 481, 550, 584, 619]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l15", "coverage": "head_overview", "head_frames": [0, 71, 142, 213, 284, 355, 426, 497, 568, 639]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l16", "coverage": "head_overview", "head_frames": [0, 51, 103, 155, 206, 258, 310, 361, 413, 465]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l17", "coverage": "head_overview", "head_frames": [0, 55, 111, 167, 223, 229, 279, 303, 335, 391, 447, 503]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l18", "coverage": "head_overview", "head_frames": [0, 64, 129, 194, 259, 324, 389, 454, 519, 584]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l19", "coverage": "head_overview", "head_frames": [0, 72, 94, 145, 217, 290, 362, 435, 507, 529, 580, 653]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l20", "coverage": "three_view_dense", "head_frames": [0, 26, 71, 142, 178, 213, 279, 284, 355, 426, 497, 568, 640], "dense_centers": [280, 305, 322, 370], "review_notes": "粉瓶从右手向左手交接后很快进入投放区。第 279 帧附近有夹爪遮挡，尚无法确认粉瓶曾失去支撑。", "status": "pending"}
+{"id": "clean2_put_bottles_into_dustbin_s1_l21", "coverage": "head_overview", "head_frames": [0, 78, 94, 156, 234, 312, 390, 468, 488, 546, 585, 624, 703]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l22", "coverage": "head_overview", "head_frames": [0, 43, 87, 131, 175, 218, 262, 306, 350, 394]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l23", "coverage": "head_overview", "head_frames": [0, 61, 122, 184, 245, 307, 368, 430, 491, 553]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l24", "coverage": "head_overview", "head_frames": [0, 62, 124, 186, 248, 310, 372, 434, 496, 559]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l25", "coverage": "head_overview", "head_frames": [0, 73, 146, 220, 266, 293, 367, 377, 440, 514, 587, 661]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l26", "coverage": "head_overview", "head_frames": [0, 79, 158, 237, 249, 316, 395, 396, 475, 554, 633, 650, 713]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l27", "coverage": "head_overview", "head_frames": [0, 79, 118, 144, 158, 237, 257, 316, 396, 475, 554, 633, 713]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l28", "coverage": "head_overview", "head_frames": [0, 26, 76, 152, 164, 228, 304, 380, 456, 483, 532, 608, 684]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l29", "coverage": "head_overview", "head_frames": [0, 67, 135, 202, 270, 337, 390, 405, 472, 540, 559, 608]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l30", "coverage": "head_overview", "head_frames": [0, 50, 101, 152, 203, 254, 305, 356, 407, 458]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l31", "coverage": "head_overview", "head_frames": [0, 40, 80, 120, 160, 200, 240, 280, 320, 361]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l32", "coverage": "three_view_dense", "head_frames": [0, 76, 152, 228, 304, 380, 456, 532, 608, 685], "dense_centers": [26, 40, 490, 542, 602], "review_notes": "对照首帧，红瓶一开始就横置。第 600 帧附近抓取的是白瓶，头部抽帧未见两处构成可定点的异常。"}
+{"id": "clean2_put_bottles_into_dustbin_s1_l33", "coverage": "head_overview", "head_frames": [0, 64, 123, 128, 189, 193, 257, 321, 386, 450, 514, 579]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l34", "coverage": "head_overview", "head_frames": [0, 43, 87, 131, 175, 219, 263, 307, 351, 395]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l35", "coverage": "head_overview", "head_frames": [0, 39, 79, 119, 159, 199, 239, 279, 319, 359]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l36", "coverage": "head_overview", "head_frames": [0, 79, 103, 158, 237, 310, 316, 396, 475, 540, 554, 633, 713]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l37", "coverage": "head_overview", "head_frames": [0, 48, 96, 145, 193, 242, 290, 339, 387, 436]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l38", "coverage": "head_overview", "head_frames": [0, 35, 70, 81, 106, 141, 177, 212, 248, 275, 283, 319]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l39", "coverage": "head_overview", "head_frames": [0, 39, 79, 119, 159, 199, 239, 279, 319, 359]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l40", "coverage": "head_overview", "head_frames": [0, 73, 92, 147, 221, 295, 369, 409, 443, 517, 591, 665]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l41", "coverage": "head_overview", "head_frames": [0, 38, 77, 116, 155, 193, 232, 271, 310, 349]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l42", "coverage": "head_overview", "head_frames": [0, 38, 77, 116, 154, 193, 232, 270, 309, 348]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l43", "coverage": "head_overview", "head_frames": [0, 79, 158, 198, 237, 316, 396, 404, 475, 496, 554, 633, 713]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l44", "coverage": "head_overview", "head_frames": [0, 19, 63, 88, 126, 190, 253, 316, 380, 443, 506, 570]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l45", "coverage": "head_overview", "head_frames": [0, 45, 90, 136, 181, 227, 272, 318, 346, 363, 369, 409]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l46", "coverage": "head_overview", "head_frames": [0, 30, 60, 91, 121, 152, 182, 213, 243, 274]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l47", "coverage": "head_overview", "head_frames": [0, 22, 47, 94, 142, 189, 236, 254, 284, 331, 378, 426]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l48", "coverage": "head_overview", "head_frames": [0, 53, 106, 159, 212, 266, 319, 372, 425, 479]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l49", "coverage": "head_overview", "head_frames": [0, 39, 78, 118, 157, 197, 236, 276, 315, 355]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l50", "coverage": "head_overview", "head_frames": [0, 48, 96, 145, 193, 242, 256, 290, 339, 387, 392, 436]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l51", "coverage": "head_overview", "head_frames": [0, 34, 69, 92, 104, 138, 173, 200, 208, 242, 277, 312]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l52", "coverage": "head_overview", "head_frames": [0, 49, 81, 98, 147, 196, 204, 245, 294, 343, 392, 441]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l53", "coverage": "head_overview", "head_frames": [0, 22, 53, 106, 159, 162, 212, 234, 265, 318, 371, 424, 478]}
+{"id": "clean2_put_bottles_into_dustbin_s1_l54", "coverage": "head_overview", "head_frames": [0, 50, 86, 101, 152, 203, 254, 305, 356, 407, 458]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l0", "coverage": "head_overview", "head_frames": [0, 61, 123, 185, 247, 309, 371, 433, 495, 557]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l1", "coverage": "head_overview", "head_frames": [0, 59, 118, 177, 236, 296, 355, 414, 473, 533]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l2", "coverage": "head_overview", "head_frames": [0, 36, 72, 109, 145, 182, 218, 255, 291, 328]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l3", "coverage": "head_overview", "head_frames": [0, 71, 129, 143, 214, 286, 357, 385, 429, 500, 572, 644]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l4", "coverage": "head_overview", "head_frames": [0, 50, 101, 151, 202, 252, 303, 353, 404, 455]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l5", "coverage": "head_overview", "head_frames": [0, 56, 112, 169, 225, 281, 338, 394, 450, 507]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l6", "coverage": "three_view_dense", "head_frames": [0, 56, 113, 169, 226, 282, 339, 395, 452, 509], "dense_centers": [107, 110, 126, 369, 393, 397], "status": "labeled", "events": [{"a": 107, "b": 396}], "notes": "首次左爪抬取浅黄扁瓶时瓶身脱爪转倒，后续左爪重新抓稳同一瓶，并移向桶内。"}
+{"id": "clean2_put_bottles_into_dustbin_s2_l7", "coverage": "head_overview", "head_frames": [0, 50, 100, 151, 201, 252, 302, 353, 403, 454]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l8", "coverage": "head_overview", "head_frames": [0, 50, 100, 151, 201, 252, 302, 353, 403, 454]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l9", "coverage": "head_overview", "head_frames": [0, 41, 82, 124, 165, 206, 248, 289, 330, 372]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l10", "coverage": "head_overview", "head_frames": [0, 49, 98, 148, 197, 246, 296, 345, 394, 444]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l11", "coverage": "three_view_dense", "head_frames": [0, 50, 101, 121, 152, 203, 254, 305, 356, 407, 458], "dense_centers": [122, 128, 177, 368, 397, 407], "status": "labeled", "events": [{"a": 122, "b": 416}], "notes": "左手取绿瓶时绿瓶跌落并横卡在桶边。左爪后来接触同一瓶，瓶身开始越过桶沿向桶内下移，随后桶边清空。"}
+{"id": "clean2_put_bottles_into_dustbin_s2_l12", "coverage": "head_overview", "head_frames": [0, 67, 83, 134, 201, 268, 336, 403, 470, 483, 537, 605]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l13", "coverage": "head_overview", "head_frames": [0, 56, 112, 168, 224, 281, 337, 393, 449, 506]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l14", "coverage": "head_overview", "head_frames": [0, 57, 115, 173, 231, 288, 346, 404, 462, 520]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l15", "coverage": "head_overview", "head_frames": [0, 79, 158, 171, 237, 316, 317, 396, 475, 490, 554, 633, 713]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l16", "coverage": "head_overview", "head_frames": [0, 38, 76, 115, 153, 191, 230, 268, 306, 345]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l17", "coverage": "head_overview", "head_frames": [0, 79, 158, 186, 190, 237, 316, 396, 475, 554, 633, 713]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l18", "coverage": "head_overview", "head_frames": [0, 44, 89, 134, 179, 223, 268, 313, 358, 403]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l19", "coverage": "head_overview", "head_frames": [0, 79, 158, 237, 316, 396, 414, 475, 551, 554, 569, 633, 713]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l20", "coverage": "head_overview", "head_frames": [0, 52, 79, 158, 237, 244, 316, 373, 396, 475, 554, 633, 713]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l21", "coverage": "head_overview", "head_frames": [0, 32, 65, 98, 130, 163, 196, 228, 261, 294]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l22", "coverage": "head_overview", "head_frames": [0, 20, 79, 158, 169, 237, 316, 359, 396, 475, 554, 633, 713]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l23", "coverage": "head_overview", "head_frames": [0, 36, 72, 109, 145, 182, 218, 255, 291, 328]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l24", "coverage": "head_overview", "head_frames": [0, 54, 108, 162, 216, 271, 325, 379, 433, 488]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l25", "coverage": "three_view_dense", "head_frames": [0, 79, 158, 237, 275, 316, 396, 475, 554, 627, 633, 713], "dense_centers": [275, 280, 435, 468, 490, 626, 640, 675], "status": "pending", "events": [{"a": 275, "b": 640}, {"a": 490}], "notes": "交接时大白瓶滑回桌面。蓝盖瓶随后只被扶正，左爪撤开时仍留在桌上。右爪后来重新搬起大白瓶，持续移向交接区，直到片尾还在抓持。"}
+{"id": "clean2_put_bottles_into_dustbin_s2_l26", "coverage": "head_overview", "head_frames": [0, 43, 86, 129, 172, 215, 258, 301, 344, 388]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l27", "coverage": "head_overview", "head_frames": [0, 79, 158, 237, 316, 396, 406, 475, 554, 633, 713]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l28", "coverage": "head_overview", "head_frames": [0, 36, 73, 110, 147, 183, 220, 257, 294, 331]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l29", "coverage": "head_overview", "head_frames": [0, 49, 99, 148, 198, 247, 297, 346, 396, 446]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l30", "coverage": "head_overview", "head_frames": [0, 59, 91, 118, 168, 177, 236, 295, 354, 413, 472, 531]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l31", "coverage": "head_overview", "head_frames": [0, 36, 72, 108, 144, 181, 217, 253, 289, 326]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l32", "coverage": "head_overview", "head_frames": [0, 34, 69, 104, 138, 146, 173, 208, 242, 269, 277, 312]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l33", "coverage": "head_overview", "head_frames": [0, 51, 55, 110, 144, 165, 220, 275, 330, 385, 440, 495]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l34", "coverage": "head_overview", "head_frames": [0, 79, 158, 237, 266, 316, 384, 396, 475, 540, 554, 633, 713]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l35", "coverage": "head_overview", "head_frames": [0, 64, 128, 192, 207, 256, 293, 320, 384, 448, 512, 577]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l36", "coverage": "head_overview", "head_frames": [0, 54, 109, 164, 219, 274, 329, 384, 439, 494]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l37", "coverage": "head_overview", "head_frames": [0, 38, 76, 114, 152, 190, 228, 266, 304, 342]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l38", "coverage": "head_overview", "head_frames": [0, 78, 85, 156, 235, 305, 313, 391, 470, 548, 626, 655, 705]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l39", "coverage": "head_overview", "head_frames": [0, 79, 158, 237, 316, 396, 430, 475, 517, 554, 611, 633, 713]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l40", "coverage": "head_overview", "head_frames": [0, 54, 108, 162, 216, 270, 324, 378, 432, 486]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l41", "coverage": "head_overview", "head_frames": [0, 58, 98, 116, 174, 232, 290, 348, 406, 414, 464, 523]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l42", "coverage": "head_overview", "head_frames": [0, 49, 98, 148, 197, 247, 296, 346, 395, 445]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l43", "coverage": "head_overview", "head_frames": [0, 39, 79, 118, 158, 197, 237, 276, 316, 356]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l44", "coverage": "head_overview", "head_frames": [0, 74, 92, 148, 222, 296, 308, 370, 444, 481, 518, 592, 666]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l45", "coverage": "head_overview", "head_frames": [0, 55, 111, 167, 223, 278, 325, 334, 390, 446, 455, 502]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l46", "coverage": "head_overview", "head_frames": [0, 45, 91, 137, 183, 228, 274, 320, 366, 412]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l47", "coverage": "head_overview", "head_frames": [0, 35, 71, 107, 143, 179, 215, 251, 287, 323]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l48", "coverage": "head_overview", "head_frames": [0, 15, 51, 80, 103, 155, 207, 215, 259, 311, 363, 415, 467]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l49", "coverage": "head_overview", "head_frames": [0, 43, 86, 130, 173, 217, 260, 304, 347, 391]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l50", "coverage": "three_view_dense", "head_frames": [0, 79, 158, 237, 316, 396, 444, 475, 554, 633, 713], "dense_centers": [445, 449, 650, 692, 703], "review_notes": "白瓶第 445 帧附近滑回桌面。第 713 帧时左爪仍在原处尝试夹取，未见足以确定恢复的持续搬运。"}
+{"id": "clean2_put_bottles_into_dustbin_s2_l51", "coverage": "head_overview", "head_frames": [0, 43, 87, 103, 130, 174, 217, 238, 261, 304, 348, 392]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l52", "coverage": "head_overview", "head_frames": [0, 29, 58, 87, 116, 145, 174, 203, 232, 261]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l53", "coverage": "head_overview", "head_frames": [0, 79, 83, 158, 237, 238, 316, 396, 429, 475, 554, 633, 713]}
+{"id": "clean2_put_bottles_into_dustbin_s2_l54", "coverage": "three_view_dense", "head_frames": [0, 79, 158, 237, 284, 316, 396, 475, 554, 633, 713], "dense_centers": [252, 568], "review_notes": "左右腕均补看桶沿。粉瓶第 280 帧仍在桶沿上方，第 540 至 596 帧持续横卡，已有点位保留。"}
